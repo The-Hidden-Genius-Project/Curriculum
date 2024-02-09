@@ -1,1 +1,3 @@
 # Curriculum
+
+Rule of how to use these curriculums will be shared soon...
