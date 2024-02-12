@@ -32,6 +32,7 @@
 - Record images for a “standing” class with a small number of samples (10-20)
 - Record images for a “jumping” class with a small number of samples (10-20)
 - Copy the model link.
+
 ***Play Game***
 - Play the jumping game with a sample of standing students, and jumping students.
 - Open the jumping game
