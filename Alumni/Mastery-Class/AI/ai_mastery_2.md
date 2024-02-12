@@ -5,3 +5,4 @@ Machine learning is a part of artificial intelligence that allows computers to l
 ## difference between Machine learning and traditional programming
 
 ![alt text](https://github.com/Hgp-GeniusLabs/Curriculum/blob/3e72f5835b8aa756d243cf00538b82c04dcde00e/Alumni/Assets/Ai_Mastery_1.png)
+
