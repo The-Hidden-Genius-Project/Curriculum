@@ -142,6 +142,8 @@ class _MyHomePageState extends State<MyHomePage> {
 3. Change the tile of the header of your app
 4. Change Icon picture of the plus button
 5. Change the theme data
+6. Remove the comments and clean up the code.
+7. 
 
 
 
