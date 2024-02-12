@@ -1,3 +1,5 @@
+<img src="https://github.com/Hgp-GeniusLabs/Curriculum/blob/10734f2c827128dde773ea4f266d154d46977866/Org-Wide/Assets/hgp_logo_original.png" width="150"/>
+
 ## Description
 Geniuses in the AI/ML Mastery Class will gain course knowlege in the cutting edge field of AI. Geniuses will get a first hand look at the processes to build responsible AI. Geniuses will also learn what it takes to build indiviualized AI Models to handle daily or specific task. A python refresher will also be given to bring all geniuses up to speed on one of the top languages: Python, and all of its extensive libraries. At the end of the entire class geniuses should be prepared to build and teach projects in AI/ML.
 
