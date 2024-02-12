@@ -35,5 +35,5 @@ You can read more about flutter [here](https://flutter.dev)
 
 ###### Flutter Pictures 
 
-![alt text](Assets/../case-study-02-flutter.png)
+![alt text](../../case-study-02-flutter.png)
 
