@@ -1,4 +1,4 @@
-# Flutter Master Class
+# Flutter Mastery Class
 
 
 #### Objective
