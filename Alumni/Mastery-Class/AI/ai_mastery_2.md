@@ -23,9 +23,7 @@ Traditional programming and machine learning are two distinct approaches to crea
 4. *Requires Data:* To train a machine learning model, a significant amount of relevant data is usually required. The quality and quantity of the training data have a substantial impact on the model's performance.
 5. *Domain Knowledge:* While a deep understanding of the problem domain is beneficial, some machine learning models can discover unexpected relationships within the data that may not be evident to human experts. Machine learning is ideal for situations where the rules are too complex or numerous for humans to codify based on knowledge and intuition alone, like natural language processing, image recognition, or complex decision making with many variables. Traditional programming remains effective for tasks with well-defined rules and clear logic, such as data processing workflows, simple calculations, or user interface behavior.
 
-```raw
 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/EME1NluisPg?si=-nNFgaubREA0g9OM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-```
