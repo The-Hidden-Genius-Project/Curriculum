@@ -5,7 +5,7 @@ To set up Flutter for development, you'll need to follow these general steps:
 
 Install Flutter SDK: You can download the Flutter SDK from the official Flutter website (https://flutter.dev/docs/get-started/install). Choose the version that matches your operating system (Windows, macOS, Linux). Once downloaded, extract the contents of the archive to a location on your computer.
 
-Follow this link for the [fullsetup](https://docs.flutter.dev/get-started/install/macos/mobile-ios)
+Follow this link for the [Full Setup](https://docs.flutter.dev/get-started/install/macos/mobile-ios)
 
 
 
