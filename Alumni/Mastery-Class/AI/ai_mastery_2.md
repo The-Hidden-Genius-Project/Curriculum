@@ -24,4 +24,4 @@ Traditional programming and machine learning are two distinct approaches to crea
 5. *Domain Knowledge:* While a deep understanding of the problem domain is beneficial, some machine learning models can discover unexpected relationships within the data that may not be evident to human experts. Machine learning is ideal for situations where the rules are too complex or numerous for humans to codify based on knowledge and intuition alone, like natural language processing, image recognition, or complex decision making with many variables. Traditional programming remains effective for tasks with well-defined rules and clear logic, such as data processing workflows, simple calculations, or user interface behavior.
 
 ## Types of Machine Learning
-[Supervised vs Unsupervised Learning](https://www.youtube.com/watch?v=W01tIRP_Rqs)
+**Video: **[Supervised vs Unsupervised Learning](https://www.youtube.com/watch?v=W01tIRP_Rqs)
