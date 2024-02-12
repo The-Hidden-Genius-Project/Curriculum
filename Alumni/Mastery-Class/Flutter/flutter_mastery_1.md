@@ -21,4 +21,11 @@ Open Source: Flutter is an open-source project supported by Google and the Flutt
 Overall, Flutter simplifies the process of building cross-platform applications while offering a high degree of customization, performance, and native-like user experience.
 
 
+### Examples of Flutter Apps
+
+You can follow this link to get an idea of what Flutter Apps look like: 
+
+[Flutter App Examples](https://www.markdownguide.org/cheat-sheet/)
+
+
 
