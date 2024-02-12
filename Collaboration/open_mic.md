@@ -22,7 +22,7 @@ Move on through the list of participants until done.
 
 ### Takeaway / Reflection
 
-Whose story was surprising to you?
-What did you learn?
-How can you collaborate better with folks knowing what you know now?
+1. Whose story was surprising to you?
+2. What did you learn?
+3. How can you collaborate better with folks knowing what you know now?
 
