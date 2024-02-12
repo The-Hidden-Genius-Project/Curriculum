@@ -20,7 +20,7 @@ Geniuses will demonstrate their knowledge of the standards by building the follo
 Each genius will be expected to have a grasp of understanding of each standard. The geniuses will be expected to be able to describe each standard.
 
 
-**Unit Details**
+## **Unit Details**
 | Week | Topic |
 | ----------- | ----------- |
 | Week 1 | Introduction to AI/ML |
