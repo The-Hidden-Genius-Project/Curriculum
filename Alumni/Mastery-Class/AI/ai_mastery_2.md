@@ -25,3 +25,16 @@ Traditional programming and machine learning are two distinct approaches to crea
 
 ## Types of Machine Learning
 **Video:** [Supervised vs Unsupervised Learning](https://www.youtube.com/watch?v=W01tIRP_Rqs)
+
+Machine learning can be broadly classified into three types based on the kind of data and feedback available to the learning system: 
+1. **Supervised Learning:** This type of learning algorithm involves a teacher who provides the machine learning system with labeled input/output pairs. The goal of the system is to learn a general rule that maps inputs to outputs. It's like a student learning with the help of solved examples. - **Example applications:** Spam detection, image recognition, and weather forecasting.
+2. **Unsupervised Learning:** Unsupervised learning algorithms operate on input data without labeled responses, thus there is no teacher to guide the system. The goal is to find structure in the input like grouping or clustering of data points. It's like a student trying to understand a concept by identifying patterns in examples without explicit answers. - **Example applications:** Market segmentation, social network analysis, and organizing large photo databases.
+3. **Reinforcement Learning:** In reinforcement learning, a software agent takes actions in an environment, and based on the rewards or penalties it receives, it learns to choose actions that maximize the cumulative reward. It's similar to teaching a pet tricks through a system of rewards and deterrents. - **Example applications:** Autonomous vehicles, game playing (like AlphaGo), and robotics.
+
+ There are subcategories and variations within these three types, including: 
+ 
+ - **Semi-supervised Learning:** A hybrid between supervised and unsupervised learning where the system learns from a dataset that includes both labeled and unlabeled data, usually mostly unlabeled.
+- **Self-supervised Learning:** A form of unsupervised learning where the data provides the supervision. The algorithm might predict missing words in a sentence, for example.
+- **Transfer Learning:** Instead of starting the learning process from scratch, the model is pre-trained on a similar task and fine-tuned for a specific task.
+- **Multi-instance Learning:** Instead of receiving a single instance, the algorithm is given a bag of instances and the label applies to the entire bag.
+- **Active Learning:** The model can query a user or some other interactive interface to obtain outputs at new data points. These categories help us understand the broad approaches to machine learning problems, but the field is dynamic, and new methods and hybrids are continually being developed.
