@@ -30,7 +30,7 @@ You can follow this link to get an idea of what Flutter Apps look like:
 
 ##### More
 
-You can read more about flutter [here](flutter.dev)
+You can read more about flutter [here](https://flutter.dev)
 
 
 
