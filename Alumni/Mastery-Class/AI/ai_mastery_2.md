@@ -38,3 +38,32 @@ Machine learning can be broadly classified into three types based on the kind of
 - **Transfer Learning:** Instead of starting the learning process from scratch, the model is pre-trained on a similar task and fine-tuned for a specific task.
 - **Multi-instance Learning:** Instead of receiving a single instance, the algorithm is given a bag of instances and the label applies to the entire bag.
 - **Active Learning:** The model can query a user or some other interactive interface to obtain outputs at new data points. These categories help us understand the broad approaches to machine learning problems, but the field is dynamic, and new methods and hybrids are continually being developed.
+
+## Machine learning in Practice
+
+### Lets build our first Machine Learning Model!!!
+
+First, you need to set up a Google Colab notebook: 
+1. Go to http://colab.research.google.com/
+2. Sign in with your Google account.
+3. Click on 'New Notebook' to create a new Colab notebook.
+
+Below is an example Python code for a simple machine learning model using the Iris dataset. This code can be run in a Google Colab notebook cell:
+
+```python # Load required libraries from sklearn import datasets from sklearn.model_selection import train_test_split from sklearn.preprocessing import StandardScaler from sklearn.neighbors import KNeighborsClassifier from sklearn.metrics import classification_report, accuracy_score # Load the Iris dataset iris = datasets.load_iris() X = iris.data y = iris.target # Split the dataset into a training set and a test set X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42) # Feature scaling for better performance scaler = StandardScaler() X_train = scaler.fit_transform(X_train) X_test = scaler.transform(X_test) # Create K Nearest Neighbors classifier knn = KNeighborsClassifier(n_neighbors=3) # Train the classifier knn.fit(X_train, y_train) # Predictions y_pred = knn.predict(X_test) # Evaluate the classifier print('Accuracy:', accuracy_score(y_test, y_pred)) print('Classification Report:') print(classification_report(y_test, y_pred)) ``` 
+
+To run the code: 
+1. Copy the code snippet above.
+2. Paste it into a cell in your Google Colab notebook.
+3. Press `Shift + Enter` to run the cell.
+
+The above script: 
+- Loads the Iris dataset (a simple dataset included in scikit-learn for classification tasks).
+- Splits the data into training sets and test sets.
+- Scales the features using `StandardScaler`.
+- Trains a k-nearest neighbors classifier (with `k=3`).
+- Makes predictions on the test set.
+- Outputs the accuracy of the predictions and a classification report.
+
+Make sure to install any required libraries or dependencies if they are not already available in the Colab environment by using `!pip install library_name`. 
+Google Colab usually comes with common libraries like scikit-learn pre-installed, so you typically won't need to install them manually. However, if for some reason you do need to install scikit-learn, you can do it by running `!pip install scikit-learn` in a Colab cell.
