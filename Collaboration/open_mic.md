@@ -1,3 +1,6 @@
+![alt text](https://www.hiddengeniusproject.org/wp-content/uploads/2019/05/Small_HGPAssets_PrimaryLogo_Yellow.png)
+
+
 # Open Mic
 
 
