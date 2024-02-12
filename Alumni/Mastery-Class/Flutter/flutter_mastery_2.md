@@ -5,10 +5,14 @@ To set up Flutter for development, you'll need to follow these general steps:
 
 Install Flutter SDK: You can download the Flutter SDK from the official Flutter website (https://flutter.dev/docs/get-started/install). Choose the version that matches your operating system (Windows, macOS, Linux). Once downloaded, extract the contents of the archive to a location on your computer.
 
+Follow this link for the [fullsetup](https://docs.flutter.dev/get-started/install/macos/mobile-ios)
+
+
+
 Update Environment Variables (Optional): You may need to update your system's PATH environment variable to include the Flutter bin directory. This step allows you to run Flutter commands from any terminal or command prompt window.
 
 ```code
-export PATH="$PATH:/path_to_your_flutter_sdk/bin"
+$ export PATH="$PATH:/path_to_your_flutter_sdk/bin"
 ```
 
 Install Flutter Dependencies: Flutter relies on several dependencies, including the Dart SDK. The Flutter installation guide provides instructions on how to install these dependencies based on your operating system.
@@ -20,7 +24,7 @@ Run Flutter Doctor: After setting up Flutter and your IDE, run the flutter docto
 Create Your First Flutter Project: Once everything is set up, you can create your first Flutter project by running:
 
 ```code
-flutter create project_name
+$ flutter create project_name
 ```
 
 This command creates a new Flutter project with the specified name in the current directory.
