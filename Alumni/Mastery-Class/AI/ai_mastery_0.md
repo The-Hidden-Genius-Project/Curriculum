@@ -12,7 +12,7 @@ Geniuses in the AI/ML Mastery Class will gain course knowlege in the cutting edg
 ## Key Assignments
 Geniuses will demonstrate their knowledge of the standards by building the following projects:
 
--Final AI/ML Mastery Project
+- Final AI/ML Mastery Project
 
 ## Data Collection & Monitoring Plan 
 Each genius will be expected to have a grasp of understanding of each standard. The geniuses will be expected to be able to describe each standard.
