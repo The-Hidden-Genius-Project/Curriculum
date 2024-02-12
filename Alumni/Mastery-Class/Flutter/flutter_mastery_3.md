@@ -140,8 +140,8 @@ class _MyHomePageState extends State<MyHomePage> {
 1. Run your app, press play at top right of Visual Studio Code
 2. Your goal is to change the background color of your app
 3. Change the tile of the header of your app
-
-
+4. Change Icon picture of the plus button
+5. Change the theme data
 
 
 
