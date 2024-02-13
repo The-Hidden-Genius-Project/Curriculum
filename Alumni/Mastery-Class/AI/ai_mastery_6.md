@@ -126,5 +126,7 @@ Encourage Geniueses to add additional functionality to the calculator app, such 
 Summarize the key learnings from the activity and encourage participants to explore further enhancements or modifications to the calculator app.
 
 ## Key Considerations
-- Discussion: What theories do we have for why #2 was easier to play, or more fun? How could we test those theories?
-- Discussion: What made some games more or less fun to play? What was the highest scoring one? What ideas do you have for how to make it better?
+- Understanding of basic Python programming concepts such as functions, conditionals, and user input handling.
+- Familiarity with Visual Studio Code (VSCode) as an IDE for Python development.
+- Proficiency in building a simple command-line calculator application to perform basic arithmetic operations.
+- Application of problem-solving skills to address user requirements and implement desired functionality.
