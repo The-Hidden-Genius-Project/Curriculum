@@ -32,4 +32,4 @@ Each genius will be expected to have a grasp of understanding of each standard. 
 | Week 7 | API Keys & CV files|
 | Week 8 | Python Libraries|
 | Week 9| Debugging, Try-Catch, and Exceptions|
-| Week 10 |GUI & Web Frameworks|
+| Week 10 |GUI & Widgets|
