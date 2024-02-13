@@ -24,10 +24,9 @@
 - 1:1 relationship
 - Classical Algorithms
 
-## Activity
+## Activity (40 minutes)
 **NOTE: JUMPING GAME REACTS TO LIGHT/DARK SO YOU HAVE TO COVER AND UNCOVER THE CAMERA FOR IT TO WORK**
 
-### PART I (40 minutes)
 ***Set-up***
 - Go to Teachable Machine 2
 - Record images for a “standing” class with a small number of samples (10-20)
