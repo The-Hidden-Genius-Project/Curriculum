@@ -1,28 +1,47 @@
 <img src="https://github.com/Hgp-GeniusLabs/Curriculum/blob/10734f2c827128dde773ea4f266d154d46977866/Org-Wide/Assets/hgp_logo_original.png" width="150"/>
 
-# Week 3: Phython Libraries
+# Week 8: Phython Libraries
 
 ## Overview:
+1. Database Design and Functionality:
+Participants will design a simple database structure for storing recipe data. In this case, a CSV file will be used as the database.
+They will define functions to perform basic database operations such as adding, viewing, searching, and deleting recipes.
+
+2. User Interface Implementation:
+Participants will implement a command-line interface (CLI) for interacting with the user.
+They will display a menu of available operations (e.g., add, view, search, delete recipes) and prompt the user to select an option.Database
+
+3. Interaction:
+Participants will handle user input and call the appropriate database functions to perform the selected operations.
+They will ensure proper error handling and input validation to enhance the robustness of the application.
+
+4. Testing and Iteration:
+Participants will test the application by performing various operations to ensure correct functionality.
+They will iterate on the code as needed to address any issues or add additional features.
+
+5. Optional Extensions:
+Participants may explore additional features to enhance the application, such as categorizing recipes, allowing user authentication, or implementing more sophisticated search and filtering capabilities.
+They may also consider using SQLite or other lightweight database systems for more advanced database management.
+
+6. Conclusion and Reflection:
+The activity will conclude with a summary of key learnings and insights gained from building the recipe app.
+Participants will be encouraged to reflect on their experience and consider further enhancements or modifications to the application.
+
+### Objective:
+The objective of this activity is to create a recipe application in Python that utilizes a simple database (a CSV file) for storing and retrieving recipes. Geniuses will practice fundamental programming concepts such as file handling, data storage, user interaction, and function definition within the context of building a practical application.
+
+### Material And Prep:
 - Visual Studio Code (VSCode) installed on your system
 - Python extension installed in VSCode
 - Basic understanding of Python programming concepts (functions, file I/O)
 - Optional: Knowledge of basic SQL (Structured Query Language) for database operations
 
-### Objective:
-- Practice Supervised Learning
-
-### Material And Prep:
-[Teachable Machine 2](https://teachablemachine.withgoogle.com)
-
-[Jumping Game](https://teachable-arcade.glitch.me/)
-
-
 ### Key Terms:
-- Supervised Learning
-- Models
-- Probabilities
-- 1:1 relationship
-- Classical Algorithms
+- Python 
+- SQL
+- File I/O
+- File Handling
+- UI/UX
 
 ## Activity (40 minutes)
 1. Importing Modules:
