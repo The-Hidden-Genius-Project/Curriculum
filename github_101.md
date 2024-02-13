@@ -109,7 +109,7 @@ $ git push -u origin main
 
 At this point, you are finally pushing your local respoitory into the cloud at github.com
 
-## Part 3 - Collaboration
+## Part 4 - Collaboration
 
 Go to the repository's settings and go to collaborators, invite your team and they collaborate by cloning the project link: 
 
