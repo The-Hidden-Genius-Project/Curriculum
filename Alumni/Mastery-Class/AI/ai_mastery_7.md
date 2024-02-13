@@ -1,6 +1,6 @@
 <img src="https://github.com/Hgp-GeniusLabs/Curriculum/blob/10734f2c827128dde773ea4f266d154d46977866/Org-Wide/Assets/hgp_logo_original.png" width="150"/>
 
-# Week 7: API Keys & CV Files
+# Week 7: API Keys & Files
 
 ## Overview:
 1. Introduction to OpenAI API:
@@ -37,11 +37,11 @@ The objective of this activity is to generate text captions for images using Ope
 
 
 ### Key Terms:
-- Supervised Learning
-- Models
-- Probabilities
-- 1:1 relationship
-- Classical Algorithms
+- Image Generation
+- OpenAI
+- API Keys
+- File Uploading
+- Visual reading
 
 ## Activity (40 minutes)
 1. Set Up OpenAI API:
@@ -106,6 +106,6 @@ Summarize the key learnings from the activity and encourage participants to expl
 
 ## Key Considerations
 - Understanding of how AI-powered image captioning works using OpenAI's API.
--Exploration of the relationship between textual descriptions and visual imagery.
--Hands-on experience in using AI-generated captions as inspiration for creative image generation.
--Reflection on the role of AI in facilitating creative processes and the potential for human-AI collaboration in artistic endeavors.
+- Exploration of the relationship between textual descriptions and visual imagery.
+- Hands-on experience in using AI-generated captions as inspiration for creative image generation.
+- Reflection on the role of AI in facilitating creative processes and the potential for human-AI collaboration in artistic endeavors.
