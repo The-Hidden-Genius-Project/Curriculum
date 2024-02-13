@@ -3,6 +3,4 @@
 [Brief History of AI](https://www.youtube.com/watch?v=yaL5ZMvRRqE)
 [What is AI](https://www.youtube.com/watch?v=nASDYRkbQIY)
 [How AIs Learn](https://www.youtube.com/watch?v=R9OHn5ZF4Uo)
-[title](https://www.youtube.com/watch?v=R9OHn5ZF4Uo)
 
-[Supervised vs Unsupervised Learning](https://www.youtube.com/watch?v=W01tIRP_Rqs)
