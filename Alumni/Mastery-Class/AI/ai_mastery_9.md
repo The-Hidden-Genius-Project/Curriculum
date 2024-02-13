@@ -3,44 +3,139 @@
 # Week 9: Supervised Learning
 
 ## Overview:
-- Geniuses will gain a deeper knowledge of Machine Learning.
-- Geniuses will gain a deeper knowledge of Supervised Learning.
-- We will see an implementation of how to work on simple models that required "Supervision".
-- Genius will gain understanding on what a 1:1 relationship in AI means.
+1. Debugging Exercise:
 
+Write a simple Python function with a bug or error, such as an incorrect calculation or logic error.
+Intentionally introduce a bug in the code to demonstrate the debugging process.
+
+2. Debugging with VSCode:
+
+Use VSCode's built-in debugger to identify and fix the bug.
+Set breakpoints in the code where you suspect the bug might be located.
+Step through the code using the debugger to observe variable values and execution flow.
+
+3. Exception Handling Exercise:
+
+Write a Python function that performs a potentially risky operation, such as dividing by zero or accessing a non-existent file.
+Introduce a try-except block to handle potential exceptions raised by the risky operation.
+
+4. Exception Handling with try-except:
+
+Use try-except blocks to catch specific exceptions and handle them gracefully.
+Demonstrate different ways of handling exceptions, such as displaying an error message, logging the error, or taking alternative actions.
+
+5. Testing and Validation:
+
+Test the corrected code to ensure that the bug has been fixed and that exception handling works as expected.
+Validate the behavior of the code under various scenarios, including both normal and exceptional cases.
+
+6. Reflection and Discussion:
+
+Reflect on the debugging and exception handling process.
+Discuss the importance of debugging and error handling in software development.
+Share insights and lessons learned from the activity.
+
+7. Conclusion:
+
+Summarize key takeaways from the activity.
+Encourage participants to continue practicing debugging and exception handling techniques in their own projects.
+Provide resources for further learning about debugging tools, best practices, and advanced exception handling techniques.
 ### Objective:
-- Practice Supervised Learning
+The objective of this activity is to familiarize Geniuses with debugging techniques in Python using Visual Studio Code (VSCode) and to practice exception handling with try-except blocks.
 
 ### Material And Prep:
-[Teachable Machine 2](https://teachablemachine.withgoogle.com)
-
-[Jumping Game](https://teachable-arcade.glitch.me/)
-
+- Visual Studio Code (VSCode) installed on your system
+- Python extension installed in VSCode
+- Basic understanding of Python programming concepts
 
 ### Key Terms:
-- Supervised Learning
-- Models
-- Probabilities
-- 1:1 relationship
-- Classical Algorithms
+- Debugging
+- Try
+- Catch
+- Exception
+- Step-through
 
 ## Activity (40 minutes)
-**NOTE: JUMPING GAME REACTS TO LIGHT/DARK SO YOU HAVE TO COVER AND UNCOVER THE CAMERA FOR IT TO WORK**
+- Write a simple Python function with a bug or error, such as an incorrect calculation or logic error.
+Intentionally introduce a bug in the code to demonstrate the debugging process.
 
-***Set-up***
-- Go to Teachable Machine 2
-- Record images for a “standing” class with a small number of samples (10-20)
-- Record images for a “jumping” class with a small number of samples (10-20)
-- Copy the model link.
+1. Example:
 
-***Play Game***
-- Play the jumping game with a sample of standing students, and jumping students.
-- Open the jumping game
-- Click “load model” and then paste in the code from your model.
-- Try playing the game a few (2-3) times, ask students to give feedback on the game. If students say it is hard to control, you can tell them that the next step will make it easier to control.
-***Remix**
-- Repeat the previous two steps, but this time, use many more images (100-200) with more variations in the images.
+```code
+def buggy_function():
+    result = 10 / 0  # Intentional division by zero error
+    print("Result:", result)
+
+buggy_function()
+```
+
+2. Debugging with VSCode:
+
+- Use VSCode's built-in debugger to identify and fix the bug.
+- Set breakpoints in the code where you suspect the bug might be located.
+- Step through the code using the debugger to observe variable values and execution flow.
+
+3. Example:
+
+- Set a breakpoint at the line result = 10 / 0.
+- Run the debugger by clicking on the "Run" menu and selecting "Start Debugging".
+
+4. Exception Handling Exercise:
+
+- Write a Python function that performs a potentially risky operation, such as dividing by zero or accessing a non-existent file.
+- Introduce a try-except block to handle potential exceptions raised by the risky operation.
+- Example:
+
+```code
+def risky_operation():
+    try:
+        result = 10 / 0  # Potential division by zero error
+        print("Result:", result)
+    except ZeroDivisionError as e:
+        print("Error:", e)
+
+risky_operation()
+```
+
+5. Exception Handling with try-except:
+
+- Use try-except blocks to catch specific exceptions and handle them gracefully.
+- Demonstrate different ways of handling exceptions, such as displaying an error message, logging the error, or taking alternative actions.
+- Example:
+
+``` code
+def risky_operation():
+    try:
+        result = 10 / 0  # Potential division by zero error
+        print("Result:", result)
+    except ZeroDivisionError as e:
+        print("Error:", e)
+        # Handle the error gracefully, e.g., by assigning a default value
+        result = None
+        print("Default result:", result)
+
+risky_operation()
+```
+
+6. Testing and Validation:
+
+- Test the corrected code to ensure that the bug has been fixed and that exception handling works as expected.
+- Validate the behavior of the code under various scenarios, including both normal and exceptional cases.
+
+7. Reflection and Discussion:
+
+Reflect on the debugging and exception handling process.
+Discuss the importance of debugging and error handling in software development.
+Share insights and lessons learned from the activity.
+
+8. Conclusion:
+
+Summarize key takeaways from the activity.
+Encourage participants to continue practicing debugging and exception handling techniques in their own projects.
+Provide resources for further learning about debugging tools, best practices, and advanced exception handling techniques.
+
 
 ## Key Considerations
-- Discussion: What theories do we have for why #2 was easier to play, or more fun? How could we test those theories?
-- Discussion: What made some games more or less fun to play? What was the highest scoring one? What ideas do you have for how to make it better?
+- Encourage Geniuses to experiment with different debugging features in VSCode, such as watch variables, call stack, and conditional breakpoints.
+- Discuss common debugging strategies, such as narrowing down the scope of the problem, using print statements, and leveraging debugger tools effectively.
+- Emphasize the importance of thorough testing and robust error handling in writing reliable and maintainable code.
