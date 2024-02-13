@@ -34,3 +34,6 @@ This command creates a new Flutter project with the specified name in the curren
 Run Your Flutter Project: After creating your Flutter project, navigate to its directory and run the project using the flutter run command. This command compiles your Flutter app and launches it on the connected device or emulator.
 
 These are the general steps to set up Flutter for development. The official Flutter documentation provides detailed instructions and troubleshooting tips for setting up Flutter on various operating systems and IDEs.
+
+
+Edited
