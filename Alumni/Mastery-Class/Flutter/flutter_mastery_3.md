@@ -6,6 +6,14 @@ Open your flutter app in Visual Studio Code and you'll see a file structure on t
 
 Press Command + P and open main.dart. You should have the following code. 
 
+#### Objective
+
+Our goal today is to run the follow scaffold app and update parts of the app to get an understanding of: 
+
+1. Widgets/ Classes
+2. Hierachy
+3. Attributes
+
 ```dart
 
 import 'package:flutter/material.dart';
