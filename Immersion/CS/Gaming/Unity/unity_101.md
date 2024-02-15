@@ -17,8 +17,6 @@ This guide provides step-by-step instructions on setting up Unity for creating a
 5. **Select the Version**: Choose the desired version for installation, typically the latest stable release is recommended.
 6. **Install**: Initiate the installation by clicking 'Install' and wait until completion.
 
-   * Before creating a project, make sure you apply for a community account since this version is ***FREE*** to use.
-
 ## Step 3: Create a New Unity Project
 
 1. **Launch Unity Hub**: With Unity installed, reopen Unity Hub.
