@@ -6,7 +6,7 @@
 K-Means clustering is a popular algorithm used in unsupervised machine learning to group data points into clusters based on their similarities. Imagine you have a bunch of dots on a piece of paper, and you want to group them into clusters based on how close they are to each other. K-Means clustering does exactly that. In simple terms, K-Means clustering groups similar data points together into clusters by iteratively adjusting the cluster centers until they no longer change much. It's like trying to find the best meeting points for groups of friends scattered around a city — you keep adjusting until everyone is close to their designated meeting spot.
 
 ### Objective:
-- To introduce participants to unsupervised learning, specifically clustering, using Google Colab and scikit-learn.
+- To introduce geniuses to unsupervised learning, specifically clustering, using Google Colab and scikit-learn.
 
 ### Material And Prep:
 1. Google account
