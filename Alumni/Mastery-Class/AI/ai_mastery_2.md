@@ -56,13 +56,11 @@ Below is an example Python code for a simple machine learning model using the Ir
 1. Import Necessary Libraries:
 
 ```
-{
 import numpy as np
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score
-}
 ```
 
 - numpy and pandas are widely used libraries for numerical computing and data manipulation in Python.
