@@ -53,22 +53,72 @@ First, you need to set up a Google Colab notebook:
 
 Below is an example Python code for a simple machine learning model using the Iris dataset. This code can be run in a Google Colab notebook cell:
 
-- python # Load required libraries from sklearn 
+1. Import Necessary Libraries:
 
-```import datasets from sklearn.model_selection import train_test_split from sklearn.preprocessing import StandardScaler from sklearn.neighbors import KNeighborsClassifier from sklearn.metrics import classification_report, accuracy_score # Load the Iris dataset iris = datasets.load_iris() X = iris.data y = iris.target # Split the dataset into a training set and a test set X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42) # Feature scaling for better performance scaler = StandardScaler() X_train = scaler.fit_transform(X_train) X_test = scaler.transform(X_test) # Create K Nearest Neighbors classifier knn = KNeighborsClassifier(n_neighbors=3) # Train the classifier knn.fit(X_train, y_train) # Predictions y_pred = knn.predict(X_test) # Evaluate the classifier print('Accuracy:', accuracy_score(y_test, y_pred)) print('Classification Report:') print(classification_report(y_test, y_pred)) ``` 
+```
+{
+import numpy as np
+import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import accuracy_score
+}
+```
 
-To run the code: 
-1. Copy the code snippet above.
-2. Paste it into a cell in your Google Colab notebook.
-3. Press `Shift + Enter` to run the cell.
+- numpy and pandas are widely used libraries for numerical computing and data manipulation in Python.
+- train_test_split is a function from scikit-learn that splits arrays or matrices into random train and test subsets.
+- RandomForestClassifier is an ensemble learning method for classification, based on constructing a multitude of decision trees.
+- accuracy_score is a function from scikit-learn used to compute the accuracy classification score.
 
-The above script: 
-- Loads the Iris dataset (a simple dataset included in scikit-learn for classification tasks).
-- Splits the data into training sets and test sets.
-- Scales the features using `StandardScaler`.
-- Trains a k-nearest neighbors classifier (with `k=3`).
-- Makes predictions on the test set.
-- Outputs the accuracy of the predictions and a classification report.
+2. Load Dataset:
+
+```
+from sklearn.datasets import load_iris
+iris = load_iris()
+X = iris.data
+y = iris.target
+```
+
+- The code imports the Iris dataset using load_iris() function from scikit-learn.
+- X contains the features (sepal length, sepal width, petal length, petal width).
+- y contains the target variable (species: setosa, versicolor, virginica).
+
+3. Split Dataset:
+
+```
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+```
+
+- This line splits the dataset into training and testing sets.
+- X_train and y_train contain the training data and labels, while X_test and y_test contain the testing data and labels.
+- test_size=0.2 indicates that 20% of the data will be used for testing, and 80% for training.
+- random_state=42 ensures reproducibility of the results.
+
+4. Train Classifier:
+
+```
+clf = RandomForestClassifier(n_estimators=100, random_state=42)
+clf.fit(X_train, y_train)
+```
+- A Random Forest Classifier is initialized with 100 decision trees (n_estimators=100) and trained on the training data.
+
+5. Make Predictions:
+
+```
+y_pred = clf.predict(X_test)
+```
+
+- Predictions are made on the testing data using the trained classifier.
+
+6. Evaluate Model:
+
+```
+accuracy = accuracy_score(y_test, y_pred)
+print("Accuracy:", accuracy)
+```
+
+- The accuracy of the model is computed by comparing the predicted labels (y_pred) with the actual labels (y_test) using the accuracy_score function.
+- The accuracy score is then printed out.
 
 Make sure to install any required libraries or dependencies if they are not already available in the Colab environment by using `!pip install library_name`. 
 Google Colab usually comes with common libraries like scikit-learn pre-installed, so you typically won't need to install them manually. However, if for some reason you do need to install scikit-learn, you can do it by running `!pip install scikit-learn` in a Colab cell.
