@@ -107,11 +107,11 @@ Open your VS Code and open the project you just created on the terminal, an app 
 
 We are getting ready to run it on the simulator but we need to add some flutter plugins to the code editor
 
-- Go to the 5 icon on the left side of your VS Code, it should say extensions.
+- Go to the 5th icon on the left side of your VS Code, it should say extensions.
 
 - click on it and search for flutter, click install
 
-Now you can close out of the extensions icon and open a main.dart of the application. 
+Now you can close out of the extensions icon and open the file: main.dart. 
 
 - command + P, search, main.dart, select
 
