@@ -12,7 +12,7 @@ Our goal for the next 10 weeks is to develop a bunch of mobile apps. We will use
 | Week 1 | Basics of Mobile App Development |
 | Week 2 | First App, Hello World |
 | Week 3 | Second App: Profile App |
-| Week 4 | Third App: Twitter Clone |
+| Week 4 | Third App: Instagram Clone |
 | Week 5 | Firbase Database 1 |
 | Week 6 | Firbase Database 2 |
 | Week 7 | Your Personal App Part 1|
