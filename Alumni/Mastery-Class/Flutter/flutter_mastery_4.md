@@ -1,5 +1,6 @@
 # Flutter - Profile App
 
+### Objective
 We are going to create a social media profile app, that has username, name and some icons. 
 
 This what it will look like. 
@@ -119,3 +120,8 @@ class _MyHomePageState extends State<MyHomePage> {
 }
 
 ```
+
+### Takeaway
+1. How do these widgets operate? Column, Scaffold, Row
+2. What does the Const key do?
+3. What's the importance of importing packages?
