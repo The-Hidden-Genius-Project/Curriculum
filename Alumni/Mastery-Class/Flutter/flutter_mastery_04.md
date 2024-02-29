@@ -14,7 +14,7 @@ This what it will look like.
 ## Key Concepts 
 
 1. Widget Tree and how Flutter reads files
-2. Flutter common widgets: Column, Container, Row, Expanded, Scaffold, Material App
+2. Flutter common widgets: Column, Container, Row, Expanded, Grid View, Scaffold, Material App
 3. Multi page applications and how flutter routes pages
 4. Imports and navigating external packages
 
