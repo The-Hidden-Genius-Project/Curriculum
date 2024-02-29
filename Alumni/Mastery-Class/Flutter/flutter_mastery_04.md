@@ -345,4 +345,6 @@ class TimeLine extends StatelessWidget {
 ### Takeaway
 1. How do these widgets operate? Column, Scaffold, Row
 2. What does the Const key do?
-3. What's the importance of importing packages?
+3. Why is hierachy and parent-child relationship important in flutter?
+4. How do you find out what attributes exist for a given widget?
+5. What's the importance of importing packages?
