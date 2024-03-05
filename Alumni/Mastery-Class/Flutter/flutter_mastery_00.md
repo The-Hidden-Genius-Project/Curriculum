@@ -17,8 +17,8 @@ Our goal for the next 10 weeks is to develop a bunch of mobile apps. We will use
 | Week 6 | Instagram Clone 2 |
 | Week 7 | Instagram Clone 3 |
 | Week 8 | Instagram Clone 4 |
-| Week 9 | Firbase Database 1 |
-| Week 10 | Firbase Database 2 |
+| Week 9 | Firebase Database 1 |
+| Week 10 | Firebase Database 2 |
 | Week 11 | Your Personal App Part 1 |
 | Week 12 | Your Personal App Part 2 |
 | Week 13 | Your Personal App Part 3 |
