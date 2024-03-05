@@ -78,6 +78,7 @@ make sure you follow the prompts and press enter when it asks you.
 Run this command so that you can add it to path, which makes Brew command available for you. 
 
 ```code
+$ (echo; echo 'eval "$(/opt/homebrew/bin/brew shellenv)"') >> /Users/**username**/.zprofile
 $ eval "$(/opt/homebrew/bin/brew shellenv)"
 ```
 
