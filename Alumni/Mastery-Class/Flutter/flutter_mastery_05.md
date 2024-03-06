@@ -17,4 +17,6 @@ Our goal today is to talk about the grocery shop application we built. We will g
 
 ## Exercise
 
-1. Our goal is to change up the products on the model pages
+1. Our goal is to change up the products on the model pages and understand how the model works.
+2. Let's understand ListView and GridView builders, how do they function?
+3. 
