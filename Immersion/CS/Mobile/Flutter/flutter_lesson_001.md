@@ -35,7 +35,7 @@ Activity:
 The result of our walkthrough lesson will be these above screenshots. 
 
 1. We will first start of by talking about the basic structure of flutter applications
-2. We will go into about scaffolds and build widgets. How do they contribute to the screens we create?
+2. We will go into scaffolds and build widgets. How do they contribute to the screens we create?
 3. And then we will slowly walkthrough the app build for each screen, making sure we go over those key terms mentioned above
 4. Things to consider, why is hierarchy important when building flutter apps.
 5. Which of the widgets are responsible for the flow of widgets?
