@@ -42,6 +42,34 @@ The result of our walkthrough lesson will be these above screenshots.
 6. What's the importance of a scaffold and why didn't we not add an App for Login and Signup Screens?
 
 
+### Initialize the App
+
+We want to make sure we are running a Material App, you can follow on how to initiate the app below: 
+
+```dart
+
+import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:instagram/screens/login_screen.dart';
+
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: ScreenUtilInit(designSize: Size(375, 812), child: LoginScreen()),
+    );
+  }
+}
+```
+
+
 Referencing the code: for each page
 
 ```dart 
