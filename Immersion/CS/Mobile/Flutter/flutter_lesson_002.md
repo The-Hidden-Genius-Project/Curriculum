@@ -89,7 +89,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class LoginScreen extends StatefulWidget {
-  const LoginScreen({super.key});
+  final VoidCallback show;
+  const LoginScreen(this.show,{super.key});
+
 
   @override
   State<LoginScreen> createState() => _LoginScreenState();
@@ -116,15 +118,24 @@ class _LoginScreenState extends State<LoginScreen> {
             Center(
               child: Image.asset("images/logo.jpg"),
             ),
+
+            // These widgets below are responsible for the different components of the login page.
+            // We are using abstraction to break it apart into smaller parts.
+
+            // create space 
             SizedBox(height: 120.h),
+
+            // first textfield input for email 
             Textfield(email, Icons.email, 'Email', email_F),
             SizedBox(height: 15.h),
+            // first textfield input for email 
             Textfield(password, Icons.lock, 'Password', password_F),
             forget(),
             SizedBox(height: 15.h),
             login(),
             SizedBox(height: 15.h),
             Have()
+s
           ],
         ),
       ),
