@@ -69,6 +69,15 @@ class MyApp extends StatelessWidget {
 }
 ```
 
+This above code will give you an error because you do not yet have a LoginScreen page. We will go and add the content for the login screen below: 
+
+This should include the Text input field, and buttons to submit the data. No databse yet to save the content. 
+
+
+
+
+
+
 
 Referencing the code: for each page
 
