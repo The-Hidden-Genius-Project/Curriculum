@@ -281,7 +281,7 @@ class _LoginScreen extends State<MyWidget> {
   }
 }
 
-We need to define and create the function below:
+// We need to define and create the function below:
 
 
 
