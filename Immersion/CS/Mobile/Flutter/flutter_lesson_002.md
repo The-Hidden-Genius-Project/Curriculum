@@ -75,42 +75,154 @@ This should include the Text input field, and buttons to submit the data. No dat
 
 
 
+# Video 1
+
+### Table of contents
+1. Login Page
+2. Sign Up Page
 
 
 
+## Login Page
 
-Referencing the code: for each page
+#### packagees
 
-```dart 
+- ScreenUtil (https://pub.dev/packages/flutter_screenutil/install)
+- Firefase Auth (https://pub.dev/packages/firebase_auth/install)
 
-Login Screen:
+You need to add those two packages to your pubspec.yaml file below cupertino_icons: ^1.0.6
+
+```dart
+
+cupertino_icons: ^1.0.6
+flutter_screenutil: ^5.9.1
+firebase_auth: ^4.19.5
+
+```
+
+- Start by creating a Login Screen file (login_screen.dart)
+
+- Import the packages needed. 
+
+```dart
 
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:your_application_name/firebase_service/firebase_auth.dart';
+
+```
+
+- Initialize the state of the application by typing St and then autocompleting StatefulWidget
+
+```dart
+
+class MyWidget extends StatefulWidget {
+  const MyWidget({super.key});
+
+  @override
+  State<MyWidget> createState() => _MyWidgetState();
+}
+
+class _MyWidgetState extends State<MyWidget> {
+  @override
+  Widget build(BuildContext context) {
+    return const Placeholder();
+  }
+}
+
+
+```
+
+You will get a default version of a statefulwidget class that you then need to update MyWidget into LoginScreen, everywhere you see it above. 
+
+Result after updating the class name
+
+```dart
 
 class LoginScreen extends StatefulWidget {
-  final VoidCallback show;
-  const LoginScreen(this.show,{super.key});
-
+  const LoginScreen({super.key});
 
   @override
   State<LoginScreen> createState() => _LoginScreenState();
 }
 
 class _LoginScreenState extends State<LoginScreen> {
+  @override
+  Widget build(BuildContext context) {
+    return const Placeholder();
+  }
+}
+
+```
+
+
+Instead of returning a Placeholder class, we are going to return a Scaffold(), which is predetermined structure of a flutter app (with appbar, body, etc). 
+
+
+
+```dart
+
+class _LoginScreenState extends State<LoginScreen> {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold();
+  }
+}
+
+```
+
+We are going to then move on and add a safe area for the content and wrap it with a column so we can align our content of the login page vertically. 
+
+We are also adding our local variables which will store the users email and password as they input the data. 
+
+```dart
+
+class _LoginScreen extends State<MyWidget> {
+
+  // User data
+
   final email = TextEditingController();
   FocusNode email_F = FocusNode();
 
   final password = TextEditingController();
   FocusNode password_F = FocusNode();
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
       body: SafeArea(
         child: Column(
           children: [
+            // any content that we will have for this screen will go here. 
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+```
+
+
+First we are going to add a sized box and center widget for the logo: 
+
+```dart
+
+class _LoginScreen extends State<MyWidget> {
+
+  // User data
+
+  final email = TextEditingController();
+  FocusNode email_F = FocusNode();
+
+  final password = TextEditingController();
+  FocusNode password_F = FocusNode();
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: SafeArea(
+        child: Column(
+          children: [
+            // any content that we will have for this screen will go here.
             SizedBox(
               width: 96.w,
               height: 100.h,
@@ -118,31 +230,62 @@ class _LoginScreenState extends State<LoginScreen> {
             Center(
               child: Image.asset("images/logo.jpg"),
             ),
-
-            // These widgets below are responsible for the different components of the login page.
-            // We are using abstraction to break it apart into smaller parts.
-
-            // create space 
             SizedBox(height: 120.h),
-
-            // first textfield input for email 
-            Textfield(email, Icons.email, 'Email', email_F),
-            SizedBox(height: 15.h),
-            // first textfield input for email 
-            Textfield(password, Icons.lock, 'Password', password_F),
-            forget(),
-            SizedBox(height: 15.h),
-            login(),
-            SizedBox(height: 15.h),
-            Have()
-s
           ],
         ),
       ),
     );
   }
+}
 
-  Widget Textfield(TextEditingController controller, IconData icon, String type,
+```
+
+
+Next we are going to create a custom Textfield widget that will be responsible for interacting with the user to login. 
+
+When you first enter the function, you should receive an error. 
+
+
+
+```dart
+
+class _LoginScreen extends State<MyWidget> {
+
+  // User data
+
+  final email = TextEditingController();
+  FocusNode email_F = FocusNode();
+
+  final password = TextEditingController();
+  FocusNode password_F = FocusNode();
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: SafeArea(
+        child: Column(
+          children: [
+            // any content that we will have for this screen will go here.
+            SizedBox(
+              width: 96.w,
+              height: 100.h,
+            ),
+            Center(
+              child: Image.asset("images/logo.jpg"),
+            ),
+            SizedBox(height: 120.h),
+            Textfield(email, Icons.email, 'Email', email_F),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+We need to define and create the function below:
+
+
+
+Widget Textfield(TextEditingController controller, IconData icon, String type,
       FocusNode focus) {
     return Container(
       child: Padding(
@@ -175,294 +318,40 @@ s
     );
   }
 
-  Padding forget() {
-    return Padding(
-      padding: EdgeInsets.only(left: 230.w),
-      child: GestureDetector(
-        onTap: () {},
-        child: Text(
-          'Forgot password?',
-          style: TextStyle(
-            fontSize: 13.sp,
-            color: Colors.blue,
-            fontWeight: FontWeight.w500,
-          ),
-        ),
-      ),
-    );
-  }
-
-
-  Widget login() {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 10.w),
-      child: Container(
-        alignment: Alignment.center,
-        width: double.infinity,
-        height: 44.h,
-        decoration: BoxDecoration(
-          color: Colors.black,
-          borderRadius: BorderRadius.circular(10.r),
-        ),
-        child: Text(
-          'Login',
-          style: TextStyle(
-            fontSize: 23.sp,
-            color: Colors.white,
-            fontWeight: FontWeight.bold,
-          ),
-        ),
-      ),
-    );
-  }
-
-  Widget Have() {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 10.w),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.end,
-        children: [
-          Text(
-            "Don't have account?  ",
-            style: TextStyle(
-              fontSize: 14.sp,
-              color: Colors.grey,
-            ),
-          ),
-          Text(
-            "Sign up ",
-            style: TextStyle(
-                fontSize: 15.sp,
-                color: Colors.blue,
-                fontWeight: FontWeight.bold),
-          ),
-        ],
-      ),
-    );
-  }
-
-}
-
 
 ```
 
 
---- 
 
 
-Signup Screen
 
 
-```dart
 
-import 'dart:io';
 
-import 'package:flutter/material.dart';
-import 'package:flutter_instagram_clone/data/firebase_service/firebase_auth.dart';
-import 'package:flutter_instagram_clone/util/dialog.dart';
-import 'package:flutter_instagram_clone/util/exeption.dart';
-import 'package:flutter_instagram_clone/util/imagepicker.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-class SignupScreen extends StatefulWidget {
-  final VoidCallback show;
-  SignupScreen(this.show, {super.key});
 
-  @override
-  State<SignupScreen> createState() => _SignupScreenState();
-}
 
-class _SignupScreenState extends State<SignupScreen> {
-  final email = TextEditingController();
-  FocusNode email_F = FocusNode();
-  final password = TextEditingController();
-  FocusNode password_F = FocusNode();
-  final passwordConfirme = TextEditingController();
-  FocusNode passwordConfirme_F = FocusNode();
-  final username = TextEditingController();
-  FocusNode username_F = FocusNode();
-  final bio = TextEditingController();
-  FocusNode bio_F = FocusNode();
-  File? _imageFile;
-  @override
-  void dispose() {
-    // TODO: implement dispose
-    super.dispose();
-    email.dispose();
-    password.dispose();
-    passwordConfirme.dispose();
-    username.dispose();
-    bio.dispose();
-  }
 
-  Widget build(BuildContext context) {
-    return Scaffold(
-      resizeToAvoidBottomInset: false,
-      backgroundColor: Colors.white,
-      body: SafeArea(
-        child: Column(
-          children: [
-            SizedBox(width: 96.w, height: 10.h),
-            Center(
-              child: Image.asset('images/logo.jpg'),
-            ),
-            SizedBox(width: 96.w, height: 70.h),
-            InkWell(
-              onTap: () async {
-                File _imagefilee = await ImagePickerr().uploadImage('gallery');
-                setState(() {
-                  _imageFile = _imagefilee;
-                });
-              },
-              child: CircleAvatar(
-                radius: 36.r,
-                backgroundColor: Colors.grey,
-                child: _imageFile == null
-                    ? CircleAvatar(
-                        radius: 34.r,
-                        backgroundImage: AssetImage('images/person.png'),
-                        backgroundColor: Colors.grey.shade200,
-                      )
-                    : CircleAvatar(
-                        radius: 34.r,
-                        backgroundImage: Image.file(
-                          _imageFile!,
-                          fit: BoxFit.cover,
-                        ).image,
-                        backgroundColor: Colors.grey.shade200,
-                      ),
-              ),
-            ),
-            SizedBox(height: 40.h),
-            Textfild(email, email_F, 'Email', Icons.email),
-            SizedBox(height: 15.h),
-            Textfild(username, username_F, 'username', Icons.person),
-            SizedBox(height: 15.h),
-            Textfild(bio, bio_F, 'bio', Icons.abc),
-            SizedBox(height: 15.h),
-            Textfild(password, password_F, 'Password', Icons.lock),
-            SizedBox(height: 15.h),
-            Textfild(passwordConfirme, passwordConfirme_F, 'PasswordConfirme',
-                Icons.lock),
-            SizedBox(height: 15.h),
-            Signup(),
-            SizedBox(height: 15.h),
-            Have()
-          ],
-        ),
-      ),
-    );
-  }
 
-  Widget Have() {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 10.w),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.end,
-        children: [
-          Text(
-            "Don you have account?  ",
-            style: TextStyle(
-              fontSize: 14.sp,
-              color: Colors.grey,
-            ),
-          ),
-          GestureDetector(
-            onTap: widget.show,
-            child: Text(
-              "Login ",
-              style: TextStyle(
-                  fontSize: 15.sp,
-                  color: Colors.blue,
-                  fontWeight: FontWeight.bold),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
 
-  Widget Signup() {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 10.w),
-      child: InkWell(
-        onTap: () async {
-          try {
-            await Authentication().Signup(
-              email: email.text,
-              password: password.text,
-              passwordConfirme: passwordConfirme.text,
-              username: username.text,
-              bio: bio.text,
-              profile: _imageFile ?? File(''),
-            );
-          } on exceptions catch (e) {
-            dialogBuilder(context, e.message);
-          }
-        },
-        child: Container(
-          alignment: Alignment.center,
-          width: double.infinity,
-          height: 44.h,
-          decoration: BoxDecoration(
-            color: Colors.black,
-            borderRadius: BorderRadius.circular(10.r),
-          ),
-          child: Text(
-            'Sign up',
-            style: TextStyle(
-              fontSize: 23.sp,
-              color: Colors.white,
-              fontWeight: FontWeight.bold,
-            ),
-          ),
-        ),
-      ),
-    );
-  }
 
-  Padding Textfild(TextEditingController controll, FocusNode focusNode,
-      String typename, IconData icon) {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 10.w),
-      child: Container(
-        height: 44.h,
-        decoration: BoxDecoration(
-          color: Colors.white,
-          borderRadius: BorderRadius.circular(5.r),
-        ),
-        child: TextField(
-          style: TextStyle(fontSize: 18.sp, color: Colors.black),
-          controller: controll,
-          focusNode: focusNode,
-          decoration: InputDecoration(
-            hintText: typename,
-            prefixIcon: Icon(
-              icon,
-              color: focusNode.hasFocus ? Colors.black : Colors.grey[600],
-            ),
-            contentPadding:
-                EdgeInsets.symmetric(horizontal: 15.w, vertical: 15.h),
-            enabledBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(5.r),
-              borderSide: BorderSide(
-                width: 2.w,
-                color: Colors.grey,
-              ),
-            ),
-            focusedBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(5.r),
-              borderSide: BorderSide(
-                width: 2.w,
-                color: Colors.black,
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
 
-```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
