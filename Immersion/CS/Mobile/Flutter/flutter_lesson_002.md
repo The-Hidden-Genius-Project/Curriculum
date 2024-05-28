@@ -322,17 +322,313 @@ Widget Textfield(TextEditingController controller, IconData icon, String type,
 ```
 
 
+Next we need to add the forget button. I'm going to only grab the buildwidget in here so we don't copy over and over again. 
 
 
 
+```dart 
+Widget build(BuildContext context) {
+    return Scaffold(
+      body: SafeArea(
+        child: Column(
+          children: [
+            // any content that we will have for this screen will go here.
+            SizedBox(
+              width: 96.w,
+              height: 100.h,
+            ),
+            Center(
+              child: Image.asset("images/logo.jpg"),
+            ),
+            SizedBox(height: 120.h),
+            Textfield(email, Icons.email, 'Email', email_F),
+
+            // new
+
+            forget(),
+            SizedBox(height: 15.h),
+          ],
+        ),
+      ),
+    );
+
+....
+
+
+// we need to define the function in the same way below:
+
+Padding forget() {
+    return Padding(
+      padding: EdgeInsets.only(left: 230.w),
+      child: GestureDetector(
+        onTap: () {},
+        child: Text(
+          'Forgot password?',
+          style: TextStyle(
+            fontSize: 13.sp,
+            color: Colors.blue,
+            fontWeight: FontWeight.w500,
+          ),
+        ),
+      ),
+    );
+  }
+
+....
+
+``` 
+
+Next we need to add the login and signup leading buttons to finish the login page. 
 
 
 
+``` 
+Widget build(BuildContext context) {
+    return Scaffold(
+      body: SafeArea(
+        child: Column(
+          children: [
+            // any content that we will have for this screen will go here.
+            SizedBox(
+              width: 96.w,
+              height: 100.h,
+            ),
+            Center(
+              child: Image.asset("images/logo.jpg"),
+            ),
+            SizedBox(height: 120.h),
+            Textfield(email, Icons.email, 'Email', email_F),
+            forget(),
+            SizedBox(height: 15.h),
+
+            // new
+
+            login(),
+            SizedBox(height: 15.h),
+            Have()
+          ],
+        ),
+      ),
+    );
+
+....
+
+// below we need to define both widget functions:
+
+Widget login() {
+    return Padding(
+      padding: EdgeInsets.symmetric(horizontal: 10.w),
+      child: Container(
+        alignment: Alignment.center,
+        width: double.infinity,
+        height: 44.h,
+        decoration: BoxDecoration(
+          color: Colors.black,
+          borderRadius: BorderRadius.circular(10.r),
+        ),
+        child: Text(
+          'Login',
+          style: TextStyle(
+            fontSize: 23.sp,
+            color: Colors.white,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+      ),
+    );
+  }
 
 
+  ....
 
 
+  Widget Have() {
+    return Padding(
+      padding: EdgeInsets.symmetric(horizontal: 10.w),
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.end,
+        children: [
+          Text(
+            "Don't have account?  ",
+            style: TextStyle(
+              fontSize: 14.sp,
+              color: Colors.grey,
+            ),
+          ),
+          GestureDetector(
+            onTap: widget.show,
+            child: Text(
+              "Sign Up",
+              style: TextStyle(
+                  fontSize: 15.sp,
+                  color: Colors.blue,
+                  fontWeight: FontWeight.bold),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
 
+```
+
+That completes our login screen flutter page. 
+
+After everything is compliled and put together, you should have the following code below: 
+
+
+```dart
+import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+
+class LoginScreen extends StatefulWidget {
+  final VoidCallback show;
+  const LoginScreen(this.show,{super.key});
+
+  @override
+  State<LoginScreen> createState() => _LoginScreenState();
+}
+
+class _LoginScreenState extends State<LoginScreen> {
+  final email = TextEditingController();
+  FocusNode email_F = FocusNode();
+
+  final password = TextEditingController();
+  FocusNode password_F = FocusNode();
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Colors.white,
+      body: SafeArea(
+        child: Column(
+          children: [
+            SizedBox(
+              width: 96.w,
+              height: 100.h,
+            ),
+            Center(
+              child: Image.asset("images/logo.jpg"),
+            ),
+            SizedBox(height: 120.h),
+            Textfield(email, Icons.email, 'Email', email_F),
+            SizedBox(height: 15.h),
+            Textfield(password, Icons.lock, 'Password', password_F),
+            forget(),
+            SizedBox(height: 15.h),
+            login(),
+            SizedBox(height: 15.h),
+            Have()
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget Textfield(TextEditingController controller, IconData icon, String type,
+      FocusNode focus) {
+    return Container(
+      child: Padding(
+        padding: EdgeInsets.symmetric(horizontal: 10.w),
+        child: TextField(
+          style: TextStyle(fontSize: 18.sp, color: Colors.black),
+          controller: controller,
+          focusNode: focus,
+          decoration: InputDecoration(
+              hintText: type,
+              prefixIcon: Icon(icon,
+                  color: focus.hasFocus ? Colors.black : Colors.grey),
+              contentPadding:
+                  EdgeInsets.symmetric(horizontal: 15.w, vertical: 15.h),
+              enabledBorder: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(5.r),
+                borderSide: BorderSide(
+                  color: Colors.grey,
+                  width: 2.w,
+                ),
+              ),
+              focusedBorder: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(5.r),
+                  borderSide: BorderSide(
+                    color: Colors.black,
+                    width: 2.w,
+                  ))),
+        ),
+      ),
+    );
+  }
+
+  Padding forget() {
+    return Padding(
+      padding: EdgeInsets.only(left: 230.w),
+      child: GestureDetector(
+        onTap: () {},
+        child: Text(
+          'Forgot password?',
+          style: TextStyle(
+            fontSize: 13.sp,
+            color: Colors.blue,
+            fontWeight: FontWeight.w500,
+          ),
+        ),
+      ),
+    );
+  }
+
+
+  Widget login() {
+    return Padding(
+      padding: EdgeInsets.symmetric(horizontal: 10.w),
+      child: Container(
+        alignment: Alignment.center,
+        width: double.infinity,
+        height: 44.h,
+        decoration: BoxDecoration(
+          color: Colors.black,
+          borderRadius: BorderRadius.circular(10.r),
+        ),
+        child: Text(
+          'Login',
+          style: TextStyle(
+            fontSize: 23.sp,
+            color: Colors.white,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget Have() {
+    return Padding(
+      padding: EdgeInsets.symmetric(horizontal: 10.w),
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.end,
+        children: [
+          Text(
+            "Don't have account?  ",
+            style: TextStyle(
+              fontSize: 14.sp,
+              color: Colors.grey,
+            ),
+          ),
+          GestureDetector(
+            onTap: widget.show,
+            child: Text(
+              "Sign Up",
+              style: TextStyle(
+                  fontSize: 15.sp,
+                  color: Colors.blue,
+                  fontWeight: FontWeight.bold),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+}
+```
 
 
 
