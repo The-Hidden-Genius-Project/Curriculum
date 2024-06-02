@@ -5,6 +5,8 @@ We will start by building the basics and start integrating a database to see the
 
 Here is a brewk down for the next 3 weeks: 
 
+Lesson reference: https://www.youtube.com/watch?v=M9OPi53xRgE&list=PLNtn1FgzEKBBSHG6noFTyTTSas5oNn5t0&index=1
+
 
 ## Weeks 1-3
 
