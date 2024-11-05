@@ -1,4 +1,3 @@
-Here is a consolidated lesson plan for **Week 6: Working with APIs** for a single session, including code samples.
 
 ---
 
