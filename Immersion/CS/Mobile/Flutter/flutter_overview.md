@@ -2,7 +2,7 @@ Here’s a one-page overview of the 10-week Flutter Unit Plan for high school st
 
 ---
 
-## **Flutter App Development: 10-Week Unit Overview**
+## **Flutter App Development: 8-Week Unit Overview**
 
 ### **Unit Objective**
 Students will learn to build cross-platform mobile applications using Flutter. The course covers app design, development, state management, API integration, and local storage, culminating in a final project.
@@ -43,13 +43,6 @@ Students will learn to build cross-platform mobile applications using Flutter. T
   - Add animations and custom theming to apps
   - Implement animated transitions and effects
 
-- **Week 9: Testing & Debugging**
-  - Debug Flutter apps and write unit tests
-  - Optimize app performance
-
-- **Week 10: Final Project**
-  - Plan, develop, and present a unique app project
-  - Receive feedback and reflect on the development process
 
 ---
 
