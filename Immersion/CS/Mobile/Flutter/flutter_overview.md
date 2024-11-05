@@ -1,4 +1,4 @@
-Here’s a one-page overview of the 10-week Flutter Unit Plan for high school students:
+Here’s a one-page overview of the 8-week Flutter Unit Plan for high school students:
 
 ---
 
