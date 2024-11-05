@@ -1,4 +1,3 @@
-Here's a consolidated lesson plan for **Week 1: Introduction to Flutter & Dart** for a single session.
 
 ---
 
