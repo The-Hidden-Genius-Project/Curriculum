@@ -1,147 +1,61 @@
-# Flutter Setup + Basic Demo App
+Here’s a consolidated lesson plan for **Week 2: Flutter Basics** for a single session.
 
-Our goal today is to make sure folks are ready to build flutter mobile applications on their computer. 
+---
 
-1. Download and setup Flutter
-2. Download and setup newest Mac OS
-3. Download and setup xcode and simulator
+## **Week 2: Flutter Basics**
 
+### **Session Duration**
+- **90-120 minutes** (adjust based on your schedule)
 
-# Flutter Demo
+---
 
-Build a flutter application and update the header, middle text, and run the app. 
+### **Session Objective**
+By the end of the session, students will understand Flutter’s architecture, the difference between stateless and stateful widgets, and how to create basic UI layouts using Flutter.
 
-Customize it as much as you can to get a feel of the flutter + dart environment. 
+---
 
+### **Materials Needed**
+- Computers with Flutter installed
+- Projector/whiteboard
+- Sample code snippets
+- Internet access (for live coding and troubleshooting)
 
-```dart
+---
 
+### **Lesson Plan Outline**
 
-import 'package:flutter/material.dart';
+1. **Introduction to Flutter Architecture** (15-20 minutes)
+   - **Warm-Up Discussion**: Recap the previous session on Dart and ask students about any difficulties they faced. Use this time to review key Dart concepts if needed.
+   - **Lecture**: Introduce Flutter’s architecture, covering key components like the widget tree, Material Design, and the importance of widgets in building a UI.
+   - **Discussion**: Explain the app lifecycle and the roles of stateless and stateful widgets.
 
-void main() {
-  runApp(const MyApp());
-}
+2. **Creating Your First Flutter App** (20-30 minutes)
+   - **Demo**: Guide students through creating a basic “Hello World” app using Flutter. Explain the structure of a Flutter project, including `main.dart`, and how to run the app on an emulator or physical device.
+   - **Hands-On Activity**: Students follow along and build their first Flutter app. Ensure everyone successfully runs the app and understands the code structure.
+   - **Explanation**: Discuss the difference between stateless and stateful widgets, using simple examples to illustrate how state is managed.
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+3. **Exploring Layouts and UI Elements** (30-40 minutes)
+   - **Lecture**: Introduce basic layout widgets, such as `Container`, `Column`, `Row`, and how to use `Padding` and `Margin` for spacing. Explain the principles of designing responsive and clean UIs.
+   - **Demo**: Build a simple UI using layout widgets. For example, design a basic profile page layout with a `Column` and `Row`.
+   - **Guided Practice**: Have students create a static UI of their own, incorporating at least three different layout widgets. Provide guidance and help as needed.
 
-  // This widget is the root of your application.
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        // This is the theme of your application.
-        //
-        // TRY THIS: Try running your application with "flutter run". You'll see
-        // the application has a purple toolbar. Then, without quitting the app,
-        // try changing the seedColor in the colorScheme below to Colors.green
-        // and then invoke "hot reload" (save your changes or press the "hot
-        // reload" button in a Flutter-supported IDE, or press "r" if you used
-        // the command line to start the app).
-        //
-        // Notice that the counter didn't reset back to zero; the application
-        // state is not lost during the reload. To reset the state, use hot
-        // restart instead.
-        //
-        // This works for code too, not just values: Most code changes can be
-        // tested with just a hot reload.
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-        useMaterial3: true,
-      ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
-    );
-  }
-}
+4. **Wrap-Up & Homework Assignment** (10-15 minutes)
+   - **Recap Key Concepts**: Review the key points about Flutter architecture, the widget tree, and basic layouts.
+   - **Q&A Session**: Address any questions or challenges students faced during the session.
+   - **Homework**: Assign a task where students design a static UI for a simple app (e.g., a simple profile page or a layout with text and images). They should use at least three different layout elements and practice customizing widgets.
 
-class MyHomePage extends StatefulWidget {
-  const MyHomePage({super.key, required this.title});
+---
 
-  // This widget is the home page of your application. It is stateful, meaning
-  // that it has a State object (defined below) that contains fields that affect
-  // how it looks.
+### **Assessment & Reflection**
+- **Class Participation**: Check engagement during the lecture and hands-on coding activities.
+- **Homework Review**: Collect and review the UI designs in the next session to ensure students are applying the concepts correctly.
+- **Reflection**: Encourage students to write a brief note about what they learned, any challenges they faced, and one thing they’d like to understand better.
 
-  // This class is the configuration for the state. It holds the values (in this
-  // case the title) provided by the parent (in this case the App widget) and
-  // used by the build method of the State. Fields in a Widget subclass are
-  // always marked "final".
+### **Resources**
+- **Documentation**: Flutter Widget Catalog (https://flutter.dev/docs/development/ui/widgets)
+- **Tools**: Android Studio/VS Code, Flutter SDK
+- **Additional Help**: Provide links to Flutter tutorials or community forums for extra support.
 
-  final String title;
+---
 
-  @override
-  State<MyHomePage> createState() => _MyHomePageState();
-}
-
-class _MyHomePageState extends State<MyHomePage> {
-  int _counter = 0;
-
-  void _incrementCounter() {
-    setState(() {
-      // This call to setState tells the Flutter framework that something has
-      // changed in this State, which causes it to rerun the build method below
-      // so that the display can reflect the updated values. If we changed
-      // _counter without calling setState(), then the build method would not be
-      // called again, and so nothing would appear to happen.
-      _counter++;
-    });
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    // This method is rerun every time setState is called, for instance as done
-    // by the _incrementCounter method above.
-    //
-    // The Flutter framework has been optimized to make rerunning build methods
-    // fast, so that you can just rebuild anything that needs updating rather
-    // than having to individually change instances of widgets.
-    return Scaffold(
-      appBar: AppBar(
-        // TRY THIS: Try changing the color here to a specific color (to
-        // Colors.amber, perhaps?) and trigger a hot reload to see the AppBar
-        // change color while the other colors stay the same.
-        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        // Here we take the value from the MyHomePage object that was created by
-        // the App.build method, and use it to set our appbar title.
-        title: Text(widget.title),
-      ),
-      body: Center(
-        // Center is a layout widget. It takes a single child and positions it
-        // in the middle of the parent.
-        child: Column(
-          // Column is also a layout widget. It takes a list of children and
-          // arranges them vertically. By default, it sizes itself to fit its
-          // children horizontally, and tries to be as tall as its parent.
-          //
-          // Column has various properties to control how it sizes itself and
-          // how it positions its children. Here we use mainAxisAlignment to
-          // center the children vertically; the main axis here is the vertical
-          // axis because Columns are vertical (the cross axis would be
-          // horizontal).
-          //
-          // TRY THIS: Invoke "debug painting" (choose the "Toggle Debug Paint"
-          // action in the IDE, or press "p" in the console), to see the
-          // wireframe for each widget.
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: <Widget>[
-            const Text(
-              'You have pushed the button this many times:',
-            ),
-            Text(
-              '$_counter',
-              style: Theme.of(context).textTheme.headlineMedium,
-            ),
-          ],
-        ),
-      ),
-      floatingActionButton: FloatingActionButton(
-        onPressed: _incrementCounter,
-        tooltip: 'Increment',
-        child: const Icon(Icons.add),
-      ), // This trailing comma makes auto-formatting nicer for build methods.
-    );
-  }
-}
-
-
-```
+This session plan covers all essential aspects of Week 2 and ensures students are well-prepared to move forward in developing more complex apps.
