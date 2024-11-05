@@ -1,4 +1,3 @@
-Here’s a consolidated lesson plan for **Week 5: Lists & Grids** for a single session, including code samples.
 
 ---
 
