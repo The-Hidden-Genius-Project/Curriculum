@@ -1,4 +1,3 @@
-Here’s a consolidated lesson plan for **Week 4: Navigation & Routing** for a single session, including code samples.
 
 ---
 
