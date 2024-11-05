@@ -1,4 +1,3 @@
-Here's a consolidated lesson plan for **Week 3: State Management & User Interaction** with code samples for a single session.
 
 ---
 
