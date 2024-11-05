@@ -1,920 +1,284 @@
-# Build the Login + Signup UI
-
-Our goal is to understand a few of the basic tools we use to build mobile apps. 
-
-**Widgets** - building blocks of flutter apps, they are akin to lego blocks in that they help construct something bigger by fitting well with each other
-
-#### Key Terms
-
-**Container** - A box container that houses content
-
-**Column** - A box that aligns content vertically. Content flows from top to bottom
-
-**Row** - A box that aligns content horizonatally. Content flows from left to right
-
-**Center** - A box that centers content to the center of the device
-
-**Text** - A box that contains text 
-
-**Textfield** - A box that accepts text from the user like a sign-in form
-
-**Partial** - Content that you link together from another source file
-
-**Abstraction** - Breaking a big problem into smaller problems and bringing them together 
-
-
-We are going to use this tools to build our first login UI
-
-
-<img width="333" alt="Screenshot 2024-05-13 at 2 16 50 PM" src="https://github.com/Hgp-GeniusLabs/Curriculum/assets/31968175/e40414e1-8093-4563-8fc3-02feadc83e54">
-<img width="320" alt="Screenshot 2024-05-13 at 2 17 09 PM" src="https://github.com/Hgp-GeniusLabs/Curriculum/assets/31968175/a8273baf-c473-4afa-bbfd-9e6415c0e635">
-
-
-Activity: 
-
-The result of our walkthrough lesson will be these above screenshots. 
-
-1. We will first start of by talking about the basic structure of flutter applications
-2. We will go into scaffolds and build widgets. How do they contribute to the screens we create?
-3. And then we will slowly walkthrough the app build for each screen, making sure we go over those key terms mentioned above
-4. Things to consider, why is hierarchy important when building flutter apps.
-5. Which of the widgets are responsible for the flow of widgets?
-6. What's the importance of a scaffold and why didn't we not add an App for Login and Signup Screens?
-
-
-### Initialize the App
-
-We want to make sure we are running a Material App, you can follow on how to initiate the app below: 
-
-```dart
-
-import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:instagram/screens/login_screen.dart';
-
-void main() {
-  runApp(const MyApp());
-}
-
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return const MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: ScreenUtilInit(designSize: Size(375, 812), child: LoginScreen()),
-    );
-  }
-}
-```
-
-This above code will give you an error because you do not yet have a LoginScreen page. We will go and add the content for the login screen below: 
-
-This should include the Text input field, and buttons to submit the data. No databse yet to save the content. 
-
-
-
-# Video 1
-
-### Table of contents
-1. Login Page
-2. Sign Up Page
-
-
-
-## Login Page
-
-#### packagees
-
-- ScreenUtil (https://pub.dev/packages/flutter_screenutil/install)
-- Firefase Auth (https://pub.dev/packages/firebase_auth/install)
-
-You need to add those two packages to your pubspec.yaml file below cupertino_icons: ^1.0.6
-
-```dart
-
-cupertino_icons: ^1.0.6
-flutter_screenutil: ^5.9.1
-firebase_auth: ^4.19.5
-
-```
-
-- Start by creating a Login Screen file (login_screen.dart)
-
-- Import the packages needed. 
-
-```dart
-
-import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:your_application_name/firebase_service/firebase_auth.dart';
-
-```
-
-- Initialize the state of the application by typing St and then autocompleting StatefulWidget
-
-```dart
-
-class MyWidget extends StatefulWidget {
-  const MyWidget({super.key});
-
-  @override
-  State<MyWidget> createState() => _MyWidgetState();
-}
-
-class _MyWidgetState extends State<MyWidget> {
-  @override
-  Widget build(BuildContext context) {
-    return const Placeholder();
-  }
-}
-
-
-```
-
-You will get a default version of a statefulwidget class that you then need to update MyWidget into LoginScreen, everywhere you see it above. 
-
-Result after updating the class name
-
-```dart
-
-class LoginScreen extends StatefulWidget {
-  const LoginScreen({super.key});
-
-  @override
-  State<LoginScreen> createState() => _LoginScreenState();
-}
-
-class _LoginScreenState extends State<LoginScreen> {
-  @override
-  Widget build(BuildContext context) {
-    return const Placeholder();
-  }
-}
-
-```
-
-
-Instead of returning a Placeholder class, we are going to return a Scaffold(), which is predetermined structure of a flutter app (with appbar, body, etc). 
-
-
-
-```dart
-
-class _LoginScreenState extends State<LoginScreen> {
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold();
-  }
-}
-
-```
-
-We are going to then move on and add a safe area for the content and wrap it with a column so we can align our content of the login page vertically. 
-
-We are also adding our local variables which will store the users email and password as they input the data. 
-
-```dart
-
-class _LoginScreen extends State<MyWidget> {
-
-  // User data
-
-  final email = TextEditingController();
-  FocusNode email_F = FocusNode();
-
-  final password = TextEditingController();
-  FocusNode password_F = FocusNode();
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      body: SafeArea(
-        child: Column(
-          children: [
-            // any content that we will have for this screen will go here. 
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-```
-
-
-First we are going to add a sized box and center widget for the logo: 
-
-```dart
-
-class _LoginScreen extends State<MyWidget> {
-
-  // User data
-
-  final email = TextEditingController();
-  FocusNode email_F = FocusNode();
-
-  final password = TextEditingController();
-  FocusNode password_F = FocusNode();
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      body: SafeArea(
-        child: Column(
-          children: [
-            // any content that we will have for this screen will go here.
-            SizedBox(
-              width: 96.w,
-              height: 100.h,
-            ),
-            Center(
-              child: Image.asset("images/logo.jpg"),
-            ),
-            SizedBox(height: 120.h),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-```
-
-
-Next we are going to create a custom Textfield widget that will be responsible for interacting with the user to login. 
-
-When you first enter the function, you should receive an error. 
-
-
-
-```dart
-
-class _LoginScreen extends State<MyWidget> {
-
-  // User data
-
-  final email = TextEditingController();
-  FocusNode email_F = FocusNode();
-
-  final password = TextEditingController();
-  FocusNode password_F = FocusNode();
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      body: SafeArea(
-        child: Column(
-          children: [
-            // any content that we will have for this screen will go here.
-            SizedBox(
-              width: 96.w,
-              height: 100.h,
-            ),
-            Center(
-              child: Image.asset("images/logo.jpg"),
-            ),
-            SizedBox(height: 120.h),
-            Textfield(email, Icons.email, 'Email', email_F),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-// We need to define and create the function below:
-
-
-
-Widget Textfield(TextEditingController controller, IconData icon, String type,
-      FocusNode focus) {
-    return Container(
-      child: Padding(
-        padding: EdgeInsets.symmetric(horizontal: 10.w),
-        child: TextField(
-          style: TextStyle(fontSize: 18.sp, color: Colors.black),
-          controller: controller,
-          focusNode: focus,
-          decoration: InputDecoration(
-              hintText: type,
-              prefixIcon: Icon(icon,
-                  color: focus.hasFocus ? Colors.black : Colors.grey),
-              contentPadding:
-                  EdgeInsets.symmetric(horizontal: 15.w, vertical: 15.h),
-              enabledBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(5.r),
-                borderSide: BorderSide(
-                  color: Colors.grey,
-                  width: 2.w,
-                ),
-              ),
-              focusedBorder: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(5.r),
-                  borderSide: BorderSide(
-                    color: Colors.black,
-                    width: 2.w,
-                  ))),
-        ),
-      ),
-    );
-  }
-
-
-```
-
-
-Next we need to add the forget button. I'm going to only grab the buildwidget in here so we don't copy over and over again. 
-
-
-
-```dart 
-Widget build(BuildContext context) {
-    return Scaffold(
-      body: SafeArea(
-        child: Column(
-          children: [
-            // any content that we will have for this screen will go here.
-            SizedBox(
-              width: 96.w,
-              height: 100.h,
-            ),
-            Center(
-              child: Image.asset("images/logo.jpg"),
-            ),
-            SizedBox(height: 120.h),
-            Textfield(email, Icons.email, 'Email', email_F),
-
-            // new
-
-            forget(),
-            SizedBox(height: 15.h),
-          ],
-        ),
-      ),
-    );
-
-....
-
-
-// we need to define the function in the same way below:
-
-Padding forget() {
-    return Padding(
-      padding: EdgeInsets.only(left: 230.w),
-      child: GestureDetector(
-        onTap: () {},
-        child: Text(
-          'Forgot password?',
-          style: TextStyle(
-            fontSize: 13.sp,
-            color: Colors.blue,
-            fontWeight: FontWeight.w500,
-          ),
-        ),
-      ),
-    );
-  }
-
-....
-
-``` 
-
-Next we need to add the login and signup leading buttons to finish the login page. 
-
-
-
-```dart
-Widget build(BuildContext context) {
-    return Scaffold(
-      body: SafeArea(
-        child: Column(
-          children: [
-            // any content that we will have for this screen will go here.
-            SizedBox(
-              width: 96.w,
-              height: 100.h,
-            ),
-            Center(
-              child: Image.asset("images/logo.jpg"),
-            ),
-            SizedBox(height: 120.h),
-            Textfield(email, Icons.email, 'Email', email_F),
-            forget(),
-            SizedBox(height: 15.h),
-
-            // new
-
-            login(),
-            SizedBox(height: 15.h),
-            Have()
-          ],
-        ),
-      ),
-    );
-
-....
-
-// below we need to define both widget functions:
-
-Widget login() {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 10.w),
-      child: Container(
-        alignment: Alignment.center,
-        width: double.infinity,
-        height: 44.h,
-        decoration: BoxDecoration(
-          color: Colors.black,
-          borderRadius: BorderRadius.circular(10.r),
-        ),
-        child: Text(
-          'Login',
-          style: TextStyle(
-            fontSize: 23.sp,
-            color: Colors.white,
-            fontWeight: FontWeight.bold,
-          ),
-        ),
-      ),
-    );
-  }
-
-
-  ....
-
-
-  Widget Have() {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 10.w),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.end,
-        children: [
-          Text(
-            "Don't have account?  ",
-            style: TextStyle(
-              fontSize: 14.sp,
-              color: Colors.grey,
-            ),
-          ),
-          GestureDetector(
-            onTap: widget.show,
-            child: Text(
-              "Sign Up",
-              style: TextStyle(
-                  fontSize: 15.sp,
-                  color: Colors.blue,
-                  fontWeight: FontWeight.bold),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-```
-
-That completes our login screen flutter page. 
-
-After everything is compliled and put together, you should have the following code below: 
-
-
-```dart
-import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
-
-class LoginScreen extends StatefulWidget {
-
-  // we will explain this later down
-  final VoidCallback show;
-  const LoginScreen(this.show,{super.key});
-
-  @override
-  State<LoginScreen> createState() => _LoginScreenState();
-}
-
-class _LoginScreenState extends State<LoginScreen> {
-  final email = TextEditingController();
-  FocusNode email_F = FocusNode();
-
-  final password = TextEditingController();
-  FocusNode password_F = FocusNode();
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: Colors.white,
-      body: SafeArea(
-        child: Column(
-          children: [
-            SizedBox(
-              width: 96.w,
-              height: 100.h,
-            ),
-            Center(
-              child: Image.asset("images/logo.jpg"),
-            ),
-            SizedBox(height: 120.h),
-            Textfield(email, Icons.email, 'Email', email_F),
-            SizedBox(height: 15.h),
-            Textfield(password, Icons.lock, 'Password', password_F),
-            forget(),
-            SizedBox(height: 15.h),
-            login(),
-            SizedBox(height: 15.h),
-            Have()
-          ],
-        ),
-      ),
-    );
-  }
-
-  Widget Textfield(TextEditingController controller, IconData icon, String type,
-      FocusNode focus) {
-    return Container(
-      child: Padding(
-        padding: EdgeInsets.symmetric(horizontal: 10.w),
-        child: TextField(
-          style: TextStyle(fontSize: 18.sp, color: Colors.black),
-          controller: controller,
-          focusNode: focus,
-          decoration: InputDecoration(
-              hintText: type,
-              prefixIcon: Icon(icon,
-                  color: focus.hasFocus ? Colors.black : Colors.grey),
-              contentPadding:
-                  EdgeInsets.symmetric(horizontal: 15.w, vertical: 15.h),
-              enabledBorder: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(5.r),
-                borderSide: BorderSide(
-                  color: Colors.grey,
-                  width: 2.w,
-                ),
-              ),
-              focusedBorder: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(5.r),
-                  borderSide: BorderSide(
-                    color: Colors.black,
-                    width: 2.w,
-                  ))),
-        ),
-      ),
-    );
-  }
-
-  Padding forget() {
-    return Padding(
-      padding: EdgeInsets.only(left: 230.w),
-      child: GestureDetector(
-        onTap: () {},
-        child: Text(
-          'Forgot password?',
-          style: TextStyle(
-            fontSize: 13.sp,
-            color: Colors.blue,
-            fontWeight: FontWeight.w500,
-          ),
-        ),
-      ),
-    );
-  }
-
-
-  Widget login() {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 10.w),
-      child: Container(
-        alignment: Alignment.center,
-        width: double.infinity,
-        height: 44.h,
-        decoration: BoxDecoration(
-          color: Colors.black,
-          borderRadius: BorderRadius.circular(10.r),
-        ),
-        child: Text(
-          'Login',
-          style: TextStyle(
-            fontSize: 23.sp,
-            color: Colors.white,
-            fontWeight: FontWeight.bold,
-          ),
-        ),
-      ),
-    );
-  }
-
-  Widget Have() {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 10.w),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.end,
-        children: [
-          Text(
-            "Don't have account?  ",
-            style: TextStyle(
-              fontSize: 14.sp,
-              color: Colors.grey,
-            ),
-          ),
-          GestureDetector(
-            onTap: widget.show,
-            child: Text(
-              "Sign Up",
-              style: TextStyle(
-                  fontSize: 15.sp,
-                  color: Colors.blue,
-                  fontWeight: FontWeight.bold),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-}
-```
-
-
-## Toggle Between login and signup 
-
-We want to be able to switch back and forth when we first launch the app. 
-
-If we want to login, then we continue because that's the default page, if not, then we wanna press to register a new user. 
-
-This AuthScreen class will help us flip back and forth. 
-
-```dart
-
-import 'package:flutter/material.dart';
-import 'package:flutter_instagram_clone/screen/login_screen.dart';
-import 'package:flutter_instagram_clone/screen/signup.dart';
-
-class AuthScreen extends StatefulWidget {
-  const AuthScreen({super.key});
-
-  @override
-  State<AuthScreen> createState() => _AuthScreenState();
-}
-
-class _AuthScreenState extends State<AuthScreen> {
-  bool a = true;
-  void go() {
-    setState(() {
-      a = !a;
-    });
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    if (a) {
-      return LoginScreen(go);
-    } else {
-      return SignupScreen(go);
-    }
-  }
-}
-```
-
-
-# Signup Screen 
-
-The signup page is very similar to the login, except you have two more text fields and an updated avatar widget to accept a user profile picture. 
-
-Code is below. 
-
-
-```dart
-
-import 'dart:io';
-
-import 'package:flutter/material.dart';
-import 'package:flutter_instagram_clone/data/firebase_service/firebase_auth.dart';
-import 'package:flutter_instagram_clone/util/dialog.dart';
-import 'package:flutter_instagram_clone/util/exeption.dart';
-import 'package:flutter_instagram_clone/util/imagepicker.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
-
-class SignupScreen extends StatefulWidget {
-  final VoidCallback show;
-  SignupScreen(this.show, {super.key});
-
-  @override
-  State<SignupScreen> createState() => _SignupScreenState();
-}
-
-class _SignupScreenState extends State<SignupScreen> {
-  final email = TextEditingController();
-  FocusNode email_F = FocusNode();
-  final password = TextEditingController();
-  FocusNode password_F = FocusNode();
-  final passwordConfirme = TextEditingController();
-  FocusNode passwordConfirme_F = FocusNode();
-  final username = TextEditingController();
-  FocusNode username_F = FocusNode();
-  final bio = TextEditingController();
-  FocusNode bio_F = FocusNode();
-  File? _imageFile;
-  @override
-  void dispose() {
-    // TODO: implement dispose
-    super.dispose();
-    email.dispose();
-    password.dispose();
-    passwordConfirme.dispose();
-    username.dispose();
-    bio.dispose();
-  }
-
-  Widget build(BuildContext context) {
-    return Scaffold(
-      resizeToAvoidBottomInset: false,
-      backgroundColor: Colors.white,
-      body: SafeArea(
-        child: Column(
-          children: [
-            SizedBox(width: 96.w, height: 10.h),
-            Center(
-              child: Image.asset('images/logo.jpg'),
-            ),
-            SizedBox(width: 96.w, height: 70.h),
-            InkWell(
-              onTap: () async {
-                File _imagefilee = await ImagePickerr().uploadImage('gallery');
-                setState(() {
-                  _imageFile = _imagefilee;
-                });
-              },
-              child: CircleAvatar(
-                radius: 36.r,
-                backgroundColor: Colors.grey,
-                child: _imageFile == null
-                    ? CircleAvatar(
-                        radius: 34.r,
-                        backgroundImage: AssetImage('images/person.png'),
-                        backgroundColor: Colors.grey.shade200,
-                      )
-                    : CircleAvatar(
-                        radius: 34.r,
-                        backgroundImage: Image.file(
-                          _imageFile!,
-                          fit: BoxFit.cover,
-                        ).image,
-                        backgroundColor: Colors.grey.shade200,
-                      ),
-              ),
-            ),
-            SizedBox(height: 40.h),
-            Textfild(email, email_F, 'Email', Icons.email),
-            SizedBox(height: 15.h),
-            Textfild(username, username_F, 'username', Icons.person),
-            SizedBox(height: 15.h),
-            Textfild(bio, bio_F, 'bio', Icons.abc),
-            SizedBox(height: 15.h),
-            Textfild(password, password_F, 'Password', Icons.lock),
-            SizedBox(height: 15.h),
-            Textfild(passwordConfirme, passwordConfirme_F, 'PasswordConfirme',
-                Icons.lock),
-            SizedBox(height: 15.h),
-            Signup(),
-            SizedBox(height: 15.h),
-            Have()
-          ],
-        ),
-      ),
-    );
-  }
-
-  Widget Have() {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 10.w),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.end,
-        children: [
-          Text(
-            "Don you have account?  ",
-            style: TextStyle(
-              fontSize: 14.sp,
-              color: Colors.grey,
-            ),
-          ),
-          GestureDetector(
-            onTap: widget.show,
-            child: Text(
-              "Login ",
-              style: TextStyle(
-                  fontSize: 15.sp,
-                  color: Colors.blue,
-                  fontWeight: FontWeight.bold),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  Widget Signup() {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 10.w),
-      child: InkWell(
-        onTap: () async {
-          try {
-            await Authentication().Signup(
-              email: email.text,
-              password: password.text,
-              passwordConfirme: passwordConfirme.text,
-              username: username.text,
-              bio: bio.text,
-              profile: _imageFile ?? File(''),
-            );
-          } on exceptions catch (e) {
-            dialogBuilder(context, e.message);
-          }
-        },
-        child: Container(
-          alignment: Alignment.center,
-          width: double.infinity,
-          height: 44.h,
-          decoration: BoxDecoration(
-            color: Colors.black,
-            borderRadius: BorderRadius.circular(10.r),
-          ),
-          child: Text(
-            'Sign up',
-            style: TextStyle(
-              fontSize: 23.sp,
-              color: Colors.white,
-              fontWeight: FontWeight.bold,
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-
-  Padding Textfild(TextEditingController controll, FocusNode focusNode,
-      String typename, IconData icon) {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 10.w),
-      child: Container(
-        height: 44.h,
-        decoration: BoxDecoration(
-          color: Colors.white,
-          borderRadius: BorderRadius.circular(5.r),
-        ),
-        child: TextField(
-          style: TextStyle(fontSize: 18.sp, color: Colors.black),
-          controller: controll,
-          focusNode: focusNode,
-          decoration: InputDecoration(
-            hintText: typename,
-            prefixIcon: Icon(
-              icon,
-              color: focusNode.hasFocus ? Colors.black : Colors.grey[600],
-            ),
-            contentPadding:
-                EdgeInsets.symmetric(horizontal: 15.w, vertical: 15.h),
-            enabledBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(5.r),
-              borderSide: BorderSide(
-                width: 2.w,
-                color: Colors.grey,
-              ),
-            ),
-            focusedBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(5.r),
-              borderSide: BorderSide(
-                width: 2.w,
-                color: Colors.black,
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Here's a consolidated lesson plan for **Week 3: State Management & User Interaction** with code samples for a single session.
+
+---
+
+## **Week 3: State Management & User Interaction**
+
+### **Session Duration**
+- **90-120 minutes** (adjust based on your schedule)
+
+---
+
+### **Session Objective**
+By the end of the session, students will understand how to manage state using stateful widgets, handle user input, and create and validate forms in Flutter.
+
+---
+
+### **Materials Needed**
+- Computers with Flutter installed
+- Projector/whiteboard
+- Sample code snippets
+- Internet access (for live coding and troubleshooting)
+
+---
+
+### **Lesson Plan Outline**
+
+1. **Introduction to State Management** (15-20 minutes)
+   - **Warm-Up Discussion**: Review key concepts from Week 2, focusing on the difference between stateless and stateful widgets. Briefly discuss why managing state is important in app development.
+   - **Lecture**: Explain the concept of state and how it’s used in Flutter. Introduce the `setState()` method for updating UI elements when state changes.
+
+2. **Building a Simple Counter App** (30 minutes)
+   - **Demo**: Walk through building a basic counter app that increases or decreases a number when a button is pressed.
+   - **Code Sample**:
+     ```dart
+     import 'package:flutter/material.dart';
+
+     void main() => runApp(MyApp());
+
+     class MyApp extends StatelessWidget {
+       @override
+       Widget build(BuildContext context) {
+         return MaterialApp(
+           home: CounterApp(),
+         );
+       }
+     }
+
+     class CounterApp extends StatefulWidget {
+       @override
+       _CounterAppState createState() => _CounterAppState();
+     }
+
+     class _CounterAppState extends State<CounterApp> {
+       int _counter = 0;
+
+       void _incrementCounter() {
+         setState(() {
+           _counter++;
+         });
+       }
+
+       void _decrementCounter() {
+         setState(() {
+           _counter--;
+         });
+       }
+
+       @override
+       Widget build(BuildContext context) {
+         return Scaffold(
+           appBar: AppBar(
+             title: Text('Counter App'),
+           ),
+           body: Center(
+             child: Column(
+               mainAxisAlignment: MainAxisAlignment.center,
+               children: <Widget>[
+                 Text(
+                   'You have pressed the button this many times:',
+                 ),
+                 Text(
+                   '$_counter',
+                   style: Theme.of(context).textTheme.headline4,
+                 ),
+               ],
+             ),
+           ),
+           floatingActionButton: Row(
+             mainAxisAlignment: MainAxisAlignment.end,
+             children: [
+               FloatingActionButton(
+                 onPressed: _incrementCounter,
+                 tooltip: 'Increment',
+                 child: Icon(Icons.add),
+               ),
+               SizedBox(width: 10),
+               FloatingActionButton(
+                 onPressed: _decrementCounter,
+                 tooltip: 'Decrement',
+                 child: Icon(Icons.remove),
+               ),
+             ],
+           ),
+         );
+       }
+     }
+     ```
+   - **Guided Practice**: Have students modify the app to add a reset button that sets the counter back to zero. Provide assistance as needed.
+
+3. **Handling User Input** (20-25 minutes)
+   - **Lecture**: Explain how to handle user input using `TextField` widgets. Discuss the use of `TextEditingController` to retrieve input values.
+   - **Demo**: Create a simple app where users can enter their name, and it gets displayed on the screen.
+   - **Code Sample**:
+     ```dart
+     import 'package:flutter/material.dart';
+
+     void main() => runApp(MyApp());
+
+     class MyApp extends StatelessWidget {
+       @override
+       Widget build(BuildContext context) {
+         return MaterialApp(
+           home: InputApp(),
+         );
+       }
+     }
+
+     class InputApp extends StatefulWidget {
+       @override
+       _InputAppState createState() => _InputAppState();
+     }
+
+     class _InputAppState extends State<InputApp> {
+       final TextEditingController _controller = TextEditingController();
+       String _displayText = "";
+
+       void _updateText() {
+         setState(() {
+           _displayText = _controller.text;
+         });
+       }
+
+       @override
+       Widget build(BuildContext context) {
+         return Scaffold(
+           appBar: AppBar(
+             title: Text('Input App'),
+           ),
+           body: Padding(
+             padding: const EdgeInsets.all(16.0),
+             child: Column(
+               children: [
+                 TextField(
+                   controller: _controller,
+                   decoration: InputDecoration(labelText: 'Enter your name'),
+                 ),
+                 SizedBox(height: 20),
+                 ElevatedButton(
+                   onPressed: _updateText,
+                   child: Text('Submit'),
+                 ),
+                 SizedBox(height: 20),
+                 Text(
+                   _displayText,
+                   style: TextStyle(fontSize: 24),
+                 ),
+               ],
+             ),
+           ),
+         );
+       }
+     }
+     ```
+   - **Hands-On Activity**: Students modify the app to clear the text field after submission.
+
+4. **Creating and Validating Forms** (30-40 minutes)
+   - **Lecture**: Explain form creation using `Form` and `TextFormField` widgets. Discuss form validation techniques.
+   - **Demo**: Build a simple login form with email and password fields, including validation logic.
+   - **Code Sample**:
+     ```dart
+     import 'package:flutter/material.dart';
+
+     void main() => runApp(MyApp());
+
+     class MyApp extends StatelessWidget {
+       @override
+       Widget build(BuildContext context) {
+         return MaterialApp(
+           home: FormApp(),
+         );
+       }
+     }
+
+     class FormApp extends StatefulWidget {
+       @override
+       _FormAppState createState() => _FormAppState();
+     }
+
+     class _FormAppState extends State<FormApp> {
+       final _formKey = GlobalKey<FormState>();
+       String _email = '';
+       String _password = '';
+
+       void _submitForm() {
+         if (_formKey.currentState!.validate()) {
+           _formKey.currentState!.save();
+           ScaffoldMessenger.of(context).showSnackBar(
+             SnackBar(content: Text('Form Submitted')),
+           );
+         }
+       }
+
+       @override
+       Widget build(BuildContext context) {
+         return Scaffold(
+           appBar: AppBar(
+             title: Text('Login Form'),
+           ),
+           body: Padding(
+             padding: const EdgeInsets.all(16.0),
+             child: Form(
+               key: _formKey,
+               child: Column(
+                 children: [
+                   TextFormField(
+                     decoration: InputDecoration(labelText: 'Email'),
+                     validator: (value) {
+                       if (value == null || !value.contains('@')) {
+                         return 'Please enter a valid email';
+                       }
+                       return null;
+                     },
+                     onSaved: (value) {
+                       _email = value!;
+                     },
+                   ),
+                   TextFormField(
+                     decoration: InputDecoration(labelText: 'Password'),
+                     obscureText: true,
+                     validator: (value) {
+                       if (value == null || value.length < 6) {
+                         return 'Password must be at least 6 characters';
+                       }
+                       return null;
+                     },
+                     onSaved: (value) {
+                       _password = value!;
+                     },
+                   ),
+                   SizedBox(height: 20),
+                   ElevatedButton(
+                     onPressed: _submitForm,
+                     child: Text('Login'),
+                   ),
+                 ],
+               ),
+             ),
+           ),
+         );
+       }
+     }
+     ```
+   - **Guided Practice**: Students create their own form, such as a registration form with name, email, and password fields.
+
+5. **Wrap-Up & Homework Assignment** (10-15 minutes)
+   - **Recap Key Concepts**: Review state management, handling user input, and form validation.
+   - **Q&A Session**: Address any questions or concerns from students.
+   - **Homework**: Assign students to build a simple app that collects user input and displays a summary. Encourage them to include form validation.
+
+---
+
+### **Assessment & Reflection**
+- **Class Participation**: Ensure students are engaged and actively participating in the coding exercises.
+- **Homework Review**: Collect and review the apps created for homework to assess understanding.
+- **Reflection**: Ask students to write a brief reflection on what they found challenging or interesting.
+
+### **Resources**
+- **Documentation**: Flutter (https://flutter.dev/docs), Dart (https://dart.dev)
+- **Tools**: DartPad, Flutter SDK, Android Studio/VS Code
+- **Additional Help**: Provide resources like Flutter tutorials and online forums for additional practice.
+
+---
+
+This lesson plan gives students a comprehensive understanding of state management and user interaction in Flutter, with practical coding examples and exercises.
