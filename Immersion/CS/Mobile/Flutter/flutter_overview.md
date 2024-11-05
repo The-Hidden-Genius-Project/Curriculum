@@ -63,5 +63,3 @@ Students will learn to build cross-platform mobile applications using Flutter. T
 **Prerequisites**: Basic programming knowledge is helpful but not required. 
 
 ---
-
-**Contact for Questions**: [Teacher's Name & Email]
