@@ -1,4 +1,3 @@
-Here’s a consolidated lesson plan for **Week 2: Flutter Basics** for a single session.
 
 ---
 
