@@ -1,6 +1,6 @@
 <img src="https://github.com/Hgp-GeniusLabs/Curriculum/blob/10734f2c827128dde773ea4f266d154d46977866/Org-Wide/Assets/hgp_logo_original.png" width="150"/>
 
-# Spring 25' AI Unit Plan
+# Summer 25' AI Unit Plan
 
 This 8-week course is designed to introduce geniuses to the fascinating world of Artificial Intelligence (AI). Through engaging, hands-on activities, geniuses will explore key concepts such as AI ethics, machine learning, classification, supervised learning, and prompt engineering. The curriculum emphasizes interactive and out-of-the-box learning experiences, culminating in a practical project where geniuses build a basic AI chatbot using Python programming. Each lesson builds upon the previous one, ensuring a cohesive and comprehensive understanding of introductory AI principles.
 
@@ -118,22 +118,6 @@ This 8-week course is designed to introduce geniuses to the fascinating world of
 
 ---
 
-### **Week 8: Building a Basic AI Chatbot in Python**
-
-**Lesson Summary:**
-
-- **Focus:** Apply accumulated knowledge to create a functioning AI chatbot.
-- **Activities:** Coding sessions to develop chatbot features, implementing response logic, testing and debugging, class demonstrations.
-- **Goals:** Geniuses complete their chatbot project, showcasing their understanding of AI principles and programming skills.
-
-**Key Concepts:**
-
-- Chatbot structure and design.
-- Conditional statements and user input handling.
-- Debugging and code optimization.
-
----
-
 **Track Objectives:**
 
 By completing this pod/track, geniuses will:
@@ -144,15 +128,7 @@ By completing this pod/track, geniuses will:
 - Acquire basic programming skills in Python, particularly for AI applications.
 - Apply learning to create a simple AI chatbot, demonstrating practical understanding.
 
-**Teaching Methodology:**
-
-- **Interactive Learning:** Each lesson incorporates group activities, discussions, and physical demonstrations to solidify understanding.
-- **Building Complexity:** Lessons are sequenced to build on previous knowledge, gradually increasing in complexity.
-- **Collaborative Environment:** Geniuses work together in groups to solve problems, encouraging teamwork and communication skills.
-- **Hands-On Practice:** Emphasis on practical application through coding and tangible activities to reinforce theoretical concepts.
-- **Reflective Thinking:** Regular reflection and assessment components help geniuses internalize what they've learned and identify areas for improvement.
-
-**Expected Outcomes:**
+**Final Project:**
 
 - **Academic Growth:** Geniuses enhance their critical thinking, problem-solving, and analytical skills.
 - **Technical Skills:** Geniuses leave with a practical skill set in programming and a clear understanding of AI basics.
