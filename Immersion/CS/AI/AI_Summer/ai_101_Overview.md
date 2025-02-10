@@ -121,7 +121,7 @@ By completing this pod/track, geniuses will:
 ---
 ## Unit Plan:
 <details>
-    <summary>Javascript</summary>
+    <summary>Week One</summary>
       <table>
         <thead>
             <tr>
@@ -164,7 +164,7 @@ By completing this pod/track, geniuses will:
     </table>
 </details>
 <details>
-    <summary>Bootstrap</summary>
+    <summary>Week Two</summary>
       <table>
         <thead>
             <tr>
@@ -201,7 +201,7 @@ By completing this pod/track, geniuses will:
     </table>
 </details>
 <details>
-    <summary>Flask</summary>
+    <summary>Week Three</summary>
       <table>
         <thead>
             <tr>
@@ -248,7 +248,7 @@ By completing this pod/track, geniuses will:
     </table>
 </details>
 <details>
-    <summary>Radical Social Entreprenuership</summary>
+    <summary>Week Four</summary>
       <table>
         <thead>
             <tr>
@@ -282,7 +282,7 @@ By completing this pod/track, geniuses will:
     </table>
 </details>
 <details>
-    <summary>Leadership</summary>
+    <summary>Week Five</summary>
       <table>
         <thead>
             <tr>
