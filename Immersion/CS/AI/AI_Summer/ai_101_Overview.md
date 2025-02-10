@@ -121,7 +121,7 @@ By completing this pod/track, geniuses will:
 ---
 ## Unit Plan:
 <details>
-    <summary>Week One</summary>
+    <summary>AI Ethics & History</summary>
       <table>
         <thead>
             <tr>
@@ -164,7 +164,7 @@ By completing this pod/track, geniuses will:
     </table>
 </details>
 <details>
-    <summary>Week Two</summary>
+    <summary>Image Generation</summary>
       <table>
         <thead>
             <tr>
@@ -201,7 +201,7 @@ By completing this pod/track, geniuses will:
     </table>
 </details>
 <details>
-    <summary>Week Three</summary>
+    <summary>Computer Vision</summary>
       <table>
         <thead>
             <tr>
@@ -248,7 +248,7 @@ By completing this pod/track, geniuses will:
     </table>
 </details>
 <details>
-    <summary>Week Four</summary>
+    <summary>Agentic AI</summary>
       <table>
         <thead>
             <tr>
@@ -282,7 +282,7 @@ By completing this pod/track, geniuses will:
     </table>
 </details>
 <details>
-    <summary>Week Five</summary>
+    <summary>AI Project Management</summary>
       <table>
         <thead>
             <tr>
