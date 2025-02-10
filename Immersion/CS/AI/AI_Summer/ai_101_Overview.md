@@ -122,7 +122,7 @@ By completing this pod/track, geniuses will:
 ## Unit Plan:
 
 <details>
-    <summary>Week 1</summary>
+    <summary>Javascript</summary>
       <table>
         <thead>
             <tr>
@@ -133,34 +133,39 @@ By completing this pod/track, geniuses will:
         </thead>
         <tbody>
             <tr>
-                <td>1</td>
-                <td>Placeholder...</td>
-              <td>Placeholder...</td>
-            </tr>
-            <tr>
-                <td>2</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
-            </tr>
-            <tr>
                 <td>3</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
+                <td>Intro into JS: Variables, data types, and operators / Counter Button</td>
+              <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/counter">Counter</a></td>
             </tr>
             <tr>
                 <td>4</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
+                <td>JS Fundamentals Cont. / Dark mode app</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/dark-mode">Dark Mode</a></td>
             </tr>
             <tr>
                 <td>5</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
+                <td>JS Animations / Modal / pop ups app</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/model-pop-up">Modal/Pop-Ups</a></td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>JS Functions, loops, and conditionals/ Form Data submission app</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/form-submission">Form Submission</a></td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>JS DOM manipulation and event handling / Event handling app</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/event-handling">Event Handling</a></td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td colspan="2">Recap over JS fundamentals and add one or more of topics learned to Website</td>
             </tr>
         </tbody>
     </table>
 </details>
-<summary>Week 1</summary>
+<details>
+    <summary>Bootstrap</summary>
       <table>
         <thead>
             <tr>
@@ -171,33 +176,33 @@ By completing this pod/track, geniuses will:
         </thead>
         <tbody>
             <tr>
-                <td>1</td>
-                <td>Placeholder...</td>
-              <td>Placeholder...</td>
+                <td>9</td>
+                <td>Intro to Bootstrap: Commonly used Bootstrap components (navbars, modals, cards) /  Landing page app
+
+</td>
+              <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/bootstrap/Landing-page">Landing Page</a></td>
             </tr>
             <tr>
-                <td>2</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
+                <td>10</td>
+                <td>Customizing Bootstrap with Sass / Art Gallery app</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/bootstrap/Art-Gallery-App">Art Gallery App</a></td>
             </tr>
             <tr>
-                <td>3</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
+                <td>11</td>
+                <td>Building complex layouts with Bootstrap utilities / Clothing Store app</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/bootstrap/Clothing-Store-App">Clothing Store App</a></td>
             </tr>
             <tr>
-                <td>4</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
+                <td>12</td>
+                <td>Using Bootstrap JavaScript plugins / Sports App</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/bootstrap/Sports-App">Sports App</a></td>
             </tr>
             <tr>
-                <td>5</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
-            </tr>
-        </tbody>
+               </tbody>
     </table>
-</details><summary>Week 1</summary>
+</details>
+<details>
+    <summary>Flask</summary>
       <table>
         <thead>
             <tr>
@@ -208,104 +213,39 @@ By completing this pod/track, geniuses will:
         </thead>
         <tbody>
             <tr>
-                <td>1</td>
-                <td>Placeholder...</td>
-              <td>Placeholder...</td>
+                <td>13</td>
+                <td>Intro into Flask: Setting up the Flask environment, Creating routes and templates</td>
+              <td>Row 1, Column 3</td>
             </tr>
             <tr>
-                <td>2</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
+                <td>14</td>
+                <td>Integrate website into Flask</td>
+                <td>Row 2, Column 3</td>
             </tr>
             <tr>
-                <td>3</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
+                <td>15</td>
+                <td>Add static objects and clean up code</td>
+                <td>Row 3, Column 3</td>
             </tr>
             <tr>
-                <td>4</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
+                <td>16</td>
+                <td>Connecting Flask with a database (SQLAlchemy)</td>
+                <td>Row 4, Column 3</td>
             </tr>
             <tr>
-                <td>5</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
-            </tr>
-        </tbody>
-    </table>
-</details><summary>Week 1</summary>
-      <table>
-        <thead>
-            <tr>
-                <th>DAY</th>
-                <th>Lesson Desc.</th>
-                <th>Link</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>1</td>
-                <td>Placeholder...</td>
-              <td>Placeholder...</td>
+                <td>17</td>
+                <td>Flask User authentication and sessions</td>
+                <td>Row 5, Column 3</td>
             </tr>
             <tr>
-                <td>2</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
+                <td>18</td>
+                <td colspan="2">Work on Completing Website and Pitches for Website</td>
             </tr>
-            <tr>
-                <td>3</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
-            </tr>
-            <tr>
-                <td>4</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
-            </tr>
-            <tr>
-                <td>5</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
-            </tr>
-        </tbody>
-    </table>
-</details><summary>Week 1</summary>
-      <table>
-        <thead>
-            <tr>
-                <th>DAY</th>
-                <th>Lesson Desc.</th>
-                <th>Link</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>1</td>
-                <td>Placeholder...</td>
-              <td>Placeholder...</td>
-            </tr>
-            <tr>
-                <td>2</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
-            </tr>
-            <tr>
-                <td>3</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
-            </tr>
-            <tr>
-                <td>4</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
-            </tr>
-            <tr>
-                <td>5</td>
-                <td>Placeholder...</td>
-                <td>Placeholder...</td>
+          <tr>
+                <td>19</td>
+                <td colspan="2">Present Final Flask Website</td>
             </tr>
         </tbody>
     </table>
 </details>
+<details>
