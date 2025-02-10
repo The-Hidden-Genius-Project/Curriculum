@@ -120,7 +120,6 @@ By completing this pod/track, geniuses will:
 
 ---
 ## Unit Plan:
-
 <details>
     <summary>Javascript</summary>
       <table>
@@ -249,3 +248,36 @@ By completing this pod/track, geniuses will:
     </table>
 </details>
 <details>
+    <summary>Radical Social Entreprenuership</summary>
+      <table>
+        <thead>
+            <tr>
+                <th>DAY</th>
+                <th>Lesson Desc.</th>
+                <th>Link</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Understanding Financial Sustainability</td>
+              <td><a href="https://docs.google.com/document/d/1EYkVRgO0HS1tp2RPdr-9ACTwOOoByJcWIeN7oFy2iTM/edit#heading=h.ipbnzs6afk69">Lesson Plan</a></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Marketing and Scaling Social Impact</td>
+                <td><a href="https://docs.google.com/document/d/1alfxY6h14aA3wE3DtSvjsK1Q6QYDcmxTHjKnzNH9WAA/edit">Lesson Plan</a></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Building a Strong Team and Organizational Culture</td>
+                <td><a href="https://docs.google.com/document/d/1OF1Gp1fU8BL2D_w0n6TzBHIdtuBK21pRFHYss5YBUvE/edit">Lesson Plan</a></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Legal Structures and Compliance for Social Enterprises</td>
+                <td><a href="https://docs.google.com/document/d/1Pkkfodpu7_9lDOf9Ew5NCVvuP7bynFSuFCqNTM_oD94/edit">Lesson Plan</a></td>
+            </tr>
+        </tbody>
+    </table>
+</details>
