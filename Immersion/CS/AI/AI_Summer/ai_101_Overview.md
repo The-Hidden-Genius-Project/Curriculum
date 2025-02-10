@@ -281,3 +281,127 @@ By completing this pod/track, geniuses will:
         </tbody>
     </table>
 </details>
+<details>
+    <summary>Leadership</summary>
+      <table>
+        <thead>
+            <tr>
+                <th>DAY</th>
+                <th>Lesson Desc.</th>
+                <th>Link</th>
+            </tr>
+        </thead>
+        <tbody>
+         <tr>
+                <td colspan="3">Holistic Health & Wellness</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Time Management</td>
+              <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/counter">Counter</a></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Growth vs Fixed Mindset</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/dark-mode">Dark Mode</a></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Being Present</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/model-pop-up">Modal/Pop-Ups</a></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Trust & Love</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/form-submission">Form Submission</a></td>
+            </tr>
+         <tr>
+                <td colspan="3">Financial Literacy </td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Capitalism</td>
+              <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/counter">Counter</a></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>The Art of Negotiation: Mastering Money Talks</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/dark-mode">Dark Mode</a></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>The Art of Networking </td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/model-pop-up">Modal/Pop-Ups</a></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Taxes and Paychecks: Who really gets paid</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/form-submission">Form Submission</a></td>
+            </tr>
+            <tr>
+                <td colspan="3">Educational System</td>
+            </tr>
+         <tr>
+                <td>1</td>
+                <td>Equity vs Equality & Justice</td>
+              <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/counter">Counter</a></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>College 101: Is it really worth it?</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/dark-mode">Dark Mode</a></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Non-Traditional Education & World Education</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/model-pop-up">Modal/Pop-Ups</a></td>
+            </tr>
+         <tr>
+                <td colspan="3">Global Community & Governments</td>
+            </tr>
+         <tr>
+                <td>1</td>
+                <td>What is the black diaspora</td>
+              <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/counter">Counter</a></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>The Matrix</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/dark-mode">Dark Mode</a></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>World Governments & effects on black diaspora</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/model-pop-up">Modal/Pop-Ups</a></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>World Leaders: Learning from the Best</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/form-submission">Form Submission</a></td>
+            </tr>
+         <tr>
+                <td colspan="3">Full Circle</td>
+            </tr>
+         <tr>
+                <td>1</td>
+                <td>Manhood Development pt.1</td>
+              <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/counter">Counter</a></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Manhood Development pt.2</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/dark-mode">Dark Mode</a></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>The Four Agreements</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/model-pop-up">Modal/Pop-Ups</a></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>It’s Your Life</td>
+                <td><a href="https://github.com/The-Hidden-Genius-Project/Fall-Immersion/tree/main/javascript/form-submission">Form Submission</a></td>
+            </tr>
+        </tbody>
+    </table>
+</details>
