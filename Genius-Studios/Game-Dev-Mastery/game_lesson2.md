@@ -64,26 +64,24 @@
 - Access to a variety of games across different genres and platforms (can be videos, demos, or full games)
 - Analysis worksheet (provided below)
 
-### **Total Exercise Time: 60 minutes**
-
 ### Exercise Structure:
 
-1. **Selection of Games (10 minutes)**
+1. **Selection of Games**
    - Divide students into small groups.
    - Assign each group a specific game to analyze. Ensure a diverse selection covering various genres and platforms.
 
-2. **Analysis Activity (30 minutes)**
+2. **Analysis Activity**
    - Each group will play or watch gameplay footage of their assigned game.
    - Using the provided worksheet, groups will analyze:
      - The game's genre and how it adheres to or deviates from genre conventions.
      - The platform(s) the game is available on and how the platform influences gameplay mechanics, controls, and user interface.
      - The target audience and how genre and platform choices cater to this demographic.
 
-3. **Group Presentations (15 minutes)**
+3. **Group Presentations**
    - Each group will present their analysis findings to the class.
    - Encourage discussion and comparisons between different games, genres, and platforms.
 
-4. **Reflection (5 minutes)**
+4. **Reflection**
    - Individually, students will write a brief reflection on how this analysis informs their understanding of game design and how they might apply these insights to their own projects.
 
 ---
