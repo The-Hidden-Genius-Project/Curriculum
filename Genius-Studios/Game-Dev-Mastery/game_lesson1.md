@@ -53,13 +53,11 @@
 - Pre-made 2D sprites for paddles, ball, and background
 - Starter project template (optional)
 
----
-
-### **Total Exercise Time: 60 minutes**  
+--- 
 
 ### Exercise Structure:  
 
-1. **Project Setup (10 minutes)**  
+1. **Project Setup**  
    - Open Unity and create a **2D** project.  
    - Set up a simple scene with:
      - A **Main Camera**  
@@ -67,25 +65,25 @@
      - A ball object  
      - A simple background  
 
-2. **Scripting Basic Mechanics (20 minutes)**  
+2. **Scripting Basic Mechanics**  
    - **Ball Movement Script:** Make the ball move using **Rigidbody2D** physics.  
    - **Paddle Movement Script:** Use keyboard inputs (arrow keys or WASD) to control paddles.  
    - **Collision Detection:** Ensure the ball bounces off paddles and walls.  
    - **Scoring System:** Create a basic UI to track scores when the ball passes a paddle.
 
-3. **Gameplay Adjustments & Testing (20 minutes)**  
+3. **Gameplay Adjustments & Testing**  
    - Adjust paddle speed for balance.
    - Modify ball velocity to make gameplay more engaging.
    - Test and refine mechanics to ensure smooth playability.
 
-4. **Reflection & Discussion (10 minutes)**  
+4. **Reflection & Discussion**  
    - Compare *Pong*’s mechanics to modern games.
    - Discuss: How have early design principles evolved into complex gameplay systems?
    - What features would students add to improve or modernize *Pong*?
 
 ---
 
-## Final Reflection Activity (5 minutes)  
+## Final Reflection Activity 
 - Each student writes a short response:
   - What was the most interesting fact they learned about gaming history?
   - How did making *Pong* help them understand early game design?
