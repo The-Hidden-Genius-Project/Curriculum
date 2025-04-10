@@ -47,3 +47,7 @@
 ## Chapter 12 📈: Post-Production – Maintenance & Marketing
 - **Summary:**  
   Develop strategies to sustain your game post-launch. Learn about ongoing maintenance, customer support, marketing techniques, and monetization strategies that keep your game relevant and profitable.
+
+## 🎁 Bonus Lesson: Building a 2D Platformer in Construct 3
+
+##  🎁 Bonus Lesson: Introduction to Unreal Engine and Blueprints Visual Scripting
