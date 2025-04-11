@@ -45,7 +45,7 @@
   Engage in the production phase by building rapid prototypes and conducting playtests. Understand how iterative development and feedback loops refine game mechanics and enhance overall gameplay quality.
 
 ## Chapter 12 📈: Post-Production – Maintenance & Marketing
-- **Summary:**  
+- **Summary:**   
   Develop strategies to sustain your game post-launch. Learn about ongoing maintenance, customer support, marketing techniques, and monetization strategies that keep your game relevant and profitable.
 
 ## 🎁 Bonus Lesson: Building a 2D Platformer in Construct 3
