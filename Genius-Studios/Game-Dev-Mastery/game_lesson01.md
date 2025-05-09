@@ -51,7 +51,7 @@
 ### Materials Needed:
 - Unity installed on computers
 - Pre-made 2D sprites for paddles, ball, and background
-- Starter project template (optional)
+- Starter project template (optional) 
 
 --- 
 
