@@ -15,7 +15,7 @@
 
  - The **Roll‑A‑Ball** Unity project (completed from the previous unit).
  - Familiarity with the Unity Editor, C# basics, and the existing Ball Movement script.
- - The "Camera Controller script from the Roll-A-Ball project. (Make sure the script is attached to your player and you have made no changes to it.)
+ - The "Camera Controller" script from the Roll-A-Ball project. (Make sure the script is attached to your player and you have made no changes to it.)
  - Visual Studio (or your preferred code editor for Unity).
 
 ---
