@@ -1,0 +1,43 @@
+# Lesson 1: Converting To A Top-Down Shooter
+
+## Objectives
+
+- **Refamiliarize:** Refresh your understanding of the Roll‑A‑Ball project’s structure and core mechanics.
+- **Convert Perspective:** Transition the game view from a third‑person, “follow‑cam” style to a top-down perspective.
+- **Code Mastery:** Deepen understanding of C# scripting by implementing camera control and integrating mouse look.
+- **Design Flexibility:** Set the stage for further game extensions (e.g., adding shooting or more game modes).
+
+## Overview
+
+In the original Roll‑A‑Ball project, the camera follows the player’s sphere from a fixed offset, giving a third‑person view. In this lesson, you’ll transform that viewpoint so that the player “sees” the world from the “top” of the game, as if we are looking down at the game.
+
+## Required Materials
+
+- The **Roll‑A‑Ball** Unity project (completed from the previous unit).
+- Familiarity with the Unity Editor, C# basics, and the existing Ball Movement script.
+- Visual Studio (or your preferred code editor for Unity).
+
+---
+
+## Step-by-Step Instructions
+
+1. In the Scene window, in the top-right corner, there are 3 dots. Click it and select “Overlay Menu”. 
+2. In the window that appears, select “Orientation” and “Cameras”. This will bring up two items on your screen(if they are not already showing):
+a window that lets you see what the “Main Camera” object is looking at, and a compass-like object we will call the Scene Gizmo.
+3. Click the “Y” stick on the Scene Gizmo. Your Scene will flip to a top view of the game. 
+4. In the hierarchy, right-click the “Main Camera” game object and select “Align with View” near the bottom of the list. 
+Test your game out (press the Play button at the top of the editor). As you move your player around,
+ the camera will follow from above. This camera will follow the player, as long as you made
+  no changes to the “Camera Controller” script from the Roll-A-Ball project.
+
+
+## Wrap-Up
+
+- **Reflect:**  
+  Ask your cohort what feelings the top-down view evokes compared to the third‑person perspective.
+
+- **Discussion:**  
+  How might a top-down view change the way the gameplay feels? What additional mechanics (such as aiming or interactive UI elements) could enhance the experience?
+
+- **Next Steps:**  
+  Use this as a refresher. Later lessons can build upon this base by extending mechanics (e.g., adding shooter components or dynamic camera transitions).
