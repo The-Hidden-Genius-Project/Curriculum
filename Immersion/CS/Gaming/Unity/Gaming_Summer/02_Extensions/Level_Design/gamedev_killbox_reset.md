@@ -4,15 +4,6 @@ This lesson teaches Geniuses how to build invisible and visible kill zones into 
 
 ---
 
-## ✍🏾 Considerations for this Lesson
-
-- Geniuses should reuse and **modify the original UI** (`CountText`, `WinText`) from their Roll-A-Ball project to display crash messages and high scores.
-- Kill boxes are not only **fail-safes below the level**, but can become active **obstacles** in the environment (like sliding gates or laser walls).
-- Future lessons may introduce **hazards, enemies, or traps** that also use the `GameManager.PlayerCrashed()` function — this lesson lays the groundwork.
-- For persistence of challenge, we **store a high score** using `PlayerPrefs` — a lightweight way to track top performance between deaths or even sessions.
-
----
-
 ## 🧠 Overview
 
 Today, Geniuses will:
@@ -201,5 +192,14 @@ public class GameManager : MonoBehaviour
 - Rapid test & crash challenge: who can break their own level on purpose the most stylishly?
 - Screenshot your UI and upload your updated project with high score system.
 - Group Reflection: “How do clear stakes like ‘score’ or ‘death’ affect how we play?”
+
+---
+
+## ✍🏾 Considerations for this Lesson
+
+- Geniuses should reuse and **modify the original UI** (`CountText`, `WinText`) from their Roll-A-Ball project to display crash messages and high scores.
+- Kill boxes are not only **fail-safes below the level**, but can become active **obstacles** in the environment (like sliding gates or laser walls).
+- Future lessons may introduce **hazards, enemies, or traps** that also use the `GameManager.PlayerCrashed()` function — this lesson lays the groundwork.
+- For persistence of challenge, we **store a high score** using `PlayerPrefs` — a lightweight way to track top performance between deaths or even sessions.
 
 ✊🏾 *Crash creatively. Restart with purpose. Repeat until mastery.*
