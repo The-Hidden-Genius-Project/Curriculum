@@ -4,7 +4,7 @@
 
  - **Refamiliarize:** Refresh your understanding of the Roll‑A‑Ball project’s structure and core mechanics.
  - **Convert Perspective:** Transition the game view from a third‑person, “follow‑cam” style to a top-down perspective.
- - **Code Mastery:** Deepen understanding of C# scripting by implementing camera control and integrating mouse look.
+ - **Code Mastery:** Deepen understanding of Unity by utlizing the Scene tools and properties.
  - **Design Flexibility:** Set the stage for further game extensions (e.g., adding shooting or more game modes).
 
 ## Overview
@@ -22,7 +22,7 @@
 
 ## Step-by-Step Instructions
 
-<iframe width="500" height="300" src="https://drive.google.com/file/d/1yBbxtXrrzLHy2PcVnbXcY0KJQSH9l4DN/view" frameborder="0" allowfullscreen></iframe>
+
 
 ### Method 1: 
 
@@ -32,6 +32,8 @@
 
 ### Method 2:
 
+https://github.com/user-attachments/assets/35384d81-e932-450d-a96f-67d85a85127f
+
  1. In the Scene window, in the top-right corner, there are 3 dots. Click it and select “Overlay Menu”.
     
  2. In the pop-up window that appears, select “Orientation” and “Cameras”. This will bring up two items on your screen(if they are not already showing):
@@ -39,9 +41,9 @@
  
  3. Click the “Y” stick on the Scene Gizmo. Your Scene will flip to a top view of the game.
     
- 4. In the hierarchy, right-click the “Main Camera” game object and select “Align with View” near the bottom of the list. This will convert the Main Camera to the current view of your Scene Camera (your view of the scene). 
- Test your game out (press the Play button at the top of the editor). As you move your player around,
-  the camera will follow from above.
+ 4. In the hierarchy, right-click the “Main Camera” game object and select “Align with View” near the bottom of the list. This will convert the Main Camera to the current view of your Scene Camera (your view of the scene). Adjust the Main Camera view to your liking by using the Move tool (the hand icon in the tools bar).
+    
+ 5. Test your game out (press the Play button at the top of the editor). As you move your player around, the camera will follow from above.
 
 ---
 
