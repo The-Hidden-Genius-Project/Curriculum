@@ -1,4 +1,4 @@
-# Lesson 1: Converting To A First-Person Game
+# 🎮 Lesson Plan: Converting To A First-Person Game
 
 ## Objectives
 
