@@ -6,7 +6,7 @@
 2.5 hours (150 minutes)
 
 ## **Lesson Overview:**
-This lesson introduces students to the basics of generative AI and text generation. Students will explore how machines learn to generate text, participate in a physical activity to simulate prediction, receive hands-on experience with Python and VSCode, and build their own random story maker using the Markovify library.
+This lesson introduces geniuses to the basics of generative AI and text generation. Geniuses will explore how machines learn to generate text, participate in a physical activity to simulate prediction, receive hands-on experience with Python and VSCode, and build their own random story maker using the Markovify library.
 
 ## **Objectives:**
 - Understand what generative AI is and discuss real-world applications.
@@ -19,7 +19,7 @@ This lesson introduces students to the basics of generative AI and text generati
 - Internet connection
 - Markovify library (to be installed via pip)
 - Example text corpus for coding activity
-- Student-selected sentences from books/shows
+- Genius-selected sentences from books/shows
 - Projector or display for demonstration
 
 ## **Standards:**
@@ -31,20 +31,21 @@ This lesson introduces students to the basics of generative AI and text generati
 ### 1. **Introduction (Time: 10 minutes)**
    - **Objective:** Set the context for the lesson; activate prior knowledge.
    - Introduce the concept of AI and generative AI, with examples (e.g., ChatGPT, AI art generators).
+   - Slides
    - Quick discussion: What does "generating" mean in the context of computers? Where have you seen AI generate text, images, or music?
 
 ### 2. **Physical Activity: "Human Predictive Text" (Time: 30 minutes)**
    - **Objective:** Experience next-word prediction in a fun, physical way.
-   - Arrange students in a circle. One starts with a word (e.g., "The"). Each student adds the next word to build a story, simulating how AI predicts the next word.
+   - Arrange geniuses in a circle. One starts with a word (e.g., "The"). Each Genius adds the next word to build a story, simulating how AI predicts the next word.
    - Continue around the circle twice to complete a story.
    - Discussion: How did you decide what word to add? What patterns did you notice?
    - Debrief: Relate the experience to how language models predict the next word based on context.
 
 ### 3. **Direct Instruction & Code Along (Time: 60 minutes)**
-   - **Objective:** Introduce core concepts of text generation and guide students through building a basic text generator.
+   - **Objective:** Introduce core concepts of text generation and guide geniuses through building a basic text generator.
    - Ensure all students have VSCode and Python set up.
    - Introduce the Markovify library and how Markov chains work for text.
-   - Guide students to create a Python file (text_generator.py), install Markovify, and run the sample code to generate sentences.
+   - Guide geniuses to create a Python file (text_generator.py), install Markovify, and run the sample code to generate sentences.
    - **Sample code:**
      ```python
      import markovify
@@ -59,11 +60,11 @@ This lesson introduces students to the basics of generative AI and text generati
      for i in range(5):
          print(model.make_sentence())
      ```
-   - Ask students to modify the text corpus and observe how the generated output changes.
+   - Ask geniuses to modify the text corpus and observe how the generated output changes.
 
 ### 4. **Guided Practice: Mini Project - Random Story Maker (Time: 45 minutes)**
-   - **Objective:** Apply learned skills to a creative task with teacher support.
-   - Each student gathers 10 sentences from a favorite book or show.
+   - **Objective:** Apply learned skills to a creative task with YE support.
+   - Each genius gathers 10 sentences from a favorite book or show.
    - Feed these sentences into Markovify to generate 5 new sentences.
    - Output the generated sentences to a `.txt` file:
      ```python
@@ -78,7 +79,7 @@ This lesson introduces students to the basics of generative AI and text generati
 ### 5. **Closure & Wrap-up Discussion (Time: 15 minutes)**
    - **Objective:** Summarize learning and assess understanding.
    - Recap: How does the model decide what to write? What are the strengths and limitations of this approach?
-   - Q&A: Encourage students to reflect on the experience and ask questions.
+   - Q&A: Encourage geniuses to reflect on the experience and ask questions.
    - Brief overview of next lesson topic.
 
 ## **Assessment:**
@@ -93,5 +94,4 @@ This lesson introduces students to the basics of generative AI and text generati
 - Combine sentences from multiple genres to create "mash-up" stories.
 
 ## **Reflection / Takeaways:**
-- What worked well: Physical activity made next-word prediction tangible and fun; students enjoyed seeing unexpected outputs from their models.
-- Improvement: Some students needed extra time with Python setup; consider pre-installation or a short VSCode walkthrough before class.
+- What worked well: Physical activity made next-word prediction tangible and fun; geniuses enjoyed seeing unexpected outputs from their models.
