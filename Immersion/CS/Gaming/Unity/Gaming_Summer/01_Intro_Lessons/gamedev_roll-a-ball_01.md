@@ -24,7 +24,7 @@ By the end of this session, Geniuses will:
 
 ## Materials and Prep
 - Unity installed and updated on all computers
-- Previous Roll-a-Ball project files (optional but encouraged)
+- Previous Roll-a-Ball project files (optional, for reference only, not for use)
 - Unity Learn "Roll-a-Ball" Tutorial: https://learn.unity.com/project/roll-a-ball
 - Whiteboard and markers or digital whiteboard
 - Printed or digital reintroduction checklists for reference
@@ -40,8 +40,8 @@ By the end of this session, Geniuses will:
 |---------------------------|-----------------------------------------------------------------------------|------|
 | Welcome & Context Setup   | Reintroduce the project and why we’re revisiting it. Ask: “What would you make this time with what you now know?” | 5 min |
 | Rapid Recall Walkthrough  | In pairs, Geniuses attempt to rebuild the basic scene (floor, player, camera) from memory. Encourage peer tutoring. | 15 min |
-| Guided Refresher          | Instructor-led walkthrough to confirm understanding of Rigidbody, transforms, and camera. | 10 min |
-| Code Reconnection         | Revisit the movement script. Customize speed or direction to re-engage with scripting basics. | 10 min |
+| Guided Refresher          | Instructor-led walkthrough to confirm understanding of Rigidbody, transforms, and camera. | 15 min |
+| Code Reconnection         | Revisit the movement script. Customize speed or direction to re-engage with scripting basics. | 15 min |
 | Reflection & Exit Ticket  | Ask: “What’s one thing you want to try changing next time?” Share-out, collect insights. | 5 min |
 
 ## Key Considerations
