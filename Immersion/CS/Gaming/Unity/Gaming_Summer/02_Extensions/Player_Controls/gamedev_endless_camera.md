@@ -1,4 +1,4 @@
-# 🎥 Endless Runner CameraController — Modular Lesson
+# 🎥 Endless Runner-Style CameraController
 
 ## Overview
 In this lesson, Geniuses will separate camera movement logic from the PlayerController and build a **dedicated follow camera** suited for forward-moving, lane-based gameplay. This camera will track the player’s position smoothly, anticipate jumps and obstacles, and provide a dynamic view of the terrain ahead.
