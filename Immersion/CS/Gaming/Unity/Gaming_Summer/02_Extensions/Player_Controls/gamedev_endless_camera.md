@@ -17,7 +17,7 @@ In this lesson, Geniuses will separate camera movement logic from the PlayerCont
 | **Transform.LookAt()** | Rotates the camera to continuously look at a target GameObject. |
 
 ## Materials and Prep
-- Unity Editor (any version 2020.3+)
+- Unity Editor (any version 6+)
 - An existing Endless Runner scene with PlayerController and terrain system
 - Player GameObject with `Rigidbody`
 - Camera set to `MainCamera` tag
