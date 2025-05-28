@@ -1,10 +1,4 @@
-# 🧩 Unity Roll-A-Ball Genre Extensions Curriculum
-
-This curriculum is designed to help Geniuses explore different genres by building upon Unity's classic *Roll-a-Ball* tutorial. Each lesson introduces game mechanics tied to a genre and challenges students to implement them using modular scripts and Unity Editor configurations.
-
----
-
-## 🎮 Endless Runner Genre Extension: Modifying Your Level Design (3-Part Lesson)
+## 🏗️ Endless Runner Genre Extension: Modifying Your Level Design (3-Part Lesson)
 
 ### Overview
 In this three-part lesson, Geniuses will transform their existing Roll-a-Ball project into the Endless Runner genre. This lesson focuses on level layout, terrain shaping, and Unity Editor design techniques. Each part takes place during a single instructional day, divided into three one-hour sessions with short breaks in between.
