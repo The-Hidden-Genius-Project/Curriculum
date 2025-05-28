@@ -1,12 +1,12 @@
-## 🏗️ Endless Runner Genre Extension: Modifying Your Level Design (3-Part Lesson)
+## 🏗️ Modifying Your Level Design (2-Part Lesson)
 
 ### Overview
-In this three-part lesson, Geniuses will transform their existing Roll-a-Ball project into the Endless Runner genre. This lesson focuses on level layout, terrain shaping, and Unity Editor design techniques. Each part takes place during a single instructional day, divided into three one-hour sessions with short breaks in between.
+In this two-part lesson, Geniuses will transform their existing Roll-a-Ball project into the Endless Runner genre. This lesson focuses on level layout, terrain shaping, and Unity Editor design techniques. Each part takes place during a single instructional day, divided into three one-hour sessions with short breaks in between.
 
 ### Objective
 By the end of the lesson, Geniuses will:
 - Understand Endless Runner design conventions.
-- Create a sloped, forward-scrolling level that simulates continuous movement.
+- Create a sloped level.
 - Prepare their scene for further scripting and genre-based challenges.
 
 ### Key Terms
@@ -41,52 +41,7 @@ By the end of the lesson, Geniuses will:
 
 ---
 
-## 💻 Part 2 – Scripting the Scrolling Track (1 Hour)
-
-### Objective
-Geniuses will script the illusion of an endless track using modular segments that reposition or spawn.
-
-### Code Setup Instructions
-```csharp
-// TrackScroller.cs
-using UnityEngine;
-
-public class TrackScroller : MonoBehaviour
-{
-    public GameObject[] trackSegments; //The square brackets denote an array, which allows you to add multiple objects to this variable
-    public float scrollSpeed = 10f;
-    private float zResetPos = -60f;
-    private float zStartPos = 60f;
-
-    void Update()
-    {
-        foreach (GameObject segment in trackSegments)
-        {
-            segment.transform.Translate(Vector3.back * scrollSpeed * Time.deltaTime);
-
-            if (segment.transform.position.z <= zResetPos)
-            {
-                Vector3 newPos = segment.transform.position;
-                newPos.z = zStartPos;
-                segment.transform.position = newPos;
-            }
-        }
-    }
-}
-```
-
-### Unity Editor Config
-1. Attach the **TrackScroller.cs** script to an empty GameObject (e.g., `TrackManager`).
-2. Assign at least 3 track segments to the `trackSegments` array in the Inspector.
-3. Test run in **Play Mode**.
-
-### Troubleshooting Tips
-- Ensure all track segments have the same Z spacing.
-- Visual glitches? Use `Gizmos.DrawCube()` to debug segment bounds.
-
----
-
-## 🛠️ Part 3 – Independent Build Time + Coaching (1 Hour)
+## 🛠️ Part 2 – Independent Build Time + Coaching (1 Hour)
 
 ### Goals
 - Refine level layout.
@@ -94,8 +49,7 @@ public class TrackScroller : MonoBehaviour
 - Add initial player spawn point at the top of the sloped path.
 
 ### Suggested Build Challenges
-- Add environment decoration (trees, neon lights, lane markings).
-- Build and test a 5-segment loop.
+- Add environment decoration (primitive obstacle, neon light, and/or lane marking prefabs).
 - Begin prototyping barriers or jumpable gaps.
 
 ### Educator Prompts
