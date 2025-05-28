@@ -1,6 +1,6 @@
-# Modular Lesson: Lane-Based Movement for Endless Runner Games
+# 🏃🏾‍♂️ Endless Runner - Lane-Based Movement
 
-## Overview
+## 🎮 Overview
 This lesson equips Geniuses with the tools to implement three-lane horizontal movement—perfect for Endless Runners like *Temple Run* or *Subway Surfers*. Players will switch lanes using left/right inputs, snapping to invisible lanes created in the Unity Editor using empty GameObjects.
 
 ## Objectives
@@ -104,7 +104,7 @@ public class LaneMovement : MonoBehaviour
 
 ---
 
-## Key Considerations
+## 💡 Key Considerations
 - Make sure Geniuses assign all 3 lanes in the Unity Inspector or they'll get null reference errors.
 - Vector3.Lerp() smooths the lane movement for a satisfying “slide.” You can use transform.position = moveTo for instant snap instead.
 - This script doesn’t handle forward movement or jumping—PlayerController.cs should continue to manage that.
