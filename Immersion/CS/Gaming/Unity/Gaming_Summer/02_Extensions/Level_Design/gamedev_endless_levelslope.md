@@ -18,14 +18,14 @@ By the end of the lesson, Geniuses will:
 
 ---
 
-## 🧱 Part 1 – Instruction + Live Build (1 Hour)
+# 🧱 Part 1 – Instruction + Live Build (1 Hour)
 
-### Topics Covered
+## Topics Covered
 - Genre expectations of Endless Runners
 - Design flow and layout theory
 - Unity Terrain vs. Mesh for runners
 
-### Live Demo Instructions (Unity Editor)
+## Live Demo Instructions (Unity Editor)
 1. **Create a New Scene or Additive Scene** for Endless Runner.
 2. **Create a flat base platform**: GameObject > 3D Object > Cube
    - Scale it to (20, 1, 40) — this will be a starting track.
@@ -35,24 +35,24 @@ By the end of the lesson, Geniuses will:
 6. **Use empty GameObjects** as segment markers or triggers.
 7. Group platform chunks and convert them to a **Prefab** (e.g., “TrackSegment”).
 
-### Class Discussion Prompt
+## Discussion Prompt
 - “Why do you think a sloped angle adds to the Endless Runner feel?”
 - “What happens if there’s no edge or obstacle—how does challenge come into play?”
 
 ---
 
-## 🛠️ Part 2 – Independent Build Time + Coaching (1 Hour)
+# 🛠️ Part 2 – Independent Build Time + Coaching (1 Hour)
 
-### Goals
+## Goals
 - Refine level layout.
 - Experiment with visual design and new obstacles.
 - Add initial player spawn point at the top of the sloped path.
 
-### Suggested Build Challenges
+## Suggested Build Challenges
 - Add environment decoration (primitive obstacle, neon light, and/or lane marking prefabs).
 - Begin prototyping barriers or jumpable gaps.
 
-### Educator Prompts
+## Educator Prompts
 - “How does your current design encourage reaction speed?”
 - “Can your design support future powerups or enemies?”
 
@@ -66,7 +66,7 @@ By the end of the lesson, Geniuses will:
 ---
 
 ## 🧠 Considerations
-- **Varying Skill Levels:** Some Geniuses may finish early or struggle with Unity Editor navigation—prepare scaffolded extension or support prompts.
+- **Varying Skill Levels:** Some Geniuses may finish early or struggle with Unity Editor navigation — prepare scaffolded extension or support prompts.
 - **Camera Setup:** Endless Runners typically require a dynamic camera angle; consider whether you'll cover Cinemachine in later lessons.
 - **Platform Repetition:** Make sure segments are designed in a way that visually breaks repetition (use decals, random props, lighting shifts).
 - **Physics Tweaks:** Depending on slope steepness, the ball might accelerate too quickly—adjust drag or Rigidbody settings as needed.
