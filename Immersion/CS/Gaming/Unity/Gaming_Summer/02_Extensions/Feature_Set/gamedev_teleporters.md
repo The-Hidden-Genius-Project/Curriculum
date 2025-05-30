@@ -1,4 +1,4 @@
-# ۞ Creating Teleporters for Multi-Room Level Design
+# ۞ Creating Simple Teleporters for Multi-Room Level Design
 
 ## Overview
 
