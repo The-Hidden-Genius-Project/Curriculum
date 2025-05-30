@@ -1,4 +1,4 @@
-# Lesson 1: Converting To A Top-Down Shooter
+# 🎯 Converting Roll-A-Ball To A Top-Down Shooter
 
 ## Objectives
 
@@ -21,8 +21,6 @@
 ---
 
 ## Step-by-Step Instructions
-
-
 
 ### Method 1: 
 

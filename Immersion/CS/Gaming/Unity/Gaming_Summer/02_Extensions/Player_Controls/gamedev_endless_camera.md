@@ -4,7 +4,7 @@
 In this lesson, Geniuses will separate camera movement logic from the PlayerController and build a **dedicated follow camera** suited for forward-moving, lane-based gameplay. This camera will track the player’s position smoothly, anticipate jumps and obstacles, and provide a dynamic view of the terrain ahead.
 
 ## Objectives
-- Create a `CameraController` script that follows the player with a forward-focused offset.
+- Upgrade the Roll-A-Ball default `CameraController` script so that it follows the player with a forward-focused offset.
 - Maintain smooth transitions and vertical tracking for jumping.
 - Support a clear line of sight for incoming obstacles and pickups.
 
@@ -66,12 +66,12 @@ public class CameraController : MonoBehaviour
 - Reset Main Camera's transform
 - Position Main Camera Rig using offset: Y: 5, Z: -10
 
-## Activity 2: Script Implementation (10 mins)
+### Activity 2: Script Implementation (10 mins)
 - Create and assign CameraController.cs to the Main Camera
 - Drag the Player GameObject into the player field in the Inspector
 - Adjust the offset and smooth speed as desired
 
-## Activity 3: Test and Tune (10–15 mins)
+### Activity 3: Test and Tune (10–15 mins)
 - Enter Play Mode
 - Adjust the offset to see more of the upcoming terrain
 - Increase smoothSpeed to make camera feel more responsive

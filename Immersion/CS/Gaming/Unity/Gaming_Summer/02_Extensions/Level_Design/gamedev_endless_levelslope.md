@@ -1,15 +1,15 @@
-## 🏗️ Modifying Your Level Design (2-Part Lesson)
+# 🏗️ Modifying Your Level Design (2-Part Lesson)
 
-### Overview
+## Overview
 In this two-part lesson, Geniuses will transform their existing Roll-a-Ball project into the Endless Runner genre. This lesson focuses on level layout, terrain shaping, and Unity Editor design techniques. Each part takes place during a single instructional day, divided into three one-hour sessions with short breaks in between.
 
-### Objective
+## Objective
 By the end of the lesson, Geniuses will:
 - Understand Endless Runner design conventions.
 - Create a sloped level.
 - Prepare their scene for further scripting and genre-based challenges.
 
-### Key Terms
+## Key Terms
 - **Endless Runner**: A game genre where the player constantly moves forward through a procedurally generated or looped level.
 - **Slope/Terrain**: Angled surfaces designed to direct the movement of the player.
 - **Trigger**: A collider that detects events (e.g., reaching a new tile or level chunk).
