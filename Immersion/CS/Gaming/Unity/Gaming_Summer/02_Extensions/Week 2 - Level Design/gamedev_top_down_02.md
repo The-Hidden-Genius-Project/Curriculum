@@ -1,15 +1,15 @@
-# Top-Down Extension: Creating Closed Arenas/Mazes and Spawn Zones 
+# Top-Down Extension: Creating Multiple Arenas/Levels and Defining the Play Area
 
 ## Objectives
 
- - **Creating Game Area:** Refresh your understanding of the Roll‑A‑Ball project’s structure and core mechanics.
- - **Creating Spawn Zone(s):** Transition the game view from a third‑person, “follow‑cam” style to a top-down perspective.
+ - **Expanding the Game Area:** We will expand our game area by adding new scenes and using the scale, rotate, and move tools in Unity. An essential element to top-down shooters are their variety of levels that make motivate players to interact with the environment in different ways, creating unique environments for the player.
+ - **Defining the Play Area(s):** Top-down shooters, and most games, have a defined area that players can move around in, so we will define one for our game by updating our PlayerController.cs script.
  - **Code Mastery:** Deepen understanding of Unity by utlizing the Scene tools and properties.
  - **Design Flexibility:** Set the stage for further game extensions (e.g., adding shooting or more game modes).
 
 ## Overview
 
- In addition to 
+ - In this lesson, Geniuses will further develop their (top-down shooter) game with level creation and environment expansion. Each level should have a unique feel to it, where players will be challenged to interact with their environment differently in order to proceed through the levels. This lesson will also cover how to add code that will limit the game area. 
 
 ## Required Materials
 
@@ -24,36 +24,72 @@
 
 
 
-### Method 1: 
+### Part 1 - Defining the Play Area: 
 
- 1. You can manually move your camera to look down at your game by holding right-click on the mouse while moving with WASD on the keyboard. Use Q to fly down, E to fly up.
-    
- 3. Continue from Step 4 in "Method 2" below to finish setting up your camera. 
+- In most games, if not every, there is a limited amount of space where the player is allowed to go. Though the game world may be large, there is a point where players cannot enter - this is essentially a "game barrier". For our top-down shooter game, we want to limit how far the player can move within the game environment by adding some scripts to the **PlayerController.cs** script. In the FixedUpdate section of this script, update your code with the following (you may have the first 2 lines already from the Roll-A-Ball project):
 
-### Method 2:
+```csharp
+  private void FixedUpdate()
+    {
+        //Code from Roll-A-Ball Project (make sure you have this)
+        Vector3 movement = new Vector3(movementX, 0.0f, movementY);
+        rb.AddForce(movement * speed);
 
-https://github.com/user-attachments/assets/35384d81-e932-450d-a96f-67d85a85127f
+        Vector3 pos = transform.position;
+        Vector3 velocity = rb.linearVelocity;
 
- 1. In the Scene window, in the top-right corner, there are 3 dots. Click it and select “Overlay Menu”.
-    
- 2. In the pop-up window that appears, select “Orientation” and “Cameras”. This will bring up two items on your screen(if they are not already showing):
- a window that lets you see what the “Main Camera” game object is looking at, and a compass-like object we will call the "Scene Gizmo".
- 
- 3. Click the “Y” stick on the Scene Gizmo. Your Scene will flip to a top view of the game.
-    
- 4. In the hierarchy, right-click the “Main Camera” game object and select “Align with View” near the bottom of the list. This will convert the Main Camera to the current view of your Scene Camera (your view of the scene). Adjust the Main Camera view to your liking by using the Move tool (the hand icon in the tools bar).
-    
- 5. Test your game out (press the Play button at the top of the editor). As you move your player around, the camera will follow from above.
+        // Clamp X axis
+        if (pos.x < -xRange)
+        {
+            pos.x = -xRange;
+            velocity.x = 0f; // stop movement in X
+        }
+        else if (pos.x > xRange)
+        {
+            pos.x = xRange;
+            velocity.x = 0f;
+        }
 
+        // Clamp Z axis (assuming you're using Y as up, and Z as forward)
+        if (pos.z < -zRange)
+        {
+            pos.z = -zRange;
+            velocity.z = 0f; // stop movement in Z
+        }
+        else if (pos.z > zRange)
+        {
+            pos.z = zRange;
+            velocity.z = 0f;
+        }
+
+        // Apply the clamped position and updated velocity
+        transform.position = pos;
+        rb.linearVelocity = velocity;
+    }
+
+```
+- From this point, we can determine how far we want our player to move within a specific area by utilizing the Unity Editor and adjusting the xRange and zRange variables:
+https://github.com/user-attachments/assets/d4e72111-c4cc-4e98-8ad1-929bb6c6528c
+- As you change the numbers to your liking, notice where the player can and cannot move. The code above is fixed to keep the player within an "invisible square". There are no physical barriers stopping the player from leaving the area. As you move on to expanding your game area, you can use objects to "mark" where those invisible barriers are so you know where to place objects, then remove them later. We don't want a powerup being outside of the player's reach!
+
+
+
+### Part 2 - Creating Multiple Arenas/Levels: 
+
+- We want to keep our players engaged, motivated, and challenged as they progress through the game. To do this, we want to add multiple levels with varying obstacles, mechanics, designs and colors to make the environment lively.
+- Start by **expanding our game area** by using the Scale tool to increase the size of the "ground" object we have in the hierarchy.
+- Once you have set up your first level, go to your Scenes folder, click on your current scene, then press Command Key + D, at the same time to duplicate the scene. You should see another scene pop up next to it.
+https://github.com/user-attachments/assets/a8a2c798-29ec-4407-8489-1020e21eae08
 ---
 
 ## Wrap-Up
 
 - **Reflect:**  
-  Ask your cohort what feelings the top-down view evokes compared to the third‑person perspective.
+  How would you, as a player, feel if every level were designed the same?
+  What makes you want to progress through the levels?
 
 - **Discussion:**  
-  How might a top-down view change the way the gameplay feels? What additional mechanics (such as aiming or interactive UI elements) could enhance the experience?
+  What features of a top-down shooter do you notice in other types of games?
 
 - **Next Steps:**  
   Use this as a refresher. Later lessons can build upon this base by extending mechanics (e.g., adding shooter components or dynamic camera transitions).
