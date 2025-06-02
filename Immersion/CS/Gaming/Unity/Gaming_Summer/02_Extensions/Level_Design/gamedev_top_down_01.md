@@ -9,7 +9,7 @@
 
 ## Overview
 
- In the original Roll‑A‑Ball project, the camera follows the player’s sphere from a fixed offset, giving the player a third‑person view. In this lesson, you’ll transform that viewpoint so that the player “sees” the world from the “top” of the game, as if we are looking down at the game.
+ In the original Roll‑A‑Ball project, the camera follows the player’s sphere from a fixed offset, giving the player a bird's-eye view. In this lesson, you’ll transform that viewpoint so that the player “sees” the world from the “top” of the game, as if we are looking down at the game.
 
 ## Required Materials
 
