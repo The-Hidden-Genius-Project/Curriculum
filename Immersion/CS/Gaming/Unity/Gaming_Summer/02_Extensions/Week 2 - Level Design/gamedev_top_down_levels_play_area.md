@@ -29,8 +29,8 @@
 - In most games, if not every, there is a limited amount of space where the player is allowed to go. Though the game world may be large, there is a point where players cannot enter - this is essentially a "game barrier". For our top-down shooter game, we want to limit how far the player can move within the game environment by adding some scripts to the **PlayerController.cs** script. In the **FixedUpdate** function of this script, update your code with the following (you may have the first 2 lines already from the Roll-A-Ball project):
   1. Add two new variables to the top of your class:
      ```csharp
-        private float xRange;
-        private float zRange;
+        public float xRange;
+        public float zRange;
      ```
      https://github.com/user-attachments/assets/bc3f8973-dd2a-4829-a26f-13fd7e0070ad
      
