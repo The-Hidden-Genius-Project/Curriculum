@@ -32,7 +32,7 @@
         public float xRange;
         public float zRange;
      ```
-     https://github.com/user-attachments/assets/bc3f8973-dd2a-4829-a26f-13fd7e0070ad
+     https://github.com/user-attachments/assets/bc3f8973-dd2a-4829-a26f-13fd7e0070ad](https://github.com/user-attachments/assets/33a45d66-05b3-4f69-9495-ac1c5fdf2a66
      
   2. Update **PlayerController.cs** with the following: 
 
