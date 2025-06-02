@@ -34,7 +34,7 @@
      ```
      https://github.com/user-attachments/assets/bc3f8973-dd2a-4829-a26f-13fd7e0070ad
      
-  2. Update **PlayerController.cs** witht he following: 
+  2. Update **PlayerController.cs** with the following: 
 
 ```csharp
   private void FixedUpdate()
