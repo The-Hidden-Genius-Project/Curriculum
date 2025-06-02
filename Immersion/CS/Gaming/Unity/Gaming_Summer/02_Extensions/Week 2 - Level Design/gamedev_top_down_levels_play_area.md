@@ -69,7 +69,9 @@
 
 ```
 - From this point, we can determine how far we want our player to move within a specific area by utilizing the Unity Editor and adjusting the xRange and zRange variables:
+  
 https://github.com/user-attachments/assets/d4e72111-c4cc-4e98-8ad1-929bb6c6528c
+
 - As you change the numbers to your liking, notice where the player can and cannot move. The code above is fixed to keep the player within an "invisible square". There are no physical barriers stopping the player from leaving the area. As you move on to expanding your game area, you can use objects to "mark" where those invisible barriers are so you know where to place objects, then remove them later. We don't want a powerup being outside of the player's reach!
 
 
@@ -79,7 +81,9 @@ https://github.com/user-attachments/assets/d4e72111-c4cc-4e98-8ad1-929bb6c6528c
 - We want to keep our players engaged, motivated, and challenged as they progress through the game. To do this, we want to add multiple levels with varying obstacles, mechanics, designs and colors to make the environment lively.
 - Start by **expanding our game area** by using the Scale tool to increase the size of the "ground" object we have in the hierarchy.
 - Once you have set up your first level, go to your Scenes folder, click on your current scene, then press Command Key + D, at the same time to duplicate the scene. You should see another scene pop up next to it.
+  
 https://github.com/user-attachments/assets/a8a2c798-29ec-4407-8489-1020e21eae08
+
 ---
 
 ## Wrap-Up
