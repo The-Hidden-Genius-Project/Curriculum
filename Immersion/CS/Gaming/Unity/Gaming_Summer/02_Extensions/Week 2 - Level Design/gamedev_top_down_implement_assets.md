@@ -1,0 +1,77 @@
+# Top-Down Extension: Implementing Top-Down Shooter Assets and Furthering Design
+
+## Objectives
+
+ - **Implementing Assets into Unity Project:** Unity provides a rich amount of assets available on their website. Geniuses will learn how to implement these into their projects.
+ - **How World-building affects gameplay:** Geniuses will build levels will varying obstacles and designs to keep the player enegaged and motivated as they progress.
+ - **Code Mastery:** Deepen understanding of Unity by utlizing the Scene tools and properties.
+ - **Design Flexibility:** Set the stage for further game extensions (e.g., adding shooting or more game modes).
+
+## Overview
+
+ - In this lesson, Geniuses will learn to add assets into their game that will support them in building unique environments for their variety of levels.
+
+## Required Materials
+
+ - Unity 6 or later
+ - Roll-A-Ball project (completed from Week 1)
+
+---
+
+## Step-by-Step Instructions
+
+**Ask the Geniuses:** How many lines of code do you think are in a AAA videogame (AAA refers to large videogame publishers like Nintendo, Sony, Microsoft)? Game examples: Fortnite, God of War, Halo
+
+**Answer:** AAA games, on average, use anywhere from 1 million to 10 million lines of code! 
+
+Now, that is A LOT of code to implement. Imagine how long it takes to design game assets like buildings, terrain, and characters? Luckily, Unity has an Asset Store that allows us to use free and paid assets, we only have to download it. 
+
+### Part 1 - Implementing Assets from Unity Store: 
+
+  1. The following link will take you to Unity's 2D Asset section in their Asset Store: https://assetstore.unity.com/search#cf-ec_category=2d&q=top%20down
+
+  2. Under the "Filters" section where it says "Price", select "Price" and press "Free". Now, all the free 2D top-down assets will appear. 
+
+  **NOTE:** Your game is in a 3D Engine but we are viewing it in 2D. Be aware of using 2D and 3D assets because they may appear differently in the editor. Always test out your stuff in game to see how they look.
+
+  The instructions below highlight what the video shows: 
+
+  https://github.com/user-attachments/assets/eb5293f5-67bd-4db5-93bb-a0a23c3ede26
+
+  3. Create a "downloads" folder in your "Assets" so you can drag-and-drop your newly downloaded assets in there. 
+  4. Find the asset you like, then click on it.
+  5. Click on "Add to my Assets".
+  6. Press "Accept".
+  7. At the top of screen, click "Open in Unity" (if it doesn't appear, open Unity manually, go to Window > My Assets, then click your newly added asset).
+  8. Click "Download" on the asset you picked. 
+  9. Click "Import to Project".
+  10. click "Import". The downloaded asset should now appear in your "Assets" folder in your "Project" section. 
+
+
+
+### Part 2 - Designing the Levels: 
+
+  1. Top-down shooters can be definied by their open and closed level styles. There are times where the player may have open space to move, and spaces where their movement is limited. Mixing the two into your game will increase the challenge and encourage different tactics.
+
+  2. Form chokepoints in your game - small spots that are difficult to move in. Placing a reward or upgrade in that area will encourage the player to explore those areas:
+
+  <img width="1214" alt="Image" src="https://github.com/user-attachments/assets/e3dcb535-f7d0-4944-9418-f9fa7299dea0" />
+
+  3. Add Prefabs and Objects from your Assets to the Scene. If you are adding 2D assets, they may appear sideways, so you will need to rotate them:
+
+  https://github.com/user-attachments/assets/cb267f78-319a-4af7-abf7-286d7ddfa7d0
+
+  4. Test your game out and use the Scale, Rotate, and Move tools to fix your environment to your liking.
+
+
+## Wrap-Up
+
+- **Reflect:**  
+  How would you, as a player, feel if every level were designed the same?
+  What makes you want to progress through the levels?
+
+- **Discussion:**  
+  What features of a top-down shooter do you notice in other types of games?
+
+- **Next Steps:**  
+  Use this as a refresher. Later lessons can build upon this base by extending mechanics (e.g., adding shooter components or dynamic camera transitions).
