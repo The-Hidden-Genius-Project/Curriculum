@@ -61,17 +61,17 @@ Now, that is A LOT of code to implement. Imagine how long it takes to design gam
 
   https://github.com/user-attachments/assets/cb267f78-319a-4af7-abf7-286d7ddfa7d0
 
-  4. Test your game out and use the Scale, Rotate, and Move tools to fix your environment to your liking.
+  4. Test your game out, and use the Scale, Rotate, and Move tools to fix your environment to your liking.
 
 
 ## Wrap-Up
 
 - **Reflect:**  
-  How would you, as a player, feel if every level were designed the same?
-  What makes you want to progress through the levels?
+  What advantages/disadvtanges does the player have in open areas in a top-down shooter? How about closed areas?
 
 - **Discussion:**  
-  What features of a top-down shooter do you notice in other types of games?
+  What keeps a player engaged throughout the level?
+  How do powerups or rewards play a role in game design?
 
 - **Next Steps:**  
   Use this as a refresher. Later lessons can build upon this base by extending mechanics (e.g., adding shooter components or dynamic camera transitions).
