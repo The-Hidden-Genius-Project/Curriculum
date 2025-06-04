@@ -58,11 +58,11 @@ public class Hazard : MonoBehaviour
 
 3. In the Unity Editor:
 
-Select your Player GameObject.
+4. Select your Player GameObject.
 
-In the Inspector, set the Tag dropdown to Player.
+5. In the Inspector, set the Tag dropdown to Player.
 
-Make sure the Player object has a Collider and a Rigidbody (set Rigidbody to Kinematic if needed).
+6. Make sure the Player object has a Collider and a Rigidbody (set Rigidbody to Kinematic if needed).
 
 Part 3: Turn Hazards into Prefabs
 Once your hazard object has a material and a working script:
@@ -74,21 +74,20 @@ Now you can reuse it anywhere in your level.
 Place multiple copies to create a challenge path or trap zone for the player.
 
 Part 4: Test and Expand
-Press Play in Unity.
 
-Move your player toward the hazard.
+1. Press Play in Unity.
 
-If they touch it, the player should disappear (be destroyed).
+2. Move your player toward the hazard.
 
-If not:
+3. If they touch it, the player should disappear (be destroyed).
 
-Double-check the Tag on the Player object.
+    i. If not: Double-check the Tag on the Player object.
 
-Make sure the hazard’s collider is set to Trigger.
+4. Make sure the hazard’s collider is set to Trigger.
 
-Confirm both objects have colliders.
+5. Confirm both objects have colliders.
 
-Check for Console errors.
+6. Check for Console errors.
 
 Optional Expansion:
 
@@ -102,7 +101,3 @@ Discussion:
 Why are hazards important in a top-down shooter?
 What kind of emotions or decisions do hazards provoke in the player?
 How can hazards help define the pace and shape of a level?
-
-python
-Copy
-Edit
