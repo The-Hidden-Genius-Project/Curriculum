@@ -109,25 +109,35 @@ public float projectileCooldown
      }
    }
   ```
-  6. Create a new script named "Projectile".
+  6. Inside the Update() or FixedUpdate() function of PlayerController, add the following code. This tells our player to fire a projectile whenever the "space" key is pressed:
+     ```csharp
+     //fire projectile
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            FireProjectile();
+        }
+
+        RotateTowardsMouse();
+     ```
+  8. Create a new script named "Projectile".
   
-  7. Add the following code:
+  9. Add the following code:
      
      ```csharp
              using UnityEngine;
              
              public class Projectile : MonoBehaviour
              {
-             public float lifeTime = 3f;
+               public float lifeTime = 3f;
              
              void Start()
              {
-             Destroy(gameObject, lifeTime); // Destroy the projectile after 3 seconds
+               Destroy(gameObject, lifeTime); // Destroy the projectile after 3 seconds
              }
              }
      ```
 
-You will need to assign all values in the inspector with their respective objects or inputs of your script **will not work**. Be sure to check for spelling errors and scope problems if any issues arise. Check your console to make sure there are no errors. 
+You will need to assign all values in the inspector with their respective objects or inputs, or your script **will not work**. Be sure to check for spelling errors and scope problems if any issues arise. Check your console to make sure there are no errors. 
 
 8. Test your game out. Observe that whatever direction your mouse is pointing, the projectile fires. If this is not working, look at the console and check for errors. Check the script for correct spelling, as well.
 
