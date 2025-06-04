@@ -33,65 +33,69 @@ video by it
 
 ```csharp
 using UnityEngine;
+using System.Collections;
 
 [RequireComponent(typeof(Rigidbody))]
 public class PlayerDash : MonoBehaviour
 {
-    public float dashForce = 10f;
-    public float dashCooldown = 1f;
-
-    private float lastDashTime;
+    public float dashForce = 10f; //how much force is applied to the rigidbody of the player
+    public float dashDuration = 0.1f; //how long the dash lasts
+    public float dashCooldown = 1f; // how long the player must wait until it can dash again
+    private bool canDash = true;
     private Rigidbody rb;
 
     void Start()
     {
+        //gives us the player's rigidbody so we can apply physics
         rb = GetComponent<Rigidbody>();
     }
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.LeftShift) && Time.time - lastDashTime > dashCooldown)
+        //if left-shift is pressed and canDash equals true, the player dashes
+        if (Input.GetKeyDown(KeyCode.LeftShift) && canDash)
         {
-            Dash();
+            StartCoroutine(PerformDash());
         }
     }
 
-    void Dash()
+    private IEnumerator PerformDash()
     {
-        lastDashTime = Time.time;
-
-        // Get movement direction based on input
+        canDash = false;
+        //calculates the direction so it can boost the player in that direction
         Vector3 inputDirection = new Vector3(Input.GetAxis("Horizontal"), 0, Input.GetAxis("Vertical")).normalized;
-
-        // If player isn't pressing a direction, dash forward
+        //boosts the player even if they havent chosen a direction yet
         if (inputDirection == Vector3.zero)
-        {
             inputDirection = transform.forward;
-        }
 
+       // rb.linearVelocity = Vector3.zero; // optional: stop current motion
         rb.AddForce(inputDirection * dashForce, ForceMode.VelocityChange);
+        //duration that the dash lasts
+        yield return new WaitForSeconds(dashDuration);
+        //duration until player can dash again
+        yield return new WaitForSeconds(dashCooldown);
+        canDash = true;
     }
 }
+
 ```
 ### Part 2: Add the Script to the Player
-Click on your Player GameObject in the Hierarchy.
 
-Drag and drop the PlayerDash.cs script onto the Inspector panel.
+1. Click on your Player GameObject in the Hierarchy.
 
-Set your desired Dash Force and Dash Cooldown values in the Inspector (start with 10 and 1).
+2. Drag and drop the PlayerDash.cs script onto the Inspector panel.
+
+3. Set your desired Dash Force and Dash Cooldown values in the Inspector (start with 10 and 1).
 
 ### Part 3: Test and Adjust
-Press Play.
 
-Use WASD to move your player.
+1. Press Play.
 
-Press Left Shift to dash.
+i. Use WASD to move your player.
 
-If you’re not moving, the player will dash forward.
+ii. Press Left Shift to dash.
 
-If you are pressing a direction, the player will dash that way.
-
-Tune the dashForce and dashCooldown values until it feels right.
+iii. If you’re not moving, the player will dash forward. If you are pressing a direction, the player will dash that way. Tune the dashForce and dashCooldown values until it feels right.
 
 ### Wrap-Up
 
