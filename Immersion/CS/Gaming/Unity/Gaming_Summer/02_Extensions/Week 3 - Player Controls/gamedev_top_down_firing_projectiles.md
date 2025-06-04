@@ -43,12 +43,12 @@ Part 2:
   video:
   
   1. Add the following variables to the PlayerController.cs script:
+     
     ```csharp
     public GameObject projectilePrefab;
     public float projectileSpeed;
     public Transform firePoint;
     public float projectileCooldown;
-
     ```
 
   2. Create an empty object named "firepoint".
@@ -58,6 +58,7 @@ Part 2:
   4. In the Unity Editor, drag the Projectile prefab into the projectilePrefab and firepoint object into the PlayerController script in the Inspector. 
 
   5. Add 2 new functions to PlayerController.cs:
+     
     ```csharp
      void RotateTowardsMouse()
     {
@@ -111,9 +112,11 @@ Part 2:
         }
     }
     ```
+    
     6. Create a new script named "Projectile".
 
     7. Add the following code:
+    
       ```csharp
       using UnityEngine;
 
@@ -127,15 +130,13 @@ Part 2:
           }
       }
       ```
-    
+      
     You will need to assign all values in the inspector with their respective objects or inputs of your script **will not work**. Be sure to check for spelling errors and scope problems if any issues arise. Check your console to make sure there are no errors. 
 
     8. Test your game out. Observe that whatever direction your mouse is pointing, the projectile fires. If this is not working, look at the console and check for errors. Check the script for correct spelling, as well.
 
     video:
 
-
-  
 
 ## Wrap-Up
 
