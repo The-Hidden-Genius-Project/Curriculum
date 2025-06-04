@@ -23,7 +23,7 @@ Geniuses will populate their top-down shooter with interactive environment hazar
 
 ### Part 1: Add Environment Objects
 
-video by it
+https://github.com/user-attachments/assets/b113fdf4-c768-456a-8707-e566f7672fc9
 
 1. In the **Hierarchy**, right-click and go to **3D Object > Cube** or **Plane** to represent a hazard (e.g., a spike trap).
 2. Rename the object to `"Hazard"` or something descriptive.
@@ -35,9 +35,9 @@ video by it
 
 ### Part 2: Write Hazard Script
 
-video by it
+https://github.com/user-attachments/assets/1f16dcc6-7f4b-481b-8d90-a9e4c7dc9848
 
-1. Create a new C# script named `"Hazard.cs"` and attach it to your hazard object (create a cube or sphere and name it "Hazard").
+1. Create a new C# script named `"Hazard.cs"` and attach it to your hazard object.
 
 2. Add the following code:
 
