@@ -1,4 +1,4 @@
-# Top-Down Extension: Creating Multiple Arenas/Levels and Defining the Play Area
+# Top-Down Shooter Extension: Creating Multiple Arenas/Levels and Defining the Play Area
 
 ## Objectives
 

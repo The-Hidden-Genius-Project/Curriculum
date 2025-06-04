@@ -1,4 +1,4 @@
-# Top-Down Extension: Implementing Top-Down Shooter Assets and Furthering Design
+# Top-Down Shooter Extension: Implementing Top-Down Shooter Assets and Furthering Design
 
 ## Objectives
 

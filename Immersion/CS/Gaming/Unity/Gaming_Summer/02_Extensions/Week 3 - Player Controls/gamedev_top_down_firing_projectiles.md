@@ -1,0 +1,149 @@
+# Top-Down Shooter Extension: Firing Projectiles
+
+## Objectives
+
+ - **Adding Projectiles to Game:** Geniuses will learn to simulate projectiles in Unity 6 using scripts in C# and the Unity Editor. 
+ - **Adding Button Commands to Game:** Geniuses will learn to create their own button commands for projectiles and additional ones for their game. 
+ - **Design Flexibility:** Set the stage for further game extensions (e.g., adding shooting or more game modes).
+
+## Overview
+
+- 
+
+## Required Materials
+
+ - The **Roll‑A‑Ball** Unity project (completed from the previous unit).
+ - Familiarity with the Unity Editor, C# basics, and the existing Ball Movement script.
+ - Visual Studio (or your preferred code editor for Unity).
+
+---
+
+## Step-by-Step Instructions
+
+
+
+Part 1: 
+
+  https://github.com/user-attachments/assets/ce743801-e631-442e-a752-ce5ca8889f6b
+
+  1. Create a new sphere GameObject and name it "Projectile".
+
+  2. Reset the GameObject in the Inspector (this sets the object to the origin of the Scene).
+
+  2. Add a RigidBody Component to the Projectile GameObject (Not RigidBody 2D).
+
+  3. Add a Collider.
+
+  4. Make it a prefab by dragging it into your "Prefabs" folder so it becomes a reusable object.
+
+  5. Delete the "Projectle" GameObject from the hierarchy.
+
+Part 2:
+
+  video:
+  
+  1. Add the following variables to the PlayerController.cs script:
+    ```csharp
+    public GameObject projectilePrefab;
+    public float projectileSpeed;
+    public Transform firePoint;
+    public float projectileCooldown;
+
+    ```
+
+  2. Create an empty object named "firepoint".
+
+  3. Position the firepoint object just a little bit in front of your player object, so the object doesn't touch the player.
+
+  4. In the Unity Editor, drag the Projectile prefab into the projectilePrefab and firepoint object into the PlayerController script in the Inspector. 
+
+  5. Add 2 new functions to PlayerController.cs:
+    ```csharp
+     void RotateTowardsMouse()
+    {
+        // Step 1: Ray from the camera, through the mouse
+        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+
+        // Step 2: Create a plane at the player’s Y level (XZ plane)
+        Plane groundPlane = new Plane(Vector3.up, new Vector3(0, transform.position.y, 0));
+        float distanceToPlane;
+
+        // Step 3: See where the ray intersects the plane
+        if (groundPlane.Raycast(ray, out distanceToPlane))
+        {
+            // Step 4: Get that point in world space
+            Vector3 mouseWorldPosition = ray.GetPoint(distanceToPlane);
+
+            // Step 5: Calculate direction from *player* to *that point*
+            Vector3 direction = (mouseWorldPosition - transform.position).normalized;
+
+            // Step 6: Face the player that way (only rotate on Y)
+            Quaternion targetRotation = Quaternion.LookRotation(direction);
+            transform.rotation = Quaternion.Euler(0f, targetRotation.eulerAngles.y, 0f);
+        }
+
+    }
+    
+    void FireProjectile()
+    {
+        // Step 1: Ray from camera to mouse position
+        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+        Plane groundPlane = new Plane(Vector3.up, new Vector3(0, firePoint.position.y, 0));
+        float distanceToPlane;
+
+        if (groundPlane.Raycast(ray, out distanceToPlane))
+        {
+            // ✅ FIXED: Get the world position of the mouse
+            Vector3 mouseWorldPos = ray.GetPoint(distanceToPlane);
+
+            // ✅ FIXED: Calculate direction from the firePoint to the mouse
+            Vector3 direction = (mouseWorldPos - firePoint.position).normalized;
+
+            // ✅ FIXED: Instantiate projectile with rotation toward mouse
+            GameObject projectile = Instantiate(projectilePrefab, firePoint.position, Quaternion.LookRotation(direction));
+
+            // ✅ FIXED: Set velocity toward mouse
+            Rigidbody rb = projectile.GetComponent<Rigidbody>();
+            if (rb != null)
+            {
+                rb.linearVelocity = direction * projectileSpeed;
+            }
+        }
+    }
+    ```
+    6. Create a new script named "Projectile".
+
+    7. Add the following code:
+      ```csharp
+      using UnityEngine;
+
+      public class Projectile : MonoBehaviour
+      {
+          public float lifeTime = 3f;
+          
+          void Start()
+          {
+              Destroy(gameObject, lifeTime); // Destroy the projectile after 3 seconds
+          }
+      }
+      ```
+    
+    You will need to assign all values in the inspector with their respective objects or inputs of your script **will not work**. Be sure to check for spelling errors and scope problems if any issues arise. Check your console to make sure there are no errors. 
+
+    8. Test your game out. Observe that whatever direction your mouse is pointing, the projectile fires. If this is not working, look at the console and check for errors. Check the script for correct spelling, as well.
+
+    video:
+
+
+  
+
+## Wrap-Up
+
+- **Reflect:**  
+  Ask your cohort what feelings the top-down view evokes compared to the third‑person perspective.
+
+- **Discussion:**  
+  How might a top-down view change the way the gameplay feels? What additional mechanics (such as aiming or interactive UI elements) could enhance the experience?
+
+- **Next Steps:**  
+  Use this as a refresher. Later lessons can build upon this base by extending mechanics (e.g., adding shooter components or dynamic camera transitions).

@@ -1,4 +1,4 @@
-# Lesson 1: Converting To A Top-Down Shooter
+# Top-Down Shooter Extension: Converting To A Bird's-Eye View or Top-Down View
 
 ## Objectives
 
