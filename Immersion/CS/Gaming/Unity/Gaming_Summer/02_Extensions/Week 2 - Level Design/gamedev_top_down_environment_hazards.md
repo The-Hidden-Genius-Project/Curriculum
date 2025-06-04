@@ -64,7 +64,7 @@ public class Hazard : MonoBehaviour
 
 6. Make sure the Player object has a Collider and a Rigidbody (set Rigidbody to Kinematic if needed).
 
-Part 3: Turn Hazards into Prefabs
+### Part 3: Turn Hazards into Prefabs
 
 Once your hazard object has a material and a working script:
 
@@ -74,7 +74,7 @@ Once your hazard object has a material and a working script:
 
 3. Place multiple copies to create a challenge path or trap zone for the player.
 
-Part 4: Test and Expand
+### Part 4: Test and Expand
 
 1. Press Play in Unity.
 
@@ -90,7 +90,7 @@ Part 4: Test and Expand
 
 6. Check for Console errors.
 
-Optional Expansion:
+### Optional Expansion:
 
 Create new scripts for hazards that move, reset the level, or play sound effects when triggered.
 
