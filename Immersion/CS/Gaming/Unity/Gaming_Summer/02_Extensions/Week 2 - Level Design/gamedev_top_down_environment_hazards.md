@@ -9,7 +9,7 @@
 
 ## Overview
 
-Geniuses will populate their top-down shooter with interactive environment hazards like spikes, lasers, or toxic puddles. These objects will trigger an effect—such as destroying the player—when touched. This lesson introduces Unity’s Collider system, trigger zones, and player-object interactions, and supports the design of more tactical or intense gameplay. No UI or health bar is needed yet—just simple cause and effect using scripting and collision logic.
+Geniuses will populate their top-down shooter with interactive environment hazards like spikes, lasers, or toxic puddles. These objects will trigger an effect—such as destroying the player—when touched. This lesson uses Unity’s Collider system, trigger zones, and player-object interactions, and supports the design of more tactical or intense gameplay. No UI or health bar is needed yet—just simple cause and effect using scripting and collision logic. These lessons may have overlap with lessons from the original Roll-A-Ball project - that is fine, repetition is great for memorization and practice. 
 
 ## Required Materials
 
