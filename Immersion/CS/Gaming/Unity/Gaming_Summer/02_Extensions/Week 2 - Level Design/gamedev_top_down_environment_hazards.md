@@ -37,7 +37,7 @@ video by it
 
 video by it
 
-1. Create a new C# script named `"Hazard.cs"` and attach it to your hazard object.
+1. Create a new C# script named `"Hazard.cs"` and attach it to your hazard object (create a cube or sphere and name it "Hazard").
 
 2. Add the following code:
 
@@ -65,13 +65,14 @@ public class Hazard : MonoBehaviour
 6. Make sure the Player object has a Collider and a Rigidbody (set Rigidbody to Kinematic if needed).
 
 Part 3: Turn Hazards into Prefabs
+
 Once your hazard object has a material and a working script:
 
-Drag the entire hazard object from the Hierarchy into your Prefabs folder in the Project window.
+1. Drag the entire hazard object from the Hierarchy into your Prefabs folder in the Project window.
 
-Now you can reuse it anywhere in your level.
+2. Now you can reuse it anywhere in your level.
 
-Place multiple copies to create a challenge path or trap zone for the player.
+3. Place multiple copies to create a challenge path or trap zone for the player.
 
 Part 4: Test and Expand
 
@@ -93,11 +94,12 @@ Optional Expansion:
 
 Create new scripts for hazards that move, reset the level, or play sound effects when triggered.
 
-Wrap-Up
-Reflect:
+## Wrap-Up
+
+- **Reflect:**  
 Ask Geniuses how it felt to implement their first interactive hazard. Did it behave how they expected? Did the hazard affect the way they moved around the level?
 
-Discussion:
+- **Discussion:**
 Why are hazards important in a top-down shooter?
 What kind of emotions or decisions do hazards provoke in the player?
 How can hazards help define the pace and shape of a level?
