@@ -23,7 +23,7 @@ To keep your code modular and maintainable, Geniuses will create a separate `Pla
 
 ### Part 1: Create the Dash Script
 
-video by it
+https://github.com/user-attachments/assets/f99f5355-dea3-42d5-bd57-268cf27d572a
 
 1. In your **Project > Scripts** folder, right-click and choose **Create > C# Script**.
 2. Name it `PlayerDash.cs`.
@@ -38,9 +38,9 @@ using System.Collections;
 [RequireComponent(typeof(Rigidbody))]
 public class PlayerDash : MonoBehaviour
 {
-    public float dashForce = 10f; //how much force is applied to the rigidbody of the player
-    public float dashDuration = 0.1f; //how long the dash lasts
-    public float dashCooldown = 1f; // how long the player must wait until it can dash again
+    public float dashForce ; //how much force is applied to the rigidbody of the player
+    public float dashDuration; //how long the dash lasts
+    public float dashCooldown; // how long the player must wait until it can dash again
     private bool canDash = true;
     private Rigidbody rb;
 
@@ -81,19 +81,23 @@ public class PlayerDash : MonoBehaviour
 ```
 ### Part 2: Add the Script to the Player
 
+https://github.com/user-attachments/assets/0037f1c5-bab2-4705-a548-4f27ac1e26ff
+
 1. Click on your Player GameObject in the Hierarchy.
 
-2. Drag and drop the PlayerDash.cs script onto the Inspector panel.
+2. Attach the "PlayerDash.cs" script onto the player.
 
 3. Set your desired Dash Force and Dash Cooldown values in the Inspector (start with 10 and 1).
 
 ### Part 3: Test and Adjust
 
+https://github.com/user-attachments/assets/e5408bd0-ff5c-4007-8301-156cd1cbc0b0
+
 1. Press Play.
 
-i. Use WASD to move your player.
+i. Use WASD or the arrow keys to move your player.
 
-ii. Press Left Shift to dash.
+ii. Press Left Shift to dash. You will notice the player move a lot quicker in the direction you are going.
 
 iii. If you’re not moving, the player will dash forward. If you are pressing a direction, the player will dash that way. Tune the dashForce and dashCooldown values until it feels right.
 
