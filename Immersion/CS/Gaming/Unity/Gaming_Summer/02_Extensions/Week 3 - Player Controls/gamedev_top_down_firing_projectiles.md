@@ -59,57 +59,57 @@ Part 2:
   6. Add 2 new functions to PlayerController.cs:
      
      ```csharp
-        void RotateTowardsMouse()
-    {
-        // Step 1: Ray from the camera, through the mouse
-        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-
-        // Step 2: Create a plane at the player’s Y level (XZ plane)
-        Plane groundPlane = new Plane(Vector3.up, new Vector3(0, transform.position.y, 0));
-        float distanceToPlane;
-
-        // Step 3: See where the ray intersects the plane
-        if (groundPlane.Raycast(ray, out distanceToPlane))
-        {
-            // Step 4: Get that point in world space
-            Vector3 mouseWorldPosition = ray.GetPoint(distanceToPlane);
-
-            // Step 5: Calculate direction from *player* to *that point*
-            Vector3 direction = (mouseWorldPosition - transform.position).normalized;
-
-            // Step 6: Face the player that way (only rotate on Y)
-            Quaternion targetRotation = Quaternion.LookRotation(direction);
-            transform.rotation = Quaternion.Euler(0f, targetRotation.eulerAngles.y, 0f);
-        }
-
-    }
-    
-    void FireProjectile()
-    {
-        // Step 1: Ray from camera to mouse position
-        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-        Plane groundPlane = new Plane(Vector3.up, new Vector3(0, firePoint.position.y, 0));
-        float distanceToPlane;
-
-        if (groundPlane.Raycast(ray, out distanceToPlane))
-        {
-            // ✅ FIXED: Get the world position of the mouse
-            Vector3 mouseWorldPos = ray.GetPoint(distanceToPlane);
-
-            // ✅ FIXED: Calculate direction from the firePoint to the mouse
-            Vector3 direction = (mouseWorldPos - firePoint.position).normalized;
-
-            // ✅ FIXED: Instantiate projectile with rotation toward mouse
-            GameObject projectile = Instantiate(projectilePrefab, firePoint.position, Quaternion.LookRotation(direction));
-
-            // ✅ FIXED: Set velocity toward mouse
-            Rigidbody rb = projectile.GetComponent<Rigidbody>();
-            if (rb != null)
+            void RotateTowardsMouse()
             {
-                rb.linearVelocity = direction * projectileSpeed;
+            // Step 1: Ray from the camera, through the mouse
+            Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+    
+            // Step 2: Create a plane at the player’s Y level (XZ plane)
+            Plane groundPlane = new Plane(Vector3.up, new Vector3(0, transform.position.y, 0));
+            float distanceToPlane;
+    
+            // Step 3: See where the ray intersects the plane
+            if (groundPlane.Raycast(ray, out distanceToPlane))
+            {
+                // Step 4: Get that point in world space
+                Vector3 mouseWorldPosition = ray.GetPoint(distanceToPlane);
+    
+                // Step 5: Calculate direction from *player* to *that point*
+                Vector3 direction = (mouseWorldPosition - transform.position).normalized;
+    
+                // Step 6: Face the player that way (only rotate on Y)
+                Quaternion targetRotation = Quaternion.LookRotation(direction);
+                transform.rotation = Quaternion.Euler(0f, targetRotation.eulerAngles.y, 0f);
+            }
+    
+            }
+        
+        void FireProjectile()
+        {
+            // Step 1: Ray from camera to mouse position
+            Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+            Plane groundPlane = new Plane(Vector3.up, new Vector3(0, firePoint.position.y, 0));
+            float distanceToPlane;
+    
+            if (groundPlane.Raycast(ray, out distanceToPlane))
+            {
+                // ✅ FIXED: Get the world position of the mouse
+                Vector3 mouseWorldPos = ray.GetPoint(distanceToPlane);
+    
+                // ✅ FIXED: Calculate direction from the firePoint to the mouse
+                Vector3 direction = (mouseWorldPos - firePoint.position).normalized;
+    
+                // ✅ FIXED: Instantiate projectile with rotation toward mouse
+                GameObject projectile = Instantiate(projectilePrefab, firePoint.position, Quaternion.LookRotation(direction));
+    
+                // ✅ FIXED: Set velocity toward mouse
+                Rigidbody rb = projectile.GetComponent<Rigidbody>();
+                if (rb != null)
+                {
+                    rb.linearVelocity = direction * projectileSpeed;
+                }
             }
         }
-    }
      ```
     
     6. Create a new script named "Projectile".
