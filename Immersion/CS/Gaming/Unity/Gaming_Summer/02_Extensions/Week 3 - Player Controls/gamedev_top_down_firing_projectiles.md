@@ -147,10 +147,12 @@ video:
 ## Wrap-Up
 
 - **Reflect:**  
-Ask your cohort what feelings the top-down view evokes compared to the third‑person perspective.
+This is quite a hefty script with a lot of questions that may be asked by Geniuses. Ask Geniuses how they feel about the material and slowly go over what each line of code is doing.
 
 - **Discussion:**  
-How might a top-down view change the way the gameplay feels? What additional mechanics (such as aiming or interactive UI elements) could enhance the experience?
+How does having ranged attacks versus melee attacks change the flow of the game?
+What is a prefab?
+Why do we use prefabs?
 
-- **Next Steps:**  
-Use this as a refresher. Later lessons can build upon this base by extending mechanics (e.g., adding shooter components or dynamic camera transitions).
+
+
