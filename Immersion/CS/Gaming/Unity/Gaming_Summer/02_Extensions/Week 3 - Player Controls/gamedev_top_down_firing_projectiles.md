@@ -8,7 +8,7 @@
 
 ## Overview
 
-- 
+- Geniuses will be implementing two new functions to their project: RotateToMouse() and FireProjectile(). This will allow the player object to fire projectiles in the direction their mouse is located. Geniuses will also be introduced to a adding button command to enable to player to fire a projectile when a key on the keyboard is pressed.
 
 ## Required Materials
 
