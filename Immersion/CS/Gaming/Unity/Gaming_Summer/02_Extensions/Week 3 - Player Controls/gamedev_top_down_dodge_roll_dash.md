@@ -85,9 +85,9 @@ https://github.com/user-attachments/assets/0037f1c5-bab2-4705-a548-4f27ac1e26ff
 
 1. Click on your Player GameObject in the Hierarchy.
 
-2. Attach the "PlayerDash.cs" script onto the player.
+2. Attach the `PlayerDash.cs` script onto the player.
 
-3. Set your desired Dash Force and Dash Cooldown values in the Inspector (start with 10 and 1).
+3. Set your desired Dash Force, Dash Duration, and Dash Cooldown values in the Inspector (start with 10. 0,1, and 2, respectively).
 
 ### Part 3: Test and Adjust
 
