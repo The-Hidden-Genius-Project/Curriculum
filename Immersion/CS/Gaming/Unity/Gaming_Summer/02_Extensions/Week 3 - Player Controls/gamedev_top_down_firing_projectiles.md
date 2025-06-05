@@ -32,9 +32,9 @@ Part 1:
   
   2. Add a RigidBody Component to the Projectile GameObject (Not RigidBody 2D).
   
-  3. Add a Collider.
+  3. Add a Box Collider.
   
-  4. Make it a prefab by dragging it into your "Prefabs" folder so it becomes a reusable object.
+  4. Make the projectile prefab by dragging it into your "Prefabs" folder so it becomes a reusable object.
   
   5. Delete the "Projectle" GameObject from the hierarchy.
 
@@ -42,21 +42,26 @@ Part 2:
 
 video:
 
-1. Add the following variables to the PlayerController.cs script:
+1. Add the following import at the top of the `PlayerController.cs` script:
+   
+```csharp
+using System.Collections
+```
+2. Add the following variables to the `PlayerController.cs` script:
 ```csharp
 public GameObject projectilePrefab;
 public float projectileSpeed;
 public Transform firePoint;
-public float projectileCooldown
+public float projectileCooldown;
 ```
+3. Create an empty object named "firePoint".
+4. Drag the firePoint object into the player object. This will make firepoint a **child** object of player, which will allow it to move with the player. 
 
-3. Create an empty object named "firepoint".
+5. Position the firepoint object just a little bit in front of your player object, so the object doesn't touch the player.
 
-4. Position the firepoint object just a little bit in front of your player object, so the object doesn't touch the player.
-
-5. In the Unity Editor, drag the Projectile prefab into the projectilePrefab and firepoint object into the PlayerController script in the Inspector. 
-
-6. Add 2 new functions to PlayerController.cs:
+6. In the Unity Editor, drag the Projectile prefab into the projectilePrefab and firePoint object into their resptive slots of the  PlayerController script in the Inspector. 
+video:
+7. Add 2 new functions to PlayerController.cs: 
 
   ```csharp
   void RotateTowardsMouse()
@@ -81,43 +86,50 @@ public float projectileCooldown
       Quaternion targetRotation = Quaternion.LookRotation(direction);
       transform.rotation = Quaternion.Euler(0f, targetRotation.eulerAngles.y, 0f);
   }
-  
-  void FireProjectile()
-  {
-    // Step 1: Ray from camera to mouse position
-    Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-    Plane groundPlane = new Plane(Vector3.up, new Vector3(0, firePoint.position.y, 0));
-    float distanceToPlane;
-    
-    if (groundPlane.Raycast(ray, out distanceToPlane))
+  //this will set a timer for the projectile so the player cannot spam it. the time can be changed with projectileCooldown
+  IEnumerator FireCooldown()
     {
-      // ✅ FIXED: Get the world position of the mouse
-      Vector3 mouseWorldPos = ray.GetPoint(distanceToPlane);
-      
-      // ✅ FIXED: Calculate direction from the firePoint to the mouse
-      Vector3 direction = (mouseWorldPos - firePoint.position).normalized;
-      
-      // ✅ FIXED: Instantiate projectile with rotation toward mouse
-      GameObject projectile = Instantiate(projectilePrefab, firePoint.position, Quaternion.LookRotation(direction));
-      
-      // ✅ FIXED: Set velocity toward mouse
-      Rigidbody rb = projectile.GetComponent<Rigidbody>();
-      if (rb != null)
-      {
-         rb.linearVelocity = direction * projectileSpeed;
-      }
-     }
-   }
-  ```
-  6. Inside the Update() or FixedUpdate() function of PlayerController, add the following code. This tells our player to fire a projectile whenever the "space" key is pressed:
-     ```csharp
-     //fire projectile
-        if (Input.GetKeyDown(KeyCode.Space))
+        canFire = false;
+
+        FireProjectile();
+
+        yield return new WaitForSeconds(projectileCooldown);
+
+        canFire = true;
+    }
+
+    void FireProjectile()
+    {
+        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+        Plane groundPlane = new Plane(Vector3.up, new Vector3(0, firePoint.position.y, 0));
+        float distanceToPlane;
+
+        if (groundPlane.Raycast(ray, out distanceToPlane))
         {
-            FireProjectile();
+            Vector3 target = ray.GetPoint(distanceToPlane);
+            Vector3 direction = (target - firePoint.position).normalized;
+
+            GameObject projectile = Instantiate(projectilePrefab, firePoint.position, Quaternion.LookRotation(direction));
+
+            Rigidbody rb = projectile.GetComponent<Rigidbody>();
+
+            if (rb != null)
+            {
+                rb.AddForce(direction * projectileSpeed, ForceMode.VelocityChange);
+
+            }
+        }
+    }
+  ```
+  6. Inside the Update() or FixedUpdate() function of `PlayerController.cs`, add the following code. This tells our player to fire a projectile whenever the "space" key is pressed, and rotates our aim towards where our mouse is:
+     
+     ```csharp
+      if (Input.GetKeyDown(KeyCode.Space) && canFire)
+        {
+            StartCoroutine(FireCooldown());
         }
 
-        RotateTowardsMouse();
+        RotateTowardsMouse(); // optional, if you're using aim-to-mouse
      ```
   8. Create a new script named "Projectile".
   
@@ -140,8 +152,6 @@ public float projectileCooldown
 You will need to assign all values in the inspector with their respective objects or inputs, or your script **will not work**. Be sure to check for spelling errors and scope problems if any issues arise. Check your console to make sure there are no errors. 
 
 8. Test your game out. Observe that whatever direction your mouse is pointing, the projectile fires. If this is not working, look at the console and check for errors. Check the script for correct spelling, as well.
-
-video:
 
 
 ## Wrap-Up
