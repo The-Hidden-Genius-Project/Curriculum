@@ -13,10 +13,10 @@ Geniuses will expand their shooting system by adding variety to their projectile
 
 ## Required Materials
 
-- A working **FireProjectile()** system from a previous lesson.
+- A working **FireProjectile()** function from the **Firing Projectiles - Week 3** lesson or another.
 - A **Player GameObject** with existing firing capabilities.
 - Multiple projectile prefabs (e.g., sphere, capsule, custom mesh, etc.).
-- Unity Editor + Visual Studio.
+- Unity 6 Editor + Visual Studio.
 
 ---
 
@@ -31,9 +31,10 @@ video by it
    - `FastProjectile`
    - `SlowHeavyProjectile`
    - `SpreadProjectile`
-3. Customize each one:
+3. Customize each one by dragging them into the Scene. After you have modified them, you will need to drag them back into the Prefabs folder and click "Original Prefab" when the window appears. (MAKE SURE YOU ARE IN THE PREFAB EDITING WINDOW OR CHANGES WILL NOT BE SAVED TO ALL PREFABS):
    - Change **Material/Color**.
    - Adjust **Rigidbody.mass**, **speed**, or **collider size**.
+   - Adjust the speed variable for each one
    - (Optional) Add a particle trail or sound effect to each prefab.
 
 ---
@@ -42,9 +43,10 @@ video by it
 
 video by it
 
-1. In your player shooting script (`PlayerShooting.cs` or similar), add an array of projectile prefabs:
+1. In your player shooting script (`PlayerShooting.cs` or similar), add the following variables:
 
 ```csharp
+//THIS IS AN ARRAY. It will replace your current projectilePrefab variable
 public GameObject[] projectilePrefabs;
 private int currentWeaponIndex = 0;
 ```
@@ -52,11 +54,12 @@ private int currentWeaponIndex = 0;
 ```csharp
 void Update()
 {
+    //press Q to switch weapons
     if (Input.GetKeyDown(KeyCode.Q))
     {
         currentWeaponIndex = (currentWeaponIndex + 1) % projectilePrefabs.Length;
     }
-
+    
     if (Input.GetKeyDown(KeyCode.Space))
     {
         FireProjectile();
@@ -64,53 +67,74 @@ void Update()
 }
 
 ```
-Part 3: Modify FireProjectile() to Use the Selected Weapon
-1. Update your FireProjectile() method:
+### Part 3: Modify FireProjectile() to Use the Selected Weapon
+1. Update your FireProjectile() method (You can copy and paste this over the FireProjectile() function to make it simpler):
 ```csharp
-void FireProjectile()
-{
-    if (Time.time - lastFireTime < projectileCooldown)
-        return;
-
-    lastFireTime = Time.time;
-
-    Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-    Plane groundPlane = new Plane(Vector3.up, new Vector3(0, firePoint.position.y, 0));
-    float distanceToPlane;
-
-    if (groundPlane.Raycast(ray, out distanceToPlane))
+ void FireProjectile()
     {
-        Vector3 mouseWorldPos = ray.GetPoint(distanceToPlane);
-        Vector3 direction = (mouseWorldPos - firePoint.position).normalized;
+        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+        Plane groundPlane = new Plane(Vector3.up, new Vector3(0, firePoint.position.y, 0));
+        float distanceToPlane;
 
-        GameObject selectedProjectile = projectilePrefabs[currentWeaponIndex];
-        GameObject projectile = Instantiate(selectedProjectile, firePoint.position, Quaternion.LookRotation(direction));
-
-        Rigidbody rb = projectile.GetComponent<Rigidbody>();
-        if (rb != null)
+        if (groundPlane.Raycast(ray, out distanceToPlane))
         {
-            rb.velocity = direction * projectileSpeed;
+            Vector3 target = ray.GetPoint(distanceToPlane);
+            Vector3 direction = (target - firePoint.position).normalized;
+
+            //Replace your code with the following
+            GameObject selectedProjectile = projectilePrefabs[currentWeaponIndex];
+
+            // NEW: If using a shotgun/spread weapon (e.g., index 1), fire in a cone
+            if (currentWeaponIndex == 1)
+            {
+                int numberOfProjectiles = 5; // bullets in spread
+                float spreadAngle = 45f;     // total spread angle
+
+                Quaternion baseRotation = Quaternion.LookRotation(direction);
+                float halfAngle = spreadAngle / 2f;
+
+                for (int i = 0; i < numberOfProjectiles; i++)
+                {
+                    // Spread angle based on index
+                    float angleOffset = Mathf.Lerp(-halfAngle, halfAngle, i / (numberOfProjectiles - 1f));
+
+                    // Rotate direction around Y axis
+                    Quaternion rotation = baseRotation * Quaternion.Euler(0, angleOffset, 0);
+                    Vector3 spreadDirection = rotation * Vector3.forward;
+
+                    GameObject spreadProjectile = Instantiate(selectedProjectile, firePoint.position, rotation);
+
+                    Rigidbody rb = spreadProjectile.GetComponent<Rigidbody>();
+                    if (rb != null)
+                    {
+                        rb.AddForce(spreadDirection * projectileSpeed, ForceMode.VelocityChange);
+                    }
+                }
+            }
+            else
+            {
+                //  DEFAULT: Regular single projectile
+                GameObject projectile = Instantiate(selectedProjectile, firePoint.position, Quaternion.LookRotation(direction));
+
+                Rigidbody rb = projectile.GetComponent<Rigidbody>();
+                if (rb != null)
+                {
+                    rb.AddForce(direction * projectileSpeed, ForceMode.VelocityChange);
+                }
+            }
         }
     }
-}
+
 ```
-2. Assign different prefabs into the projectilePrefabs array in the Unity Inspector.
+2. Assign your different prefabs into the projectilePrefabs array in the Unity Inspector.
+3. Test your game out. Your initial weapon should be a singular object shot out. When you press Q, it should switch to a spreadshot. If there are any problems, review the script and check your console for errors.
+4. Geniuses may have other ideas for weapons. Allow them to experiment and try out new code and combination to make variations. 
    
-Part 4: Customize Each Projectile
-
-1. Open each projectile prefab and create a new script for specialized behaviors if needed.
-
-   i. Example: A rocket that moves slower but explodes on contact.
-
-   ii. Example: A shotgun that fires multiple projectiles at once (use a loop in the FireProjectile logic).
-
-2. Use tags or script names to identify them if needed.
-   
-Wrap-Up
-Reflect:
+### Wrap-Up
+-**Reflect:**
 Let Geniuses test each weapon and describe how it changes their approach. Encourage them to create a weapon that suits their own style or personality.
 
-Discussion:
+-**Discussion:**
 What makes a weapon “fun” or “satisfying” to use?
 How does weapon variety affect level and enemy design?
 What’s the difference between a powerful weapon and a balanced one?
