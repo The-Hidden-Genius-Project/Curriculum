@@ -62,3 +62,59 @@ public class Pickup : MonoBehaviour
     }
 }
 ```
+3. In the Unity Inspector:
+
+   i. Make sure your Player GameObject is tagged "Player".
+
+   ii. Assign "Player" in the script if needed.
+   
+Part 3: Add More Functionality (Optional)
+1. You can create custom pickups by duplicating the prefab and creating new versions of the script:
+
+   i. Health pickup that increases health.
+
+   ii. Weapon pickup that enables a new fire mode.
+
+   iii. Key pickup that unlocks doors.
+
+2. To modify behavior per pickup, use this template:
+```csharp
+public enum PickupType { Health, Weapon, Key }
+
+public class Pickup : MonoBehaviour
+{
+    public PickupType type;
+
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            switch (type)
+            {
+                case PickupType.Health:
+                    Debug.Log("Healed!");
+                    break;
+                case PickupType.Weapon:
+                    Debug.Log("New weapon unlocked!");
+                    break;
+                case PickupType.Key:
+                    Debug.Log("Key obtained!");
+                    break;
+            }
+
+            Destroy(gameObject);
+        }
+    }
+}
+
+```
+### Wrap-Up
+
+-**Reflect:**
+Ask Geniuses how they might expand their pickup system — would they want inventory, UI, random drops, or power-ups?
+
+-**Discussion:**
+Why are pickups useful in games?
+How can they change pacing, tension, or difficulty?
+What makes a pickup feel satisfying to collect?
+How would you prevent players from grabbing all pickups instantly?
