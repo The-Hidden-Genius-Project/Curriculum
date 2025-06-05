@@ -3,7 +3,7 @@
 ## Objectives
 
  - **Implementing Assets into Unity Project:** Unity provides a rich amount of assets available on their website. Geniuses will learn how to implement these into their projects.
- - **How World-building affects gameplay:** Geniuses will build levels will varying obstacles and designs to keep the player enegaged and motivated as they progress.
+ - **How World-building Affects Gameplay:** Geniuses will build levels with varying obstacles and designs to keep the player enegaged and motivated as they progress.
  - **Code Mastery:** Deepen understanding of Unity by utlizing the Scene tools and properties.
  - **Design Flexibility:** Set the stage for further game extensions (e.g., adding shooting or more game modes).
 
@@ -20,7 +20,7 @@
 
 ## Step-by-Step Instructions
 
-**Ask the Geniuses:** How many lines of code do you think are in a AAA videogame (AAA refers to large videogame publishers like Nintendo, Sony, Microsoft)? Game examples: Fortnite, God of War, Halo
+**Ask the Geniuses:** How many lines of code do you think are in a AAA videogame (AAA refers to large videogame publishers like Nintendo, Sony, Microsoft)? Game examples: Fortnite, God of War, Halo, etc.
 
 **Answer:** AAA games, on average, use anywhere from 1 million to 10 million lines of code! 
 
