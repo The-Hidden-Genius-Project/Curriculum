@@ -57,7 +57,7 @@ public float projectileCooldown;
 3. Create an empty object named "firePoint".
 4. Drag the firePoint object into the player object. This will make firepoint a **child** object of player, which will allow it to move with the player. 
 
-5. Position the firepoint object just a little bit in front of your player object, so the object doesn't touch the player.
+5. Position the firepoint object just a little bit in front of your player object, so the object doesn't touch the player. You may need to edit the player's box collider component so that it is not touching the firePoint.
 
 6. In the Unity Editor, drag the Projectile prefab into the projectilePrefab and firePoint object into their resptive slots of the  PlayerController script in the Inspector. 
 video:
@@ -93,33 +93,46 @@ video:
 
         FireProjectile();
 
-        yield return new WaitForSeconds(projectileCooldown);
+        yield return new WaitForSeconds(projectileCooldown); //duration until next projectile can fire
 
         canFire = true;
     }
 
-    void FireProjectile()
+    // Fires a projectile in the direction of the mouse pointer
+  void FireProjectile()
+  {
+    // Creates a ray from the camera to the mouse position
+    Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+
+    // Defines a flat horizontal plane at the height of the fire point (where the projectile starts)
+    Plane groundPlane = new Plane(Vector3.up, new Vector3(0, firePoint.position.y, 0));
+
+    // Holds the distance from the camera to where the ray hits the ground plane
+    float distanceToPlane;
+
+    // Checks if the ray actually hits the ground plane
+    if (groundPlane.Raycast(ray, out distanceToPlane))
     {
-        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-        Plane groundPlane = new Plane(Vector3.up, new Vector3(0, firePoint.position.y, 0));
-        float distanceToPlane;
+        // Calculates the point on the plane where the mouse is aiming
+        Vector3 target = ray.GetPoint(distanceToPlane);
 
-        if (groundPlane.Raycast(ray, out distanceToPlane))
+        // Gets the direction from the fire point to the target point, normalized to a unit vector
+        Vector3 direction = (target - firePoint.position).normalized;
+
+        // Spawns a projectile at the fire point, facing the target direction
+        GameObject projectile = Instantiate(projectilePrefab, firePoint.position, Quaternion.LookRotation(direction));
+
+        // Grabs the Rigidbody component of the projectile (so we can apply physics)
+        Rigidbody rb = projectile.GetComponent<Rigidbody>();
+
+        // If the projectile has a Rigidbody, apply force to shoot it in the target direction
+        if (rb != null)
         {
-            Vector3 target = ray.GetPoint(distanceToPlane);
-            Vector3 direction = (target - firePoint.position).normalized;
-
-            GameObject projectile = Instantiate(projectilePrefab, firePoint.position, Quaternion.LookRotation(direction));
-
-            Rigidbody rb = projectile.GetComponent<Rigidbody>();
-
-            if (rb != null)
-            {
-                rb.AddForce(direction * projectileSpeed, ForceMode.VelocityChange);
-
-            }
+            rb.AddForce(direction * projectileSpeed, ForceMode.VelocityChange);
         }
+      }
     }
+}
   ```
   6. Inside the Update() or FixedUpdate() function of `PlayerController.cs`, add the following code. This tells our player to fire a projectile whenever the "space" key is pressed, and rotates our aim towards where our mouse is:
      
@@ -129,7 +142,7 @@ video:
             StartCoroutine(FireCooldown());
         }
 
-        RotateTowardsMouse(); // optional, if you're using aim-to-mouse
+        RotateTowardsMouse(); 
      ```
   8. Create a new script named "Projectile".
   
