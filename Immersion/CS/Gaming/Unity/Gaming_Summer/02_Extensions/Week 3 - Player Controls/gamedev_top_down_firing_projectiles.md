@@ -59,7 +59,7 @@ public float projectileCooldown;
 
 5. Position the firepoint object just a little bit in front of your player object, so the object doesn't touch the player. You may need to edit the player's box collider component so that it is not touching the firePoint.
 
-6. In the Unity Editor, drag the Projectile prefab into the projectilePrefab and firePoint object into their resptive slots of the  PlayerController script in the Inspector. 
+6. In the Unity Editor, drag the Projectile prefab into the projectilePrefab and firePoint object into their respective slots of the  PlayerController script in the Inspector. 
 video:
 7. Add 2 new functions to PlayerController.cs: 
 
