@@ -47,3 +47,74 @@ video by it
 ```csharp
 public GameObject[] projectilePrefabs;
 private int currentWeaponIndex = 0;
+```
+2. Allow the player to switch weapons using a key press:
+```csharp
+void Update()
+{
+    if (Input.GetKeyDown(KeyCode.Q))
+    {
+        currentWeaponIndex = (currentWeaponIndex + 1) % projectilePrefabs.Length;
+    }
+
+    if (Input.GetKeyDown(KeyCode.Space))
+    {
+        FireProjectile();
+    }
+}
+
+```
+Part 3: Modify FireProjectile() to Use the Selected Weapon
+1. Update your FireProjectile() method:
+```csharp
+void FireProjectile()
+{
+    if (Time.time - lastFireTime < projectileCooldown)
+        return;
+
+    lastFireTime = Time.time;
+
+    Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+    Plane groundPlane = new Plane(Vector3.up, new Vector3(0, firePoint.position.y, 0));
+    float distanceToPlane;
+
+    if (groundPlane.Raycast(ray, out distanceToPlane))
+    {
+        Vector3 mouseWorldPos = ray.GetPoint(distanceToPlane);
+        Vector3 direction = (mouseWorldPos - firePoint.position).normalized;
+
+        GameObject selectedProjectile = projectilePrefabs[currentWeaponIndex];
+        GameObject projectile = Instantiate(selectedProjectile, firePoint.position, Quaternion.LookRotation(direction));
+
+        Rigidbody rb = projectile.GetComponent<Rigidbody>();
+        if (rb != null)
+        {
+            rb.velocity = direction * projectileSpeed;
+        }
+    }
+}
+```
+2. Assign different prefabs into the projectilePrefabs array in the Unity Inspector.
+   
+Part 4: Customize Each Projectile
+
+1. Open each projectile prefab and create a new script for specialized behaviors if needed.
+
+   i. Example: A rocket that moves slower but explodes on contact.
+
+   ii. Example: A shotgun that fires multiple projectiles at once (use a loop in the FireProjectile logic).
+
+2. Use tags or script names to identify them if needed.
+   
+Wrap-Up
+Reflect:
+Let Geniuses test each weapon and describe how it changes their approach. Encourage them to create a weapon that suits their own style or personality.
+
+Discussion:
+What makes a weapon “fun” or “satisfying” to use?
+How does weapon variety affect level and enemy design?
+What’s the difference between a powerful weapon and a balanced one?
+
+
+
+```
