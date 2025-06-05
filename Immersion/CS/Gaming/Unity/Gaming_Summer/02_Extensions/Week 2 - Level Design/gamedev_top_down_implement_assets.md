@@ -11,6 +11,10 @@
 
  - In this lesson, Geniuses will learn to add assets into their game that will support them in building unique environments for their variety of levels.
 
+## Resources
+
+Creating Unity Prefabs: https://docs.unity3d.com/6000.1/Documentation/Manual/CreatingPrefabs.html
+
 ## Required Materials
 
  - Unity 6 or later
@@ -50,6 +54,10 @@ Now, that is A LOT of code to implement. Imagine how long it takes to design gam
 
 
 ### Part 2 - Designing the Levels: 
+
+  NOTE: To keep our hierarchy uncluttered, have geniuses create an empty gameObject and store items under it. This will reduce the amount of object in the hierarchy at once:
+
+  https://github.com/user-attachments/assets/c8b87af4-9d8d-488c-9c90-a1d0c34a807e
 
   1. Top-down shooters can be definied by their open and closed level styles. There are times where the player may have open space to move, and spaces where their movement is limited. Mixing the two into your game will increase the challenge and encourage different tactics.
 
