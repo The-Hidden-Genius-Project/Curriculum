@@ -127,10 +127,12 @@ void Update()
 
 ```
 2. Assign your different prefabs into the projectilePrefabs array in the Unity Inspector. This can be done by:
+   
    i.  Clicking on `Player` in the hierarchy.
    ii. Go to the `PlayerController.cs` component
    iii. Click on "projectilePrefabs" and press the "+" button.
    iv. For each projectile prefab you have (currently 2), drag them into the slots from your "Prefabs" folder.
+
 4. Test your game out. Your initial weapon should be a singular object shot out. When you press Q, it should switch to a spreadshot. If there are any problems, review the script and check your console for errors.
 5. Geniuses may have other ideas for weapons. Allow them to experiment and try out new code and combination to make variations. 
    
