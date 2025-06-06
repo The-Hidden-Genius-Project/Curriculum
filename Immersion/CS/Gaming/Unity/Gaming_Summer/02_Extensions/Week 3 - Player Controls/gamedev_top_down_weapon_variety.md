@@ -43,7 +43,7 @@ video by it
 
 video by it
 
-1. In your player shooting script (`PlayerShooting.cs` or similar), add the following variables:
+1. In your `PlayerController.cs` script, add the following variables:
 
 ```csharp
 //THIS IS AN ARRAY. It will replace your current projectilePrefab variable
