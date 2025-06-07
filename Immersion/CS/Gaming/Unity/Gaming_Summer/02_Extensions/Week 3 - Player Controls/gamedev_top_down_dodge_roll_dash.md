@@ -26,7 +26,7 @@ To keep your code modular and maintainable, Geniuses will create a separate `Pla
 https://github.com/user-attachments/assets/f99f5355-dea3-42d5-bd57-268cf27d572a
 
 1. In your **Project > Scripts** folder, right-click and choose **Create > C# Script**.
-2. Name it `PlayerDash.cs`.
+2. Name it `PlayerDash`.
 3. Double-click the script to open it in your code editor.
 
 4. Replace all the code with the following:
