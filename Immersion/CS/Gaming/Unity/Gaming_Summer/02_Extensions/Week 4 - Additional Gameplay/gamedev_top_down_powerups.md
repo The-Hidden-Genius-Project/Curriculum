@@ -1,20 +1,20 @@
-Top-Down Shooter Extension: Power-Ups & Temporary Buffs
+## Top-Down Shooter Extension: Power-Ups & Temporary Buffs
 
-Objectives
+## Objectives
 
-Implement Pickup Power-Ups: Geniuses will create temporary power-up pickups the player can collect.
+1. Implement Pickup Power-Ups: Geniuses will create temporary power-up pickups the player can collect.
 
-Add Temporary Buff Logic: Geniuses will use coroutines to apply short-term effects.
+2. Add Temporary Buff Logic: Geniuses will use coroutines to apply short-term effects.
 
-Control Timing of Effects: Geniuses will manage timed behaviors using coroutines.
+3. Control Timing of Effects: Geniuses will manage timed behaviors using coroutines.
 
-Balance Gameplay with Rewards: Geniuses will consider how power-ups affect difficulty and pacing.
+4. Balance Gameplay with Rewards: Geniuses will consider how power-ups affect difficulty and pacing.
 
-Overview
+## Overview
 
 Geniuses will build a basic power-up that, when collected, gives the player a temporary boost (e.g., faster movement). The effect will last for a fixed duration and return the player to normal afterward. This lesson introduces timed logic, reward pacing, and gameplay enhancement techniques.
 
-Required Materials
+## Required Materials
 
 The Top-Down Shooter Unity project.
 
@@ -22,9 +22,9 @@ A pickup prefab (e.g., floating sphere or glow).
 
 Player GameObject with a controllable movement speed.
 
-Step-by-Step Instructions
+## Step-by-Step Instructions
 
-Part 1: Power-Up Object
+### Part 1: Power-Up Object
 
 Create a new 3D object (e.g., sphere) and name it SpeedBoost.
 
@@ -54,7 +54,7 @@ public class SpeedBoost : MonoBehaviour
     }
 }
 
-Part 2: Add Coroutine to PlayerController
+### Part 2: Add Coroutine to PlayerController
 
 Inside your existing PlayerController script:
 
@@ -65,8 +65,8 @@ public IEnumerator TemporarySpeedBoost(float amount, float duration)
     speed -= amount; // Revert player speed
 }
 
-Wrap-Up
+### Wrap-Up
 
-Reflect: Did the boost make the player feel more powerful? What risks or rewards come with short-term power-ups?
+-**Reflect:** Did the boost make the player feel more powerful? What risks or rewards come with short-term power-ups?
 
-Discussion: What other buffs can we add? How do you prevent a power-up from being too overpowered?
+-**Discussion:** What other buffs can we add? How do you prevent a power-up from being too overpowered?

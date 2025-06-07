@@ -1,4 +1,4 @@
-Top-Down Shooter Extension: Combo System / Score Multiplier
+### Top-Down Shooter Extension: Combo System / Score Multiplier
 
 Objectives
 
