@@ -11,11 +11,12 @@
 
 Geniuses will populate their top-down shooter with interactive environment hazards. These objects will trigger an effect—such as destroying the player—when touched. This lesson uses Unity’s Collider system, trigger zones, and player-object interactions, and supports the design of more tactical or intense gameplay. No UI or health bar is needed yet—just simple cause and effect using scripting and collision logic. These lessons may have overlap with lessons from the original Roll-A-Ball project. That is fine, repetition is great for memorization and practice. 
 
-## Required Materials
+## Prerequisites
 
 - The **Roll‑A‑Ball** Unity project (completed from the previous unit).
-- Familiarity with the Unity Editor, prefabs, and GameObject tags.
+- Familiarity with the Unity Editor, prefabs, and GameObject tags, and importing assets.
 - Visual Studio (or your preferred code editor for Unity).
+- A Prefabs folder in the Project section
 
 ---
 
@@ -30,6 +31,7 @@ https://github.com/user-attachments/assets/b113fdf4-c768-456a-8707-e566f7672fc9
 3. Resize and recolor the object using the **Scale tool** and a custom material (see previous material lesson if needed).
 4. Make the object stand out from the ground or walls so the player knows it’s dangerous.
 5. Add a **Box Collider** component and make sure **"Is Trigger"** is checked.
+6. Drag your object from the hierarchy into the Prefabs folder. If a window pops up, press "Original Prefab".
 
 ---
 
@@ -37,7 +39,7 @@ https://github.com/user-attachments/assets/b113fdf4-c768-456a-8707-e566f7672fc9
 
 https://github.com/user-attachments/assets/1f16dcc6-7f4b-481b-8d90-a9e4c7dc9848
 
-1. Create a new C# script named `"Hazard.cs"` and attach it to your hazard object.
+1. Create a new C# script named `"Hazard"`.
 
 2. Add the following code:
 
@@ -62,11 +64,11 @@ public class Hazard : MonoBehaviour
 
 5. In the Inspector, set the "Tag" dropdown to `Player`.
 
-6. Make sure the Player object has a "Collider" and a "Rigidbody" component (set Rigidbody to Kinematic if needed).
+6. Make sure the Player GameObject has a "Collider" and a "Rigidbody" component.
 
 ### Part 3: Turn Hazards into Prefabs
 
-Once your hazard object has a materia and a working script:
+Once your hazard object has a material and a working script:
 
 1. Drag the entire hazard object from the Hierarchy into your Prefabs folder in the Project window.
 
@@ -84,18 +86,19 @@ Once your hazard object has a materia and a working script:
 
     i. If not: Double-check the Tag on the Player object.
 
-4. Make sure the hazard’s collider is set to Trigger.
+4. Make sure the hazard’s collider isTrigger is checked.
 
-5. Confirm both objects have colliders.
+5. Confirm both GameObjects have colliders.
 
 6. Check for Console errors.
 
 ### Part 5: (Optional) Creating a Disappearing Trap
 
+https://github.com/user-attachments/assets/d27bbda7-7728-4c0a-82c7-29f88b6e40e2
+
 1. Download this VFX asset, or choose another VFX: https://assetstore.unity.com/packages/vfx/particles/vfx-magical-flames-293962
 2. Import VFX asset into your Unity project.
 4. Create an empty GameObject → name it `FlameTrap`.
-
 5. Add a "Box Collider" and set isTrigger to `true` (check the box). Adjust the Collider to fit the effect by clicking "Edit Collider". Make sure this covers the effect completely. 
 6. Create a new script named `FlameTrap.cs` and assign the following code:
 ```csharp
