@@ -25,7 +25,7 @@
 
 ### Part 1 - Defining the Play Area: 
 
-- In most games, if not every, there is a limited amount of space where the player is allowed to go. Though the game world may be large, there is an area where the player must remain- this is essentially a "game barrier". For our top-down shooter game, we want to limit how far the player can move within the game environment by adding some scripts to the **PlayerController.cs** script. In the **FixedUpdate** function of this script, update your code with the following:
+- In most games, if not every, there is a limited amount of space where the player is allowed to go. Though the game world may be large, there is an area where the player must remain- this is essentially a "game barrier". For our top-down shooter game, we want to limit how far the player can move within the game environment by adding some scripts to the **PlayerController.cs** script. In the **FixedUpdate()** function of this script, update your code with the following:
   1. Add two new variables to the top of your class:
      ```csharp
         public float xRange;
@@ -33,7 +33,7 @@
      ```
      https://github.com/user-attachments/assets/bc3f8973-dd2a-4829-a26f-13fd7e0070ad](https://github.com/user-attachments/assets/33a45d66-05b3-4f69-9495-ac1c5fdf2a66
      
-  2. Update **PlayerController.cs** with the following: 
+  2. Update `PlayerController.cs` with the following: 
 
 ```csharp
   private void FixedUpdate()
@@ -75,20 +75,20 @@
     }
 
 ```
-- From this point, we can determine how far we want our player to move within a specific area by utilizing the Unity Editor and adjusting the xRange and zRange variables inside the `PlayerController` component, located in the Inspector:
+- From this point, we can determine how far we want our player to move within a specific area by utilizing the Unity Editor and adjusting the xRange and zRange variables inside the `PlayerController` component connected to your player, located in the Inspector:
   
 https://github.com/user-attachments/assets/d4e72111-c4cc-4e98-8ad1-929bb6c6528c
 
-- As you change the numbers to your liking, notice where the player can and cannot move. The code above is fixed to keep the player within an "invisible square". There are no physical barriers stopping the player from leaving the area. As you move on to expanding your game area, you can use objects to "mark" where those invisible barriers are so you know where to place objects, then remove them later. We don't want a powerup being outside of the player's reach!
+- As you change the numbers to your liking, notice where the player can and cannot move. The code above is fixed to keep the player within an "invisible square". There are no physical barriers stopping the player from leaving the area. As you move on to expanding your game area, you can use GameObjects like a sphere to "mark" where those invisible barriers are and use their XYZ coordinates to place objects, then remove them later. We don't want a powerup being outside of the player's reach!
 
 
 
 ### Part 2 - Creating Multiple Arenas/Levels: 
 
 - We want to keep our players engaged, motivated, and challenged as they progress through the game. To do this, we want to add multiple levels with varying obstacles, mechanics, designs and colors to make the environment lively.
-- Start by **expanding our game area** by using the Scale tool to increase the size of the "ground" object we have in the hierarchy.
+- Start by **expanding our game area** by using the Scale tool to increase the size of the "ground" GameObject we have in the Hierarchy.
 - Once you have set up your first level, go to your Scenes folder, click on your current scene, then press Command Key + D, at the same time to duplicate the scene. You should see another scene pop up next to it.
-- Geniuses should spend a significant amount of time designing their levels. Have them save their projects frequently as they make changes to their project.
+- Geniuses should spend a significant amount of time designing their levels. Have Geniuses manually save their projects frequently as they make changes to their project.
   
 https://github.com/user-attachments/assets/a8a2c798-29ec-4407-8489-1020e21eae08
 
@@ -101,7 +101,7 @@ https://github.com/user-attachments/assets/a8a2c798-29ec-4407-8489-1020e21eae08
   What makes a player want to progress through the levels?
 
 - **Discussion:**  
-  What features of a top-down shooter do you notice in other types of games?
+  What features of a top-down shooter are similar in other types of games?
 
 - **Next Steps:**  
   Use this as a refresher. Later lessons can build upon this base by extending mechanics (e.g., adding shooter components or dynamic camera transitions).
