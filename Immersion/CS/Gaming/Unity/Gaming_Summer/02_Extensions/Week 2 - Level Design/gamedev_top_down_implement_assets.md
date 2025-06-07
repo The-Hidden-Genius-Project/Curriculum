@@ -4,12 +4,12 @@
 
  - **Implementing Assets into Unity Project:** Unity provides a rich amount of assets available on their website. Geniuses will learn how to implement these into their projects.
  - **How World-building Affects Gameplay:** Geniuses will build levels with varying obstacles and designs to keep the player enegaged and motivated as they progress.
- - **Code Mastery:** Deepen understanding of Unity by utlizing the Scene tools and properties.
+ - **Tech Mastery:** Deepen understanding of Unity by utlizing online assets and importing them into projects.
  - **Design Flexibility:** Set the stage for further game extensions (e.g., adding shooting or more game modes).
 
 ## Overview
 
- - In this lesson, Geniuses will learn to add assets into their game that will support them in building unique environments for their variety of levels.
+ - In this lesson, Geniuses will learn to add assets into their game that will support them in building unique environments for their variety of levels. 
 
 ## Resources
 
@@ -18,7 +18,6 @@ Creating Unity Prefabs: https://docs.unity3d.com/6000.1/Documentation/Manual/Cre
 ## Required Materials
 
  - Unity 6 or later
- - Roll-A-Ball project (completed from Week 1)
 
 ---
 
@@ -28,7 +27,7 @@ Creating Unity Prefabs: https://docs.unity3d.com/6000.1/Documentation/Manual/Cre
 
 **Answer:** AAA games, on average, use anywhere from 1 million to 10 million lines of code! 
 
-Now, that is A LOT of code to implement. Imagine how long it takes to design game assets like buildings, terrain, and characters? Luckily, Unity has an Asset Store that allows us to use free and paid assets, we only have to download it. 
+Now, that is A LOT of code in a single program. Imagine how long it takes to add that code AND design game assets like buildings, terrain, and characters? Luckily, Unity has an Asset Store that allows us to use free and paid assets, we only have to download and import them to our projects. 
 
 ### Part 1 - Implementing Assets from Unity Store: 
 
