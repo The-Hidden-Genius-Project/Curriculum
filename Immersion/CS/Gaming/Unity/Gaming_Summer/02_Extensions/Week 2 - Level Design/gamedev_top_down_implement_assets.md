@@ -35,7 +35,7 @@ Now, that is A LOT of code in a single program. Imagine how long it takes to add
 
   2. Under the "Filters" section where it says "Price", select "Price" and press "Free". Now, all the free 2D top-down assets will appear. 
 
-  **NOTE:** Your game is in a 3D Engine but we are viewing it in 2D. Be aware of using 2D and 3D assets because they may appear differently in the editor. Always test out your stuff in game to see how they look.
+  **NOTE:** Your game is in a 3D Engine but we are viewing it from the top which makes everything look adjacent, even though they may be at different heights. Be aware of using 2D and 3D assets because they may appear differently in the editor. Frequently test your games and ensure all objects are at the same "Y" level. 
 
   The instructions below highlight what the video shows: 
 
@@ -58,9 +58,9 @@ Now, that is A LOT of code in a single program. Imagine how long it takes to add
 
   https://github.com/user-attachments/assets/c8b87af4-9d8d-488c-9c90-a1d0c34a807e
 
-  1. Top-down shooters can be definied by their open and closed level styles. There are times where the player may have open space to move, and spaces where their movement is limited. Mixing the two into your game will increase the challenge and encourage different tactics.
+  1. Top-down shooters can be defined by their open and closed level styles. There are times where the player may have open space to move, and spaces where their movement is limited. Mixing the two into your game will increase the challenge and encourage different tactics.
 
-  2. Form chokepoints in your game - small spots that are difficult to move in. Placing a reward or upgrade in that area will encourage the player to explore those areas:
+  2. Form chokepoints in your game - small spots that are difficult to move in. Placing a reward or upgrade in that area will encourage the player to explore those areas while challenging them:
 
   <img width="1214" alt="Image" src="https://github.com/user-attachments/assets/e3dcb535-f7d0-4944-9418-f9fa7299dea0" />
 
