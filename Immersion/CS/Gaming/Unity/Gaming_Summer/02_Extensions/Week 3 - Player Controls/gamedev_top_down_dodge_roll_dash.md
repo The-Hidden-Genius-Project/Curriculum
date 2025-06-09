@@ -95,11 +95,11 @@ https://github.com/user-attachments/assets/e5408bd0-ff5c-4007-8301-156cd1cbc0b0
 
 1. Press Play.
 
-i. Use WASD or the arrow keys to move your player.
+    i. Use WASD or the arrow keys to move your player.
 
-ii. Press Left Shift to dash. You will notice the player move a lot quicker in the direction you are going.
+    ii. Press Left Shift to dash. You will notice the player move a lot quicker in the direction you are going.
 
-iii. If you’re not moving, the player will dash forward. If you are pressing a direction, the player will dash that way. Tune the dashForce and dashCooldown values until it feels right.
+    iii. If you’re not moving, the player will dash forward. If you are pressing a direction, the player will dash that way. Tune the dashForce and dashCooldown values until it feels right.
 
 ### Wrap-Up
 
