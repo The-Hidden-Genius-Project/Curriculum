@@ -30,13 +30,13 @@ Part 1:
   
   2. Reset the GameObject in the Inspector (this sets the object to the origin of the Scene).
   
-  2. Add a RigidBody Component to the Projectile GameObject (Not RigidBody 2D).
+  3. Add a RigidBody Component to the Projectile GameObject (Not RigidBody 2D).
   
-  3. Add a Box Collider.
+  4. Add a Box Collider.
   
-  4. Make the projectile prefab by dragging it into your "Prefabs" folder so it becomes a reusable object.
+  5. Make the projectile prefab by dragging it into your "Prefabs" folder so it becomes a reusable object.
   
-  5. Delete the "Projectle" GameObject from the hierarchy.
+  6. Delete the "Projectle" GameObject from the hierarchy.
 
 Part 2:
 
@@ -54,14 +54,14 @@ public float projectileSpeed;
 public Transform firePoint;
 public float projectileCooldown;
 ```
-3. Create an empty object named "firePoint".
-4. Drag the firePoint object into the player object. This will make firepoint a **child** object of player, which will allow it to move with the player. 
+3. Create an empty object named `firePoint`.
+4. Drag the firePoint object into the Player GameObject. This will make firePoint a **child** object of player, which will allow it to move with the player. 
 
-5. Position the firepoint object just a little bit in front of your player object, so the object doesn't touch the player. You may need to edit the player's box collider component so that it is not touching the firePoint.
+5. Position the firePoint object just a little bit in front of your Player GameObject, so the object doesn't touch the player. You may need to edit the player's box collider component so that it is not touching the firePoint.
 
 6. In the Unity Editor, drag the Projectile prefab into the projectilePrefab and firePoint object into their respective slots of the  PlayerController script in the Inspector. 
 video:
-7. Add 2 new functions to PlayerController.cs: 
+7. Add 2 new functions to `PlayerController.cs`: 
 
   ```csharp
   void RotateTowardsMouse()
