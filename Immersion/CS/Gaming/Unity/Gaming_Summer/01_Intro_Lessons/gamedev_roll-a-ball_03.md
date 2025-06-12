@@ -40,6 +40,52 @@ By the end of this session, Geniuses will:
 | Playtest and Style        | Geniuses test scoring, change font/color/position of UI Text.               | 10 min |
 | Genre Remix Share-Out     | Ask: “How would this score system change for your genre?”                   | 5 min |
 
+## 🎯 Step-by-Step: Setting Up the UI Canvas and Anchoring Score Text
+
+In this section, we'll walk through how to create a UI system that displays the player's score using **TextMeshPro** (TMP), which gives us high-quality, flexible text rendering in Unity. The UI Canvas will act as the 2D layer on top of your 3D gameplay, and the text object will update dynamically as the player collects pickups.
+
+### 🧱 1. Create the Canvas and TextMeshPro Object
+1. In the **Hierarchy**, right-click and go to: UI → Canvas
+- This will also create an **EventSystem** if one doesn’t exist—keep it.
+
+2. With the **Canvas** selected:
+- Change the **Render Mode** (in the Inspector) to `Screen Space - Overlay`.
+- Leave the **Canvas Scaler** settings at default for now.
+
+3. With the **Canvas** selected, right-click it and go to: UI → Text - TextMeshPro
+
+4. If this is your first time using TMP in the project, Unity will prompt you to **import the TMP Essentials**—click “Import.”
+
+### ✏️ 2. Rename & Position the Text
+1. Rename the new TMP text object to: `ScoreText`
+2. In the **Rect Transform** component (top of Inspector), click the **Anchor Presets** square:
+- Hold down **Option + Shift** (Mac) or **Alt + Shift** (Windows)
+- Click the **top-left** anchor preset (↖️)
+
+> ⌨️ **Shortcut Reminder:**  
+> To **lock** the position and pivot of the text box to a screen corner using the Anchor Presets, always hold **Option + Shift** on Mac (or **Alt + Shift** on Windows) and then click the desired anchor.
+
+3. After anchoring:
+- Set the **Position X** to `15`
+- Set the **Position Y** to `-15` to tuck it slightly in from the corner
+
+4. Change the placeholder text from "New Text" to something like: "Score: 0"
+
+5. Adjust the **Font Size**, **Alignment**, and **Color** to your liking:
+- Alignment: Left-aligned horizontally, Center-aligned vertically
+- Font Size: Try `36` for visibility
+
+### 🧩 3. Add a Canvas Group (Optional, for future FX)
+This step isn't necessary yet, but if you plan to fade UI elements in/out later:
+- Select the Canvas or the ScoreText
+- In the Inspector, click `Add Component → Canvas Group`
+
+This makes it easy to control **opacity**, **interactivity**, and **visibility** via script later on.
+
+Once the UI is visually set up, we’ll now move on to scripting how the score will update during gameplay.
+
+---
+
 ## Core Scripts (C#)
 
 ### 📦 Modified `PickUp.cs`
