@@ -108,11 +108,10 @@ Geniuses seated facing front.
 
 1.  Write on the board:
 
-``` Attendance
+ `Attendance
     Engagement
     Revenue
-    Satisfaction
-    ```
+    Satisfaction`
 
 3.  Ask:
 
