@@ -107,8 +107,8 @@ Geniuses seated facing front.
 ### **How to Run**
 
 1.  Write on the board:
-   ```
-    Attendance
+
+``` Attendance
     Engagement
     Revenue
     Satisfaction
