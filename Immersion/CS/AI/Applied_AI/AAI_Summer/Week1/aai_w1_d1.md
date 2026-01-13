@@ -331,8 +331,8 @@ Backend = logic, data, AI`
 30 minutes
 
 #### **File: `backend/app.py`**
-
-`from flask import Flask, request, jsonify
+```
+from flask import Flask, request, jsonify
 
 app = Flask(__name__)
 
@@ -357,7 +357,8 @@ def echo():
     })
 
 if __name__ == "__main__":
-    app.run(debug=True, port=5000)`
+    app.run(debug=True, port=5000)
+```
 
 #### **What Students Must Figure Out**
 
@@ -383,8 +384,8 @@ Instructor says:
 30 minutes
 
 #### **File: `frontend/index.html`**
-
-`<!doctype html>
+```
+<!doctype html>
 <html>
 <head>
   <meta charset="utf-8" />
@@ -402,11 +403,12 @@ Instructor says:
 
   <script src="app.js"></script>
 </body>
-</html>`
+</html>
+```
 
 #### **File: `frontend/app.js`**
-
-`const statusEl = document.getElementById("status");
+```
+const statusEl = document.getElementById("status");
 const input = document.getElementById("input");
 const btn = document.getElementById("btn");
 const out = document.getElementById("out");
@@ -430,7 +432,8 @@ btn.addEventListener("click", async () => {
   // TODO (GENIUS): show backend response
 });
 
-checkHealth();`
+checkHealth();
+```
 
 #### **How Students Test**
 
