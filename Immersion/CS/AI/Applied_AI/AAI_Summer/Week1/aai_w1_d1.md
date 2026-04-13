@@ -1,487 +1,417 @@
 <img src="https://github.com/Hgp-GeniusLabs/Curriculum/blob/10734f2c827128dde773ea4f266d154d46977866/Org-Wide/Assets/hgp_logo_original.png" width="150"/>
 
-**Applied Artificial Intelligence (AAI) -- Summer Intensive**
-============================================================
+Lesson Plan: Applied AI Week 1, Day 1 --- Business Ethics, Responsible AI, and Real-World AI Products
+===================================================================================================
 
-**Week 1 - Day 1**
-------------------
+**Duration:**
+-------------
 
-**From Ideas to AI Products (Hello Product Day)**
--------------------------------------------------
+3 hours
 
-* * * * *
+**Lesson Overview:**
+--------------------
 
-**Duration**
-------------
+In this first Applied AI lesson, Geniuses are introduced to Applied AI as the business application of artificial intelligence in the modern world. The lesson is grounded in ethics, responsibility, and product thinking. Geniuses explore where AI shows up in real businesses and communities, discuss why responsible AI matters, and begin thinking like builders who must balance innovation with trust. During guided practice, the class sets up a simple OpenAI-powered Python project in VS Code and builds a basic Responsible AI Idea Reviewer that uses the OpenAI API to analyze an AI product idea for ethical considerations. In independent practice, each Genius begins a mini-project that will grow through Day 4: an ethical AI business concept supported by both their own thinking and an API-powered reflection tool.
 
-4 Hours (240 minutes)
+**Objectives:**
+---------------
 
-* * * * *
+-   Define Applied AI and explain how businesses use AI to solve modern problems.
+-   Identify key responsible AI concepts including fairness, bias, privacy, transparency, accountability, and human oversight.
+-   Analyze an AI product idea through both a business lens and an ethical lens.
+-   Build a simple Python program in VS Code that uses the OpenAI API to review an AI idea for risks and responsibility.
+-   Begin a multi-day mini-project by creating an ethical AI business concept.
 
-**Lesson Overview**
--------------------
-
-Day 1 transitions students from "learning about AI" to **building AI-powered products**. Geniuses learn what **Applied AI** is, how **modern AI businesses work (SaaS)**, and why AI products are split into **frontend and backend**. By the end of the day, every student will have a **running web app** where a frontend sends data to a Flask backend and receives a response.
-
-This day prioritizes:
-
--   Confidence
-
--   Momentum
-
--   Understanding *why* things are built this way
-
-* * * * *
-
-**Objectives**
+**Materials:**
 --------------
 
-By the end of Day 1, students will be able to:
-
--   Explain the difference between **AI Systems** and **Applied AI**
-
--   Describe what a **product** is (not just an app)
-
--   Explain frontend vs backend in plain language
-
--   Run a Flask server locally
-
--   Send data from a webpage to a backend API and receive a response
-
-* * * * *
-
-**Materials**
--------------
-
--   Laptop for each student (or pair)
-
+-   Laptops for all Geniuses
 -   VS Code installed
-
--   Python 3 installed
-
+-   Python installed and working
+-   OpenAI API key for each Genius or team
 -   Internet access
+-   Projector or display
+-   Whiteboard and markers
+-   Slide deck for lecture and discussion
+-   Reflection journal or digital notes
+-   Terminal access in VS Code
+-   A `.env` file setup guide or environment variable instructions
+
+**Standards:**
+--------------
+
+-   Computational Thinking: Analyze the impacts of computing systems on people, communities, and society.
+-   Computer Science Practices: Evaluate how computing tools can introduce bias or unequal outcomes.
+-   Digital Literacy: Use emerging technology ethically and responsibly.
+-   Career Readiness: Apply collaboration, critical thinking, and communication to real-world innovation.
+-   Entrepreneurship and Innovation: Design products that create value while considering user trust and safety.
+
+**Lesson Activity:**
+--------------------
+
+### 1\. **Introduction (Time: 25 minutes)**
+
+-   **Objective:** Energize Geniuses, activate curiosity, and introduce the idea that Applied AI is about building useful and responsible products for the real world.
+-   Start with a fun icebreaker called **"Would You Trust This AI?"**
+-   This should be the first thing and the highest-energy part of the lesson.
+
+#### **Icebreaker Option A: Physical Movement**
+
+-   Label one side of the room **"Trust It"** and the other **"Don't Trust It."**
+-   Read AI scenarios out loud and have Geniuses move to a side quickly.
+-   Example scenarios:
+    -   An AI helps you choose what shoes to buy.
+    -   An AI gives feedback on your resume.
+    -   An AI decides whether you get hired.
+    -   An AI helps an elder in your family learn how to use a phone.
+    -   An AI approves or denies a loan.
+    -   An AI suggests which students need discipline support.
+    -   An AI plans your workout for the week.
+-   After each one, ask a few Geniuses:
+    -   Why did you choose that side?
+    -   What would make you trust it more?
+    -   What would make it dangerous?
+
+#### **Icebreaker Option B: Digital Poll**
+
+-   Use Mentimeter, Slido, or a quick polling site.
+-   Let Geniuses vote live on trust levels for each scenario.
+-   Show the class results and discuss patterns.
+
+#### **Transition**
+
+-   Say:
+    -   "Applied AI is not just about making cool tools. It is about making useful tools people can trust."
+-   Ask:
+    -   Where have you already seen AI in real life?
+    -   What makes one AI use feel exciting and another feel risky?
+
+### 2\. **Direct Instruction (Time: 55 minutes)**
+
+-   **Objective:** Build core knowledge around Applied AI, responsible AI, and ethical product design in a way that is discussion-based and business-centered.
+-   Use slides to guide the lecture and keep it interactive.
+
+#### **Suggested Slide Flow**
+
+-   **Slide 1: What Is Applied AI?**
+    -   Applied AI means using AI to solve real-world business and community problems.
+    -   It is not just research. It is product, service, workflow, automation, and customer impact.
+-   **Slide 2: Where Applied AI Shows Up**
+    -   Customer support
+    -   Recommendation systems
+    -   Tutoring tools
+    -   Scheduling assistants
+    -   Content generation
+    -   Risk detection
+    -   Search and knowledge assistants
+-   **Slide 3: AI in Business Means Decisions at Scale**
+    -   AI can sort, rank, recommend, generate, predict, and automate.
+    -   Businesses use AI to save time, personalize experiences, reduce costs, and create new value.
+-   **Slide 4: Just Because You Can Build It Does Not Mean You Should**
+    -   Product power must be balanced with human impact.
+-   **Slide 5: Responsible AI Core Concepts**
+    -   Fairness
+    -   Bias
+    -   Privacy
+    -   Transparency
+    -   Accountability
+    -   Safety
+    -   Human oversight
+-   **Slide 6: Real Risks of AI Products**
+    -   Biased hiring tools
+    -   Facial recognition problems
+    -   False or harmful recommendations
+    -   Over-automation
+    -   Misuse of personal data
+-   **Slide 7: Responsible AI Is Also Good Business**
+    -   Trust helps adoption
+    -   Trust helps retention
+    -   Trust helps reputation
+    -   Responsible design reduces harm and product failure
+-   **Slide 8: What Questions Should Builders Ask?**
+    -   Who is this helping?
+    -   Who could be harmed?
+    -   What data is being used?
+    -   Who checks the AI when it is wrong?
+    -   How will users understand what the AI is doing?
+-   **Slide 9: Applied AI Today with APIs**
+    -   Businesses do not always train their own models.
+    -   Many businesses build with APIs from companies like OpenAI.
+    -   This means product design, prompting, safety, and user experience matter a lot.
+-   **Slide 10: This Week's Build Path**
+    -   Geniuses will begin designing an AI business idea that is useful, ethical, and realistic.
 
--   Projector / screen
+#### **Discussion Questions**
 
--   Whiteboard or chart paper
+-   What makes an AI product feel trustworthy?
+-   Can an AI product be useful and still harmful?
+-   Why might businesses ignore ethics when moving fast?
+-   How can ethics become a competitive advantage?
+-   What responsibilities do builders have when using someone else's AI model through an API?
 
--   Sticky notes
+#### **Reflection Prompt**
 
--   Markers
+-   Have Geniuses write for 3 minutes:
+    -   "Describe one AI use case you think could really help people and one AI use case that worries you. Why?"
 
-* * * * *
+### 3\. **Guided Practice (Time: 50 minutes)**
 
-**Standards**
--------------
+-   **Objective:** Help Geniuses build a simple OpenAI-powered Python tool in VS Code that reviews an AI business idea for ethical concerns and responsible design choices.
+-   Explain that today they are not training a model from scratch. They are learning an important real-world Applied AI skill:
+    -   building a product on top of an AI API.
 
--   Computational Thinking
+#### **Guided Practice Build**
 
--   Systems Thinking
+Create a project called `responsible-ai-reviewer`.
 
--   Human-Centered Design
+#### **Project Goal**
 
--   Responsible Computing (intro)
+Build a Python script that:
 
-* * * * *
+-   Takes in an AI business idea
+-   Sends the idea to the OpenAI API
+-   Asks the model to identify risks, affected users, and responsible design suggestions
+-   Prints the results clearly
 
-**Lesson Activity**
-===================
+#### **Setup Steps**
 
-* * * * *
+1.  Open VS Code.
+2.  Create a new folder called `responsible-ai-reviewer`.
+3.  Open the terminal in VS Code.
+4.  Install dependencies:
 
-**Block 1: Icebreaker -- "Products You Can't Live Without"**
------------------------------------------------------------
+npm init -y\
+npm install dotenv
 
-### **Time**
+-   Explain that since this day is Python-based, the class will also install the Python OpenAI package:
 
-30 minutes
+pip install openai python-dotenv
 
-### **Purpose**
+1.  Create a `.env` file:
 
-Shift student mindset from "apps" to **products that solve real problems**.
+OPENAI_API_KEY=your_key_here
 
-### **Room Setup**
+1.  Create a file called `ai_ethics_reviewer.py`
 
--   Clear floor space
+#### **Sample Code**
 
--   Tape a straight line on the floor
+# ai_ethics_reviewer.py\
+# Applied AI Week 1 Day 1\
+# This script uses the OpenAI API to review an AI business idea\
+# for possible ethical risks and responsible design suggestions.
 
--   Label one end **"Use Every Day"**
+import os\
+from dotenv import load_dotenv\
+from openai import OpenAI
 
--   Label the other end **"Rarely Use"**
+# Load environment variables from the .env file\
+load_dotenv()
 
-### **What the Instructor Says (Scripted)**
+# Create the OpenAI client using the API key\
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
-> "Think of one product or app you use.\
-> Not one you *like* --- one you actually *use*.\
-> Stand on the line where it belongs."
+print("Welcome to the Responsible AI Reviewer\n")
 
-### **How to Run It**
+# Ask the user for an AI idea\
+idea_name = input("What is the name of your AI idea? ")\
+idea_description = input("Describe your AI idea in 2-3 sentences: ")
 
-1.  Students line up
+# Create a prompt for the model\
+prompt = f"""\
+You are a responsible AI product advisor.
 
-2.  Choose **3--5 students** from different spots
+A Genius is building this AI business idea:
 
-3.  Ask each:
+Idea Name: {idea_name}\
+Description: {idea_description}
 
-    -   What is the product?
+Please respond in this format:\
+1\. Main benefit\
+2\. One possible risk\
+3\. Who could be harmed if it fails\
+4\. One responsible design recommendation\
+5\. A trust score from 1 to 10 with a short explanation
 
-    -   What problem does it solve?
+Keep your response clear and student-friendly.\
+"""
 
-    -   What would break in your life if it disappeared?
+# Send the request to the OpenAI API\
+response = client.responses.create(\
+    model="gpt-4.1-mini",\
+    input=prompt\
+)
 
-### **Key Teaching Moment**
+# Print the model's feedback\
+print("\n--- Responsible AI Review ---")\
+print(response.output_text)
 
-Write on the board:
+#### **Guided Practice Teaching Points**
 
-`PRODUCT = PROBLEM SOLVED + REPEATED USE`
+-   What is an API?
+-   Why do businesses often build with APIs instead of training models?
+-   Why should we protect API keys?
+-   Why is the prompt part of the product design?
+-   What happens if the model gives incomplete or weak answers?
 
-Say:
+#### **Guided Practice Discussion**
 
-> "People don't fall in love with features.\
-> They fall in love with problems disappearing."
+-   What did the AI do well?
+-   What did it miss?
+-   Would you trust this tool by itself?
+-   Why should a human still review important decisions?
 
-### **Success Looks Like**
+### 4\. **Independent Practice (Time: 35 minutes)**
 
--   Students talk about **time saved, stress removed, clarity gained**
+-   **Objective:** Geniuses independently begin their mini-project by designing an ethical AI business concept and using the API reviewer to think through risk and trust.
+-   Geniuses start a mini-project that will build through Day 4.
 
--   Not "it's cool" or "it looks nice"
+#### **Mini-Project Title**
 
-* * * * *
+**Ethical AI Business Starter**
 
-**Block 2: Slides -- What Is Applied AI & SaaS?**
-------------------------------------------------
+#### **Independent Task**
 
-### **Time**
+Each Genius creates a Python file for their own AI concept and does the following:
 
-30 minutes
+-   Names the product
+-   Defines the target user
+-   Explains the problem solved
+-   Writes a short business value statement
+-   Uses the OpenAI API to review the idea
+-   Adds their own reflection on what should change to make the product more responsible
 
-### **Purpose**
+#### **Required Deliverables**
 
-Give shared language and vision before building.
+-   A working Python file
+-   A product concept with:
+    -   Product name
+    -   Target user
+    -   Problem solved
+    -   Business value
+    -   One major risk
+    -   One responsible design decision
+-   A short written reflection:
+    -   What responsibility do I have as the builder?
+    -   What would make users trust this product?
 
-### **Tool**
+#### **Independent Practice Starter Code**
 
-Gamma AI (or Google Slides)
+# my_ai_business_idea.py\
+# Day 1 independent practice\
+# This script stores an AI product concept and asks the OpenAI API\
+# for responsible AI feedback.
 
-### **Gamma Slide Prompts (Paste These)**
+import os\
+from dotenv import load_dotenv\
+from openai import OpenAI
 
-1.  "What is Applied Artificial Intelligence (AAI)?"
+load_dotenv()\
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
-2.  "AI Systems vs Applied AI"
+product_name = "CareerPath AI"\
+target_user = "High school students exploring jobs and internships"\
+problem_solved = "Helps Geniuses practice interview questions and discover career paths"\
+business_value = "Saves time for mentors and gives students faster access to support"
 
-3.  "What is a Product?"
+prompt = f"""\
+Review this AI product idea.
 
-4.  "What is SaaS?"
+Product Name: {product_name}\
+Target User: {target_user}\
+Problem Solved: {problem_solved}\
+Business Value: {business_value}
 
-5.  "Why most AI ideas fail"
+Please give:\
+1\. One major strength\
+2\. One ethical risk\
+3\. One group that could be impacted negatively\
+4\. One way to make the product more responsible
 
-6.  "Data → Insight → Decision"
+Use short, clear language.\
+"""
 
-7.  "What we are building this summer"
+response = client.responses.create(\
+    model="gpt-4.1-mini",\
+    input=prompt\
+)
 
-### **How to Teach**
+print("My Applied AI Business Idea\n")\
+print(f"Product Name: {product_name}")\
+print(f"Target User: {target_user}")\
+print(f"Problem Solved: {problem_solved}")\
+print(f"Business Value: {business_value}")
 
--   Do **not** lecture
+print("\n--- API Review ---")\
+print(response.output_text)
 
--   After each slide, ask:
+### 5\. **Closure (Time: 15 minutes)**
 
-    -   "Where have you seen this in real life?"
+-   **Objective:** Reinforce the idea that strong Applied AI builders think about both usefulness and responsibility.
+-   Bring the class together for a final share-out.
+-   Ask 3--5 Geniuses to share:
+    -   Their product name
+    -   The problem it solves
+    -   One ethical risk they identified
+    -   One responsible design improvement
+-   Lead a closing discussion:
+    -   What surprised you today about building with AI?
+    -   What is the difference between a cool AI idea and a trustworthy AI product?
+    -   Why should business builders care about ethics early instead of later?
+-   Preview next lesson:
+    -   Geniuses will move from ethics and opportunity into stronger problem definition and customer-centered thinking.
 
-    -   "Who benefits when this works?"
+**Assessment:**
+---------------
 
-### **Instructor Script (Key Line)**
+Student learning will be assessed through:
 
-> "Applied AI is not about proving AI is smart.\
-> It's about proving AI is useful."
+-   Participation in the icebreaker and discussion
+-   Responses during lecture and reflection
+-   Completion of the guided OpenAI API build in VS Code
+-   Completion of an independent AI business concept with responsible AI analysis
+-   Final reflection and share-out
 
-* * * * *
+### **Exit Ticket**
 
-**Block 3: Non-Tech Activity -- Problem Mapping**
-------------------------------------------------
+1.  What is Applied AI?
+2.  Name one ethical risk that can appear in an AI product.
+3.  Why should a builder think about trust before launching?
 
-### **Time**
+**Extra Activities:**
+---------------------
 
-45 minutes
+-   Geniuses who finish early can improve their script by asking the model for:
+    -   a privacy warning
+    -   a fairness warning
+    -   a safer product version
+-   Add user input instead of hard-coded values
+-   Ask the model to return results in JSON and print each part cleanly
+-   Create a version that compares two AI business ideas and identifies which one is more trustworthy
+-   Add error handling for missing API keys
 
-### **Purpose**
+**Reflection / Takeaways:**
+---------------------------
 
-Identify real-world problems worth building for.
+This lesson is strongest when Geniuses leave seeing that Applied AI is not just about coding or using trendy tools. It is about building products that create value in the real world while protecting people from harm. The OpenAI API component makes the lesson feel modern and real, while the responsible AI framing makes it clear that builders still have to think critically. Day 1 sets the tone for the rest of the summer by showing that the best builders are not only creative, but accountable.
 
-### **Setup (Before Class)**
+**Facilitator Notes**
+---------------------
 
-Create wall sections labeled:
+-   Keep saying **Geniuses** consistently in discussion, prompts, and examples.
+-   Emphasize that APIs make AI accessible, but they do not remove responsibility.
+-   Keep the coding accessible and explain each line.
+-   If API setup becomes a blocker for some Geniuses, pair them up or provide a demo key/projected walkthrough.
+-   Reinforce that prompt design is product design.
 
--   School
+**Day 1 Mini-Project Connection**
+---------------------------------
 
--   Money
+By the end of Day 1, each Genius should have:
 
--   Productivity
-
--   Community
-
--   Mental Load
-
-### **Materials**
-
--   Sticky notes
-
--   Markers
-
-### **Instructions to Students**
-
-> "You are not solving problems yet.\
-> You are hunting for pain."
-
-### **How to Run**
-
-1.  Divide students into groups of 3--4
-
-2.  Each group starts at a station
-
-3.  Every **6 minutes**, rotate
-
-4.  At each station, students write:
-
-    -   Something annoying
-
-    -   Something confusing
-
-    -   Something that wastes time
-
-### **Rules**
-
--   One idea per sticky note
-
--   No solutions
-
--   No judging
-
-### **Debrief Questions**
-
--   Which wall filled fastest?
-
--   Which problems feel *real*?
-
--   Which ones affect the most people?
-
-### **Success Looks Like**
-
--   Walls full of notes
-
--   Students debating what matters
-
-* * * * *
-
-**Block 4: Coding Block -- Project Setup & First Backend**
----------------------------------------------------------
-
-### **Time**
-
-90 minutes
-
-### **Purpose**
-
-Create the **first technical win** and demystify how products are built.
-
-* * * * *
-
-### **Part A: Environment Setup**
-
-#### **Time**
-
-30 minutes
-
-#### **Instructor Checklist**
-
--   Confirm Python works:
-
-    `python --version`
-
--   Confirm VS Code opens
-
-#### **What to Say**
-
-> "If this breaks, that's normal.\
-> Breaking things is how builders learn."
-
-#### **Steps (Instructor Does Live, Students Mirror)**
-
-1.  Create folder: `aai-week1`
-
-2.  Inside create:
-
-    -   `backend`
-
-    -   `frontend`
-
-3.  Open entire folder in VS Code
-
-Explain on board:
-
-`Frontend = what users see
-Backend = logic, data, AI`
-
-* * * * *
-
-### **Part B: Backend Starter Code (Flask)**
-
-#### **Time**
-
-30 minutes
-
-#### **File: `backend/app.py`**
-```
-from flask import Flask, request, jsonify
-
-app = Flask(__name__)
-
-@app.get("/api/health")
-def health():
-    return jsonify({
-        "status": "ok",
-        "message": "Backend is running!"
-    })
-
-@app.post("/api/echo")
-def echo():
-    data = request.get_json() or {}
-
-    # TODO (GENIUS): extract 'text' from data
-    text = ""
-
-    # TODO (GENIUS): return the text AND its length
-    return jsonify({
-        "received": text,
-        "length": 0
-    })
-
-if __name__ == "__main__":
-    app.run(debug=True, port=5000)
-```
-
-#### **What Students Must Figure Out**
-
--   How to get data from JSON
-
--   How to calculate string length
-
-#### **Run Backend**
-
-`cd backend
-python app.py`
-
-Instructor says:
-
-> "If you see 'Running on http://127.0.0.1:5000', you won."
-
-* * * * *
-
-### **Part C: Frontend Starter Code**
-
-#### **Time**
-
-30 minutes
-
-#### **File: `frontend/index.html`**
-```
-<!doctype html>
-<html>
-<head>
-  <meta charset="utf-8" />
-  <title>AAI Week 1</title>
-</head>
-<body>
-  <h1>My First AI Product</h1>
-
-  <p id="status">Checking backend...</p>
-
-  <input id="input" placeholder="Type something..." />
-  <button id="btn">Send</button>
-
-  <pre id="out"></pre>
-
-  <script src="app.js"></script>
-</body>
-</html>
-```
-
-#### **File: `frontend/app.js`**
-```
-const statusEl = document.getElementById("status");
-const input = document.getElementById("input");
-const btn = document.getElementById("btn");
-const out = document.getElementById("out");
-
-async function checkHealth() {
-  // TODO (GENIUS): fetch http://127.0.0.1:5000/api/health
-  // TODO (GENIUS): update statusEl with backend message
-}
-
-async function sendEcho(text) {
-  // TODO (GENIUS): POST JSON { text } to /api/echo
-}
-
-btn.addEventListener("click", async () => {
-  const text = input.value.trim();
-  if (!text) return;
-
-  out.textContent = "Sending...";
-  const data = await sendEcho(text);
-
-  // TODO (GENIUS): show backend response
-});
-
-checkHealth();
-```
-
-#### **How Students Test**
-
--   Open `frontend/index.html` in browser
-
--   Type text
-
--   See response
-
-### **Common Issues & Fixes**
-
--   ❌ "Nothing happens" → backend not running
-
--   ❌ CORS error → ensure correct URL
-
--   ❌ JSON error → check `Content-Type`
-
-* * * * *
-
-**Block 5: Assessment & Reflection**
-------------------------------------
-
-### **Time**
-
-20 minutes
-
-### **Assessment (Verbal)**
-
-Ask:
-
--   What does the frontend do?
-
--   What does the backend do?
-
--   Why don't we put everything in one file?
-
-### **Written Exit Ticket**
-
-Students complete:
-
--   "A product needs a backend because ___"
-
--   "The frontend is responsible for ___"
-
-### **Success Looks Like**
-
--   Students explain concepts in **their own words**
-
--   Not memorized definitions
-
-* * * * *
+-   A named AI business idea
+-   A target user
+-   A problem worth solving
+-   A business value statement
+-   At least one ethical risk
+-   At least one responsible design choice
+-   A working OpenAI-powered Python reviewer or a working guided version with support
