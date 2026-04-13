@@ -180,60 +180,63 @@ Build a Python script that:
 3.  Open the terminal in VS Code.
 4.  Install dependencies:
 
+```
 npm init -y\
 npm install dotenv
-
+```
 -   Explain that since this day is Python-based, the class will also install the Python OpenAI package:
-
+```
 pip install openai python-dotenv
-
+```
 1.  Create a `.env` file:
-
+```
 OPENAI_API_KEY=your_key_here
-
+```
 1.  Create a file called `ai_ethics_reviewer.py`
 
 #### **Sample Code**
-
-# ai_ethics_reviewer.py\
-# Applied AI Week 1 Day 1\
+```
+# ai_ethics_reviewer.py
+# Applied AI Week 1 Day 1
 # This script uses the OpenAI API to review an AI business idea\
 # for possible ethical risks and responsible design suggestions.
 
-import os\
-from dotenv import load_dotenv\
+import os
+from dotenv import load_dotenv
 from openai import OpenAI
 
-# Load environment variables from the .env file\
+# Load environment variables from the .env file
+
 load_dotenv()
 
-# Create the OpenAI client using the API key\
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+# Create the OpenAI client using the API key
 
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 print("Welcome to the Responsible AI Reviewer\n")
 
-# Ask the user for an AI idea\
-idea_name = input("What is the name of your AI idea? ")\
+# Ask the user for an AI idea
+
+idea_name = input("What is the name of your AI idea? ")
 idea_description = input("Describe your AI idea in 2-3 sentences: ")
 
-# Create a prompt for the model\
-prompt = f"""\
+# Create a prompt for the model
+
+prompt = f"""
 You are a responsible AI product advisor.
 
 A Genius is building this AI business idea:
 
-Idea Name: {idea_name}\
+Idea Name: {idea_name}
 Description: {idea_description}
 
-Please respond in this format:\
-1\. Main benefit\
-2\. One possible risk\
-3\. Who could be harmed if it fails\
-4\. One responsible design recommendation\
-5\. A trust score from 1 to 10 with a short explanation
+Please respond in this format:
+1. Main benefit
+2. One possible risk
+3. Who could be harmed if it fails
+4. One responsible design recommendation
+5. A trust score from 1 to 10 with a short explanation
 
-Keep your response clear and student-friendly.\
-"""
+Keep your response clear and student-friendly.
 
 # Send the request to the OpenAI API\
 response = client.responses.create(\
@@ -242,8 +245,9 @@ response = client.responses.create(\
 )
 
 # Print the model's feedback\
-print("\n--- Responsible AI Review ---")\
+print("\n--- Responsible AI Review ---")
 print(response.output_text)
+```
 
 #### **Guided Practice Teaching Points**
 
@@ -295,54 +299,55 @@ Each Genius creates a Python file for their own AI concept and does the followin
     -   What would make users trust this product?
 
 #### **Independent Practice Starter Code**
-
-# my_ai_business_idea.py\
-# Day 1 independent practice\
-# This script stores an AI product concept and asks the OpenAI API\
+```
+# my_ai_business_idea.py
+# Day 1 independent practice
+# This script stores an AI product concept and asks the OpenAI API
 # for responsible AI feedback.
 
-import os\
-from dotenv import load_dotenv\
+import os
+from dotenv import load_dotenv
 from openai import OpenAI
 
-load_dotenv()\
+load_dotenv()
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
-product_name = "CareerPath AI"\
-target_user = "High school students exploring jobs and internships"\
-problem_solved = "Helps Geniuses practice interview questions and discover career paths"\
+product_name = "CareerPath AI"
+target_user = "High school students exploring jobs and internships"
+problem_solved = "Helps Geniuses practice interview questions and discover career paths"
 business_value = "Saves time for mentors and gives students faster access to support"
 
-prompt = f"""\
+prompt = f"""
 Review this AI product idea.
 
-Product Name: {product_name}\
-Target User: {target_user}\
-Problem Solved: {problem_solved}\
+Product Name: {product_name}
+Target User: {target_user}
+Problem Solved: {problem_solved}
 Business Value: {business_value}
 
-Please give:\
-1\. One major strength\
-2\. One ethical risk\
-3\. One group that could be impacted negatively\
-4\. One way to make the product more responsible
+Please give:
+1. One major strength
+2. One ethical risk
+3. One group that could be impacted negatively
+4. One way to make the product more responsible
 
-Use short, clear language.\
+Use short, clear language.
 """
 
-response = client.responses.create(\
-    model="gpt-4.1-mini",\
-    input=prompt\
+response = client.responses.create(
+    model="gpt-4.1-mini",
+    input=prompt
 )
 
-print("My Applied AI Business Idea\n")\
-print(f"Product Name: {product_name}")\
-print(f"Target User: {target_user}")\
-print(f"Problem Solved: {problem_solved}")\
+print("My Applied AI Business Idea\n")
+print(f"Product Name: {product_name}")
+print(f"Target User: {target_user}")
+print(f"Problem Solved: {problem_solved}")
 print(f"Business Value: {business_value}")
 
-print("\n--- API Review ---")\
+print("\n--- API Review ---")
 print(response.output_text)
+```
 
 ### 5\. **Closure (Time: 15 minutes)**
 
