@@ -1,427 +1,478 @@
 <img src="https://github.com/Hgp-GeniusLabs/Curriculum/blob/10734f2c827128dde773ea4f266d154d46977866/Org-Wide/Assets/hgp_logo_original.png" width="150"/>
 
-**Applied Artificial Intelligence (AAI) -- Summer Intensive**
-============================================================
+Lesson Plan: Applied AI Week 2, Day 3 --- Connecting the Frontend to Node and the OpenAI API
+==========================================================================================
 
-**Week 2 - Day 3**
-------------------
+**Duration:**
+-------------
 
-**AI Integrations & Productivity Workflows (Beyond the Chatbox)**
------------------------------------------------------------------
+3 hours
 
-* * * * *
+**Lesson Overview:**
+--------------------
 
-**Duration**
-------------
+On Day 3, Geniuses move from a front-end product demo into a real AI-powered web application. The focus of the lesson is helping Geniuses understand how modern AI SaaS products connect a user-facing website to backend logic and an API. Geniuses learn that most real AI products are built as systems where the frontend collects user input, the backend processes the request securely, and the AI model returns a response that is shown back to the user.
 
-4 Hours (240 minutes)
+During guided practice, the class sets up a simple Node and Express server, connects it to the OpenAI API, and links it to the website Geniuses started earlier in the week. By the end of guided practice, the class will have a functioning AI SaaS demo where the frontend sends a prompt to the backend and receives a real AI-generated response. During independent practice, each Genius adapts this architecture to fit their own AI SaaS concept and begins turning their website into a real working product.
 
-* * * * *
+**Objectives:**
+---------------
 
-**Lesson Overview**
--------------------
+-   Explain how frontend and backend systems work together in modern AI SaaS products.
+-   Describe why API keys should stay on the server and not in frontend code.
+-   Use Node, NPM, and Express to create a basic backend server.
+-   Connect a frontend website to a backend API endpoint using JavaScript `fetch`.
+-   Use the OpenAI API in a Node server to generate real AI-powered output.
+-   Upgrade an AI SaaS website into a working web app with real AI functionality.
 
-Day 3 teaches geniuses that most powerful AI products **don't feel like chatbots**. Instead, AI runs **behind the scenes** to summarize, generate structure, suggest next steps, or automate repetitive thinking.
-
-Geniuses add **at least one AI-powered workflow feature** to their product---such as summarization, action-step generation, or structured output---without requiring the user to "chat" naturally.
-
-* * * * *
-
-**Objectives**
+**Materials:**
 --------------
 
-By the end of Day 3, geniuses will be able to:
-
--   Explain what an **AI workflow** is
-
--   Identify tasks that are repetitive or cognitively heavy
-
--   Design AI features that **save time**, not just respond
-
--   Add a non-chat AI feature to their product
-
--   Structure AI outputs into predictable formats
-
-* * * * *
-
-**Materials**
--------------
-
--   Laptops with VS Code
-
--   Working Week 2 Day 2 project
-
+-   Laptops for all Geniuses
+-   VS Code installed
 -   Internet access
+-   Node.js and NPM installed
+-   OpenAI API key for each Genius or team
+-   Projector or display
+-   Whiteboard and markers
+-   Slide deck for lecture and discussion
+-   Reflection journal or digital notes
+-   Browser for testing local web apps
+-   Existing Week 2 Day 1 and Day 2 project files
+
+**Standards:**
+--------------
+
+-   Computational Thinking: Model how information flows between user input, backend processing, and AI output.
+-   Computer Science Practices: Build and test a full-stack web application with external API integration.
+-   Web Development: Use HTML, CSS, JavaScript, and Node together in one project.
+-   Digital Literacy: Evaluate secure and responsible ways to use AI services in web products.
+-   Career Readiness: Practice systems thinking, debugging, and real-world product development.
+-   Entrepreneurship and Innovation: Build an AI-powered web product that creates real value for users.
+
+**Lesson Activity:**
+--------------------
+
+### 1. **Introduction (Time: 25 minutes)**
+
+-   **Objective:** Energize Geniuses and help them understand that real AI products require more than frontend design.
+-   Start with an icebreaker called **"Frontend or Backend?"**
+-   This should be the first and most energetic part of the lesson.
+
+#### **Icebreaker Option A: Physical Movement**
+
+-   Label one side of the room **"Frontend"** and the other side **"Backend."**
+-   Read different product actions aloud and have Geniuses move to the side they think matches best.
+-   Example prompts:
+    -   A user types into a text box
+    -   A button sends data to a server
+    -   A website displays the AI response
+    -   A server stores the API key
+    -   A page changes content after a user clicks
+    -   The server sends a request to OpenAI
+    -   The browser shows an error message
+-   After each round, ask:
+    -   Why is that frontend or backend?
+    -   What would happen if that part were missing?
+    -   Which side handles the user experience?
+    -   Which side handles the secure logic?
+
+#### **Icebreaker Option B: Matching Activity**
+
+-   Put different system roles on the board:
+    -   User
+    -   Browser
+    -   JavaScript
+    -   Server
+    -   API key
+    -   OpenAI API
+    -   Output
+-   Have Geniuses match the order of how a request moves through the system.
+
+#### **Transition**
+
+-   Say:
+    -   "Yesterday, the product looked interactive. Today, it becomes real."
+-   Ask:
+    -   Why can we not safely put API keys in frontend code?
+    -   What needs to happen between the button click and the AI response?
+
+### 2. **Direct Instruction (Time: 50 minutes)**
+
+-   **Objective:** Help Geniuses understand the role of backend systems in AI SaaS products and how secure AI integrations work.
+-   Use slides to guide instruction and stop often for questions.
+
+#### **Suggested Slide Flow**
+
+-   **Slide 1: Day 3 Focus --- Real AI-Powered Products**
+    -   Websites become real AI products when they connect to secure backend logic.
+-   **Slide 2: Frontend vs Backend**
+    -   Frontend:
+        -   user interface
+        -   forms
+        -   buttons
+        -   visible output
+    -   Backend:
+        -   secure logic
+        -   API calls
+        -   key protection
+        -   processing data
+-   **Slide 3: Why API Keys Must Be Protected**
+    -   API keys should not be placed in browser JavaScript
+    -   Anyone can inspect frontend code
+    -   Backend protects sensitive information
+-   **Slide 4: What Is Node.js?**
+    -   Node lets JavaScript run on the server
+    -   It is commonly used to build web backends
+-   **Slide 5: What Is Express?**
+    -   Express is a Node framework for building routes and APIs quickly
+-   **Slide 6: AI SaaS Request Flow**
+    -   User enters text
+    -   Frontend sends data to backend
+    -   Backend calls OpenAI
+    -   Backend returns response
+    -   Frontend displays result
+-   **Slide 7: Why This Matters in Real Business**
+    -   This is how many modern AI tools work
+    -   The interface and AI are connected through product architecture
+-   **Slide 8: Good Product Architecture Builds Trust**
+    -   security
+    -   clearer logic
+    -   easier debugging
+    -   easier scaling later
+-   **Slide 9: Today's Build Goal**
+    -   Connect the website to a Node backend and real OpenAI output
+-   **Slide 10: Looking Ahead**
+    -   Tomorrow Geniuses will improve prompting, UX, and product behavior even more
 
--   Whiteboard / markers
+#### **Discussion Questions**
 
--   Sticky notes
+-   Why should API keys stay on the server?
+-   What role does the backend play in user experience, even if the user does not see it?
+-   What could go wrong if an AI product has weak architecture?
+-   Why does secure backend logic matter for business trust?
+-   How does full-stack thinking change the way you design products?
 
--   Timer
+#### **Reflection Prompt**
 
-* * * * *
+-   Have Geniuses write for 4 minutes:
+    -   "Why is it important for an AI product to be both useful and secure?"
 
-**Standards**
--------------
+### 3. **Guided Practice (Time: 60 minutes)**
 
--   Applied AI Design
+-   **Objective:** Help Geniuses build a working Node and Express backend that connects their website to the OpenAI API.
+-   Explain that today's code-along turns the website into a real AI app.
 
--   Automation & Systems Thinking
+#### **Guided Practice Build**
 
--   Product Engineering
+Use the existing `ai-saas-starter` folder and add:
 
--   Responsible AI Use
+-   `package.json`
+-   `server.js`
+-   `.env`
 
-* * * * *
+#### **Project Goal**
 
-**Lesson Activity**
-===================
+Build a web app where:
 
-* * * * *
+-   the frontend collects text input
+-   JavaScript sends the input to a Node backend
+-   the backend calls OpenAI
+-   the frontend displays the AI-generated result
 
-**Block 1: Icebreaker -- "What Do You Hate Doing Repeatedly?"**
---------------------------------------------------------------
+#### **Setup Steps**
 
-### **Time**
-
-20 minutes
-
-### **Purpose**
-
-Surface workflow pain before naming solutions.
-
-### **Room Setup**
-
-Geniuses seated facing front.
-
-### **How to Run**
-
-1.  Instructor asks:
-
-    > "What's something you do over and over that takes mental energy?"
-
-2.  Geniuses shout answers; instructor writes them down:
-
-    -   Writing emails
-
-    -   Summarizing notes
-
-    -   Planning schedules
-
-    -   Figuring out next steps
-
-3.  Ask:
-
-    -   "Does this require creativity?"
-
-    -   "Or structure?"
-
-### **Key Teaching Line (Say This)**
-
-> "AI is best at removing mental friction ---\
-> not replacing creativity."
-
-### **Success Looks Like**
-
--   Geniuses identify **tasks**, not apps
-
--   Repetition becomes obvious
-
-* * * * *
-
-**Block 2: Slides -- AI Workflows vs AI Chat**
----------------------------------------------
-
-### **Time**
-
-30 minutes
-
-### **Purpose**
-
-Shift mental model from "chat" to "automation."
-
-### **Tool**
-
-Gamma AI or Google Slides
-
-### **Gamma Slide Prompts**
-
-1.  "What is an AI workflow?"
-
-2.  "Chat vs Workflow AI"
-
-3.  "Invisible AI products"
-
-4.  "Structured output beats conversation"
-
-5.  "Time saved = value created"
-
-6.  "Where AI should disappear"
-
-### **Instructor Script (Key Line)**
-
-> "The best AI feature feels like magic\
-> because you never notice it."
-
-* * * * *
-
-**Block 3: Non-Tech Activity -- Workflow Breakdown Lab**
--------------------------------------------------------
-
-### **Time**
-
-45 minutes
-
-### **Purpose**
-
-Design a workflow before coding it.
-
-### **Materials**
-
--   Paper
-
--   Markers
-
-### **Instructions to Students**
-
-> "Pick one thing your user does often\
-> that feels heavy or annoying."
-
-### **Steps**
-
-1.  Geniuses write the task at the top of paper\
-    (example: "Prepare for weekly meeting")
-
-2.  Below it, list:
-
-    -   Step 1
-
-    -   Step 2
-
-    -   Step 3
-
-3.  Circle steps that:
-
-    -   Are repetitive
-
-    -   Follow a pattern
-
-    -   Don't require deep creativity
-
-4.  Label:
-
-    -   "AI helps here"
-
-    -   "Human decides here"
-
-### **Debrief Questions**
-
--   What part should AI handle?
-
--   What part must remain human?
-
--   What would "done" look like?
-
-### **Success Looks Like**
-
--   Geniuses **limit** AI's role
-
--   Clear start and finish defined
-
-* * * * *
-
-**Block 4: Coding Block -- Build an AI Workflow Feature**
---------------------------------------------------------
-
-### **Time**
-
-2 Hours
-
-### **Purpose**
-
-Implement a **non-chat AI integration**.
-
-* * * * *
-
-**Part A: Choose One Workflow Feature (Required)**
---------------------------------------------------
-
-Geniuses must choose **ONE**:
-
--   🔹 Summarize text into bullet points
-
--   🔹 Turn raw notes into action steps
-
--   🔹 Convert data into recommendations
-
--   🔹 Generate a structured plan (daily, weekly, etc.)
-
-Instructor says:
-
-> "Choose depth over breadth."
-
-* * * * *
-
-**Part B: Frontend -- Add a Workflow Trigger**
----------------------------------------------
-
-### **File: `frontend/index.html`**
-
-### **Starter Code**
+1.  Open the existing project folder in VS Code.
+2.  Open the terminal.
+3.  Run:
 ```
-<section>
-  <h3>AI Workflow Tools</h3>
-
-  <textarea id="workflowInput" placeholder="Paste text or data here..."></textarea>
-  <button id="runWorkflow">Run AI Workflow</button>
-
-  <pre id="workflowOutput"></pre>
-</section>
+npm init -y\
+npm install express openai dotenv cors
 ```
-
-* * * * *
-
-**Part C: Frontend -- Workflow Logic**
--------------------------------------
-
-### **File: `frontend/app.js`**
+1.  Create a `.env` file:
 ```
-const workflowBtn = document.getElementById("runWorkflow");
-const workflowInput = document.getElementById("workflowInput");
-const workflowOutput = document.getElementById("workflowOutput");
+OPENAI_API_KEY=your_key_here
+```
+1.  Create `server.js`
+2.  Update `script.js`
+3.  Run the server with:
+`
+node server.js
+`
+#### **Sample `server.js`**
+```
+// server.js
+// Applied AI Week 2 Day 3
+// This file creates a backend server that receives user input,
+// sends it to the OpenAI API, and returns the response.
 
-workflowBtn.addEventListener("click", async () => {
-  const text = workflowInput.value.trim();
-  if (!text) return;
+const express = require("express");
+const cors = require("cors");
+const dotenv = require("dotenv");
+const OpenAI = require("openai");
 
-  workflowOutput.textContent = "Processing workflow...";
+dotenv.config();
 
-  const res = await fetch("http://127.0.0.1:5000/api/workflow", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      content: text
-    })
-  });
+const app = express();
+const PORT = 3000;
 
-  const data = await res.json();
+// Middleware
+app.use(cors());
+app.use(express.json());
+app.use(express.static("."));
 
-  // TODO (GENIUS):
-  // Display structured output cleanly
+// Create the OpenAI client
+const client = new OpenAI({
+  apiKey: process.env.OPENAI_API_KEY,
+});
+
+// Basic test route
+app.get("/", (req, res) => {
+  res.sendFile(__dirname + "/index.html");
+});
+
+// AI route
+app.post("/generate", async (req, res) => {
+  const { userInput } = req.body;
+
+  if (!userInput || userInput.trim() === "") {
+    return res.status(400).json({\
+      error: "User input is required.",\
+    });
+  }
+
+  try {
+    const prompt = `
+You are a helpful AI SaaS assistant.
+
+The user entered the following text:
+"${userInput}"
+
+Please organize the content into:
+1. A short summary
+2. Key action items
+3. A helpful next step
+
+Keep the response clear, practical, and easy to understand.
+`;
+
+    const response = await client.responses.create({
+      model: "gpt-4.1-mini",
+      input: prompt,
+    });
+
+    res.json({
+      result: response.output_text,
+    });
+  } catch (error) {
+    console.error("OpenAI API error:", error);
+
+    res.status(500).json({
+      error: "Something went wrong while generating the AI response.",
+    });
+  }
+});
+
+// Start the server
+app.listen(PORT, () => {\
+  console.log(`Server is running on http://localhost:${PORT}`);
 });
 ```
-
-* * * * *
-
-**Part D: Backend -- Workflow Route**
-------------------------------------
-
-### **File: `backend/app.py`**
+#### **Updated `script.js`**
 ```
-@app.post("/api/workflow")
-def workflow():
-    data = request.get_json() or {}
-    content = data.get("content", "")
+// script.js
+// Applied AI Week 2 Day 3
+// This script sends user input to the backend and displays the AI response.
 
-    # TODO (GENIUS): validate content
+const userInput = document.getElementById("userInput");
+const generateButton = document.getElementById("generateButton");
+const outputCard = document.getElementById("outputCard");
+const outputText = document.getElementById("outputText");
 
-    system_prompt = (
-        "You are an AI workflow assistant.\n"
-        "Transform the input into a structured, actionable output.\n"
-        "Use bullet points and clear headings.\n"
-        "Do not ask follow-up questions."
-    )
+generateButton.addEventListener("click", async () => {
+  const text = userInput.value.trim();
 
-    payload = {
-        "model": "gpt-5",
-        "input": [
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": content}
-        ]
+  if (text === "") {
+    outputText.textContent = "Please enter some notes or ideas first.";
+    outputCard.classList.remove("hidden");
+    return;
+  }
+
+  outputText.textContent = "Generating AI response...";
+  outputCard.classList.remove("hidden");
+
+  try {
+    const response = await fetch("/generate", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ userInput: text }),
+    });
+
+    const data = await response.json();
+
+    if (data.error) {
+      outputText.textContent = data.error;
+      return;
     }
 
-    # TODO (GENIUS): send request to OpenAI
-    # TODO (GENIUS): extract output safely
-
-    return jsonify({
-        "result": "TODO: structured output"
-    })
+    outputText.textContent = data.result;
+  } catch (error) {
+    outputText.textContent = "There was a problem connecting to the server.";
+    console.error(error);
+  }
+});
 ```
+#### **Optional HTML Reminder**
 
-* * * * *
+Make sure `index.html` still includes:
 
-**Instructor Coaching Tips**
-----------------------------
+-   a text area with `id="userInput"`
+-   a button with `id="generateButton"`
+-   an output card with `id="outputCard"`
+-   a paragraph or element with `id="outputText"`
 
-Ask while circulating:
+#### **Guided Practice Teaching Points**
 
--   "Does this save time?"
+-   How frontend and backend communicate
+-   Why `fetch` is useful
+-   Why Express routes matter
+-   Why environment variables protect secrets
+-   Why AI product architecture is part of product quality
 
--   "Is the output predictable?"
+#### **Guided Practice Discussion**
 
--   "Would a user come back for this?"
+-   What part of this system felt most different from the frontend-only version?
+-   Why is the backend necessary here?
+-   What would need to change if the product had multiple AI features?
+-   What makes this feel more like a real SaaS product?
 
-* * * * *
+### 4. **Independent Practice (Time: 30 minutes)**
 
-**Block 5: Workflow Showcase (Speed Demos)**
---------------------------------------------
+-   **Objective:** Geniuses independently connect their own AI SaaS concept to a backend route and real OpenAI-powered output.
+-   This is the main Day 3 upgrade to the Week 2 mini-project.
 
-### **Time**
+#### **Mini-Project Title**
 
-30 minutes
+**AI SaaS Product Website --- Day 3 Real AI Integration**
 
-### **Purpose**
+#### **Independent Task**
 
-Share patterns and improvements.
+Each Genius updates their own project so that:
 
-### **How to Run**
+-   the frontend sends input to a backend route
+-   the backend uses the OpenAI API
+-   the result is shown on the page
 
-1.  Each team has **90 seconds**:
+Their AI behavior should match their product idea.
 
-    -   What task does your workflow handle?
+Examples:
 
-    -   What does the AI output?
+-   Study tool: user enters assignments and gets an organized plan
+-   Career tool: user enters interests and gets suggested careers
+-   Productivity tool: user enters notes and gets a summary plus tasks
+-   Wellness tool: user enters a goal and gets a simple action plan
 
-    -   How does it save time?
+#### **Required Deliverables**
 
-2.  Audience asks **one question only**
+-   A working `index.html`
+-   A working `style.css`
+-   A working `script.js`
+-   A working `server.js`
+-   A `.env` file configured locally
+-   A product with:
+    -   user input
+    -   a frontend request
+    -   a backend AI route
+    -   real OpenAI output on the page
+-   A short written reflection:
+    -   What does the frontend do?
+    -   What does the backend do?
+    -   Why is the backend important for security?
 
-### **Success Looks Like**
+#### **Facilitator Support Moves**
 
--   Less talking about prompts
+-   Help Geniuses keep the first backend route simple
+-   Ask:
+    -   What exact input is the user sending?
+    -   What exact output should the AI return?
+    -   Does the prompt match the product goal?
+    -   What happens if the request fails?
+-   Encourage testing with multiple user inputs
 
--   More talking about outcomes
+### 5. **Closure (Time: 15 minutes)**
 
-* * * * *
+-   **Objective:** Reinforce that full-stack architecture is what turns a product demo into a real AI application.
+-   Bring the class together for a final share-out.
+-   Ask 3--5 Geniuses to show:
+    -   Their product name
+    -   The user input they collect
+    -   The AI output their backend returns
+    -   One reason the backend matters
+-   Lead a closing discussion:
+    -   What changed when the AI became real?
+    -   Why does security matter in AI products?
+    -   What part of full-stack building felt most exciting?
+    -   What would make your product even stronger tomorrow?
+-   Preview the next lesson:
+    -   Geniuses will improve prompt design, product UX, and the quality of the AI experience.
 
-**Assessment**
---------------
+**Assessment:**
+---------------
 
-### **Technical Check**
+Student learning will be assessed through:
 
--   Workflow route returns structured output
+-   Participation in the icebreaker and discussion
+-   Reflection responses during direct instruction
+-   Completion of the guided backend and OpenAI integration build
+-   Completion of an independent AI-powered web product route
+-   Final share-out and explanation of system architecture
 
--   Frontend displays output clearly
+### **Exit Ticket**
 
-### **Concept Check**
+1.  What does the frontend do in an AI SaaS product?
+2.  What does the backend do?
+3.  Why should API keys stay on the server?
 
-Ask:
+**Extra Activities:**
+---------------------
 
--   Why not use chat for this?
+-   Geniuses who finish early can:
+    -   add a loading state
+    -   add better error handling
+    -   add a second AI route
+    -   add multiple buttons for different output types
+    -   split the output into sections on the page
+    -   improve the prompt inside `server.js`
+-   Add a reset button
+-   Add input validation on both frontend and backend
+-   Add a simple route like `/health` to check whether the server is running
 
--   What makes a workflow reliable?
+**Reflection / Takeaways:**
+---------------------------
 
--   Where could this break?
+This lesson works best when Geniuses realize that real AI products are built through systems, not just screens. Day 3 is a major shift because it shows how the frontend, backend, and AI model work together as one product experience. It also introduces an important professional habit: secure architecture. By the end of the lesson, Geniuses should feel that they have crossed from a demo into a real application and that their AI SaaS idea now has a working technical foundation.
 
-* * * * *
+**Facilitator Notes**
+---------------------
 
-**Reflection / Exit Ticket**
-----------------------------
+-   Keep using **Geniuses** consistently in all examples and discussion.
+-   Reinforce that backend logic is part of product quality and user trust.
+-   Encourage Geniuses to test often and debug patiently.
+-   Keep the first AI route focused on one clear use case.
+-   Remind Geniuses that tomorrow they can make the product smarter, cleaner, and more useful through better prompting and UX.
 
-Geniuses complete:
+**Week 2 Day 3 Mini-Project Connection**
+----------------------------------------
 
--   "My AI workflow replaces ___ minutes of work."
+By the end of Day 3, each Genius should have:
 
--   "The human still decides ___."
-
--   "One improvement I want to add is ___."
+-   A product landing page
+-   A user input flow
+-   A JavaScript-powered frontend interaction
+-   A Node and Express backend
+-   A secure `.env` setup for API keys
+-   A working OpenAI-powered route
+-   Real AI output displayed on the website
+-   A stronger full-stack foundation for improving product quality next
