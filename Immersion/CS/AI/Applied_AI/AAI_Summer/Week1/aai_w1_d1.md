@@ -198,7 +198,7 @@ OPENAI_API_KEY=your_key_here
 ```
 # ai_ethics_reviewer.py
 # Applied AI Week 1 Day 1
-# This script uses the OpenAI API to review an AI business idea\
+# This script uses the OpenAI API to review an AI business idea
 # for possible ethical risks and responsible design suggestions.
 
 import os
@@ -238,13 +238,13 @@ Please respond in this format:
 
 Keep your response clear and student-friendly.
 
-# Send the request to the OpenAI API\
-response = client.responses.create(\
-    model="gpt-4.1-mini",\
-    input=prompt\
+# Send the request to the OpenAI API
+response = client.responses.create(
+    model="gpt-4.1-mini",
+    input=prompt
 )
 
-# Print the model's feedback\
+# Print the model's feedback
 print("\n--- Responsible AI Review ---")
 print(response.output_text)
 ```
