@@ -181,7 +181,7 @@ Build a Python script that:
 4.  Install dependencies:
 
 ```
-npm init -y\
+npm init -y
 npm install dotenv
 ```
 -   Explain that since this day is Python-based, the class will also install the Python OpenAI package:
