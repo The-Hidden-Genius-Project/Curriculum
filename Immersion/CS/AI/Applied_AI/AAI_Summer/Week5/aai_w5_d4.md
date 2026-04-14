@@ -53,7 +53,7 @@ The core idea of the lesson is that strong builders do not only make products. T
 **Lesson Activity:**
 --------------------
 
-### 1\. **Introduction (Time: 25 minutes)**
+### 1. **Introduction (Time: 25 minutes)**
 
 -   **Objective:** Energize Geniuses and introduce the idea that great work is not enough if nobody can understand, run, or continue it.
 -   Start with an icebreaker called **"Could Someone Else Use This?"**
@@ -95,7 +95,7 @@ The core idea of the lesson is that strong builders do not only make products. T
     -   If someone opened your capstone project today, what would they understand right away?
     -   What would still confuse them?
 
-### 2\. **Direct Instruction (Time: 50 minutes)**
+### 2. **Direct Instruction (Time: 50 minutes)**
 
 -   **Objective:** Help Geniuses understand documentation types, audiences, and how strong documentation supports real product development.
 -   Use slides to guide instruction and pause often for discussion.
@@ -185,7 +185,7 @@ The core idea of the lesson is that strong builders do not only make products. T
 -   Have Geniuses write for 4 minutes:
     -   "If someone opened your project right now, what three things would they need explained first?"
 
-### 3\. **Guided Practice (Time: 55 minutes)**
+### 3. **Guided Practice (Time: 55 minutes)**
 
 -   **Objective:** Help Geniuses create a strong `README.md` and a basic `TECHNICAL_DOC.md` for a venture prototype.
 -   Explain that today's guided practice is about writing for clarity and continuity.
@@ -212,128 +212,128 @@ Build:
 4.  Open Markdown preview in VS Code.
 
 #### **Sample `README.md`**
-
+```
 # BridgePath AI
 
 BridgePath AI is an AI-powered career support platform designed to help high school Geniuses explore career pathways, prepare for internships, and organize their next steps with accessible guidance.
 
-## Problem\
+## Problem
 Many Geniuses do not have easy access to clear, personalized career support, mentorship, or opportunity navigation tools.
 
-## Who It Serves\
-- High school Geniuses\
-- First-generation students\
+## Who It Serves
+- High school Geniuses
+- First-generation students
 - Schools and youth development programs
 
-## Why It Matters\
+## Why It Matters
 BridgePath AI is built to make career guidance more accessible, more personalized, and more actionable for Geniuses who may not already have strong professional networks.
 
-## Features\
-- Career interest input flow\
-- Suggested career directions\
-- Next-step guidance\
-- AI-supported support experience\
+## Features
+- Career interest input flow
+- Suggested career directions
+- Next-step guidance
+- AI-supported support experience
 - Mission-driven venture prototype
 
-## Tech Stack\
-- HTML\
-- CSS\
-- JavaScript\
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
 - Optional Node/OpenAI API integration
 
-## How to Run\
-1\. Clone or download the project files\
-2\. Open the folder in VS Code\
-3\. Open `index.html` in Live Server or your browser\
-4\. If using backend features, install dependencies and add your `.env` file
+## How to Run
+1. Clone or download the project files
+2. Open the folder in VS Code
+3. Open `index.html` in Live Server or your browser
+4. If using backend features, install dependencies and add your `.env` file
 
-## Current Status\
+## Current Status
 This is a capstone venture prototype in active development.
 
-## Roadmap\
-- Improve prototype interactions\
-- Add stronger user personalization\
-- Expand career support workflows\
+## Roadmap
+- Improve prototype interactions
+- Add stronger user personalization
+- Expand career support workflows
 - Add partnership and school-facing features
 
-## Venture Vision\
+## Venture Vision
 BridgePath AI exists to help more Geniuses access confidence, clarity, and direction as they prepare for future opportunities.
-
+```
 #### **Sample `TECHNICAL_DOC.md`**
-
+```
 # Technical Documentation: BridgePath AI
 
-## Project Type\
+## Project Type
 Mission-driven AI venture prototype
 
-## Core Purpose\
+## Core Purpose
 BridgePath AI helps Geniuses explore careers, prepare for opportunities, and organize next steps through an accessible AI-supported experience.
 
-## Main Files\
-- `index.html` --- main prototype page\
-- `style.css` --- styling and layout\
-- `script.js` --- front-end interactivity\
-- `server.js` --- optional backend logic if OpenAI integration is added\
+## Main Files
+- `index.html` --- main prototype page
+- `style.css` --- styling and layout
+- `script.js` --- front-end interactivity
+- `server.js` --- optional backend logic if OpenAI integration is added
 - `.env` --- stores API keys securely if backend is used
 
-## Key Features\
-- Hero section with value proposition\
-- Problem and mission explanation\
-- User journey section\
-- Interactive demo section\
+## Key Features
+- Hero section with value proposition
+- Problem and mission explanation
+- User journey section
+- Interactive demo section
 - Trust and mission-oriented messaging
 
-## Setup Notes\
-### Frontend Only\
+## Setup Notes
+### Frontend Only
 - Open `index.html` with Live Server or in the browser
 
-### If Using Node and OpenAI\
-1\. Run `npm install`\
-2\. Create a `.env` file\
-3\. Add `OPENAI_API_KEY=your_key_here`\
-4\. Run `node server.js`
+### If Using Node and OpenAI
+1. Run `npm install`
+2. Create a `.env` file
+3. Add `OPENAI_API_KEY=your_key_here`
+4. Run `node server.js`
 
-## Known Limitations\
-- Prototype does not yet include full production backend logic\
-- Output may still be simulated in front-end mode\
+## Known Limitations
+- Prototype does not yet include full production backend logic
+- Output may still be simulated in front-end mode
 - Personalization is limited in the current version
 
-## Next Technical Priorities\
-- Improve backend integration\
-- Strengthen input validation\
-- Improve structured outputs\
+## Next Technical Priorities
+- Improve backend integration
+- Strengthen input validation
+- Improve structured outputs
 - Add user account or saved history features later
 
-## Notes for Future Builders\
+## Notes for Future Builders
 Keep the venture mission centered in product decisions. Product clarity, accessibility, and trust matter as much as technical growth.
-
+```
 #### **Optional Helper Script: `doc_prompts.js`**
-
-// doc_prompts.js\
-// Applied AI Week 5 Day 4\
+```
+// doc_prompts.js
+// Applied AI Week 5 Day 4
 // This script prints prompts to help Geniuses write stronger project documentation.
 
-const prompts = [\
-  "What is the name of your venture?",\
-  "What problem does it solve?",\
-  "Who is it for?",\
-  "Why does this venture matter?",\
-  "What are the most important features right now?",\
-  "What tech stack are you using?",\
-  "How should someone run the project?",\
-  "What is unfinished or still planned next?"\
+const prompts = [
+  "What is the name of your venture?",
+  "What problem does it solve?",
+  "Who is it for?",
+  "Why does this venture matter?",
+  "What are the most important features right now?",
+  "What tech stack are you using?",
+  "How should someone run the project?",
+  "What is unfinished or still planned next?"
 ];
 
 console.log("Documentation Prompts:\n");
 
-prompts.forEach((prompt, index) => {\
-  console.log(`${index + 1}. ${prompt}`);\
+prompts.forEach((prompt, index) => {
+  console.log(`${index + 1}. ${prompt}`);
 });
-
+```
 #### **How to Run the Helper Script**
-
+```
 node doc_prompts.js
-
+```
 #### **Guided Practice Teaching Points**
 
 -   Why README writing is product communication
@@ -349,7 +349,7 @@ node doc_prompts.js
 -   What would a judge want to know first?
 -   What would a future teammate need most?
 
-### 4\. **Independent Practice (Time: 30 minutes)**
+### 4. **Independent Practice (Time: 30 minutes)**
 
 -   **Objective:** Geniuses independently create capstone-ready project documentation for their venture.
 -   This continues the Week 5 mini-project.
@@ -405,7 +405,7 @@ Their files must clearly explain:
     -   Are you honest about what still needs work?
 -   Encourage strong headings and readable sections
 
-### 5\. **Closure (Time: 20 minutes)**
+### 5. **Closure (Time: 20 minutes)**
 
 -   **Objective:** Reinforce that documentation is part of product quality and venture readiness.
 -   Bring the class together for a final share-out.
