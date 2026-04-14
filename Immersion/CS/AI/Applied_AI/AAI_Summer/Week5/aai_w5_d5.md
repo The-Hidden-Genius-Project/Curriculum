@@ -1,6 +1,6 @@
 <img src="https://github.com/Hgp-GeniusLabs/Curriculum/blob/10734f2c827128dde773ea4f266d154d46977866/Org-Wide/Assets/hgp_logo_original.png" width="150"/>
 
-Lesson Plan: Applied AI Week 5, Day 2 --- Business Models, Value Propositions, and Business Canvases
+Lesson Plan: Applied AI Week 5, Day 5 --- Subscriptions, Pricing, Pitching, and Capstone Launch Prep
 ==================================================================================================
 
 **Duration:**
@@ -11,20 +11,19 @@ Lesson Plan: Applied AI Week 5, Day 2 --- Business Models, Value Propositions, a
 **Lesson Overview:**
 --------------------
 
-On Day 2, Geniuses move from venture vision into business design. After identifying a real problem, a real community, and a mission-driven direction on Day 1, Geniuses now focus on how their venture creates value, delivers value, and sustains itself over time. This lesson introduces core startup thinking such as **value propositions, customer segments, channels, revenue streams, cost structure, and business model canvases**. Geniuses learn that strong ventures are not only powered by good intentions or strong products. They also need a model for how the solution reaches people and remains sustainable.
+Day 5 is the final guided lesson before Geniuses move into more independent capstone work during Weeks 6 and 7. This lesson brings together the venture thinking from the week by focusing on **subscriptions, pricing, pitch readiness, and execution planning**. Geniuses explore how mission-driven ventures can package value, choose sustainable pricing models, communicate their business clearly, and prepare to build with more independence.
 
-During guided practice, the class builds a capstone-ready **business model canvas** in Markdown and structured planning files. Geniuses break down who their users are, what value they offer, how they reach those users, and how the venture could operate as a real business. During independent practice, each Genius completes the first version of a business model canvas for their capstone venture and refines their value proposition so it is clearer, more specific, and more realistic. By the end of the lesson, Geniuses should be thinking like venture designers, not only mission-driven founders.
+The lesson helps Geniuses understand that strong ventures do not only have a mission, prototype, and documentation. They also need a realistic path for how the product could be offered, how users might pay or gain access, and how the founder can explain the venture with confidence. During guided practice, the class creates a simple **pricing and pitch package** in Markdown and builds a short capstone execution plan. During independent practice, each Genius defines a pricing model, writes a short pitch, and creates a plan for Weeks 6--7. By the end of the lesson, Geniuses should feel ready to step into capstone mode with more clarity, ownership, and structure.
 
 **Objectives:**
 ---------------
 
--   Explain what a business model is and why it matters for mission-driven ventures.
--   Define a value proposition and explain how it connects a product to a user need.
--   Identify the key parts of a business model canvas.
--   Distinguish between customer segments, users, channels, revenue streams, and cost structure.
--   Build a business model canvas in Markdown for an AI venture.
--   Refine a venture's value proposition so it is clear, specific, and connected to real users.
--   Reflect on how sustainability and impact work together in socially grounded businesses.
+-   Explain how subscriptions, pricing, and business packaging work in digital ventures.
+-   Distinguish between free, freemium, subscription, licensing, and sponsored access models.
+-   Identify a pricing or access model that fits a mission-driven AI venture.
+-   Write a short founder-style pitch that clearly explains the venture's problem, value, audience, and vision.
+-   Create a capstone execution plan for Weeks 6--7.
+-   Reflect on how pricing, presentation, and planning support venture readiness.
 
 **Materials:**
 --------------
@@ -36,333 +35,333 @@ During guided practice, the class builds a capstone-ready **business model canva
 -   Whiteboard and markers
 -   Slide deck for lecture and discussion
 -   Reflection journal or digital notes
--   Existing `venture_vision.md` from Day 1
--   Starter folder for business planning files
+-   Existing venture files from Week 5 Days 1--4
+-   Starter folder for pricing, pitch, and capstone planning files
 -   Markdown preview in VS Code
 
 **Standards:**
 --------------
 
--   Computational Thinking: Break down a venture into interconnected components such as users, value, delivery, and sustainability.
--   Computer Science Practices: Design technical ventures with clear structure, purpose, and logic beyond the code.
--   Digital Literacy: Evaluate how digital products are delivered, adopted, and sustained.
--   Career Readiness: Practice strategic thinking, business communication, and systems planning.
--   Entrepreneurship and Innovation: Design a viable business model for a mission-driven AI venture.
--   Product Development: Define how a product creates value for specific users and stakeholders.
+-   Computational Thinking: Organize venture ideas into clear execution, pricing, and communication structures.
+-   Computer Science Practices: Prepare a technical product for continued development through planning and communication.
+-   Technical Communication: Write clearly for users, judges, partners, and supporters.
+-   Digital Literacy: Evaluate how digital ventures create value and structure access.
+-   Career Readiness: Practice pitching, planning, self-management, and strategic communication.
+-   Entrepreneurship and Innovation: Develop a realistic pricing approach, founder pitch, and capstone execution plan for a mission-driven AI venture.
 
 **Lesson Activity:**
 --------------------
 
-### 1\. **Introduction (Time: 25 minutes)**
+### 1. **Introduction (Time: 25 minutes)**
 
--   **Objective:** Energize Geniuses and introduce the idea that even powerful, meaningful products need a real model for how they work as ventures.
--   Start with an icebreaker called **"Who Pays, Who Uses, Who Benefits?"**
+-   **Objective:** Energize Geniuses and introduce the idea that building a venture also means deciding how people access it, support it, and understand its value.
+-   Start with an icebreaker called **"Free, Freemium, or Paid?"**
 -   This should be the first thing and the most fun thing to wake Geniuses up and get them ready for the lesson.
 
 #### **Icebreaker Option A: Physical Movement**
 
 -   Label three parts of the room:
-    -   **User**
-    -   **Customer**
-    -   **Beneficiary**
--   Read venture scenarios aloud and have Geniuses move to the part of the room that answers the question being asked.
+    -   **Free**
+    -   **Freemium**
+    -   **Paid / Subscription**
+-   Read venture scenarios aloud and have Geniuses move to the pricing model they think fits best.
 -   Example prompts:
-    -   "A school district pays for an AI literacy platform used by students"
-    -   "A nonprofit licenses an AI volunteer management tool used by staff"
-    -   "Parents subscribe to an AI study planner used by their child"
-    -   "A community center uses a free AI translation tool built for families"
--   After each prompt, ask:
-    -   Who actually uses it?
-    -   Who might pay for it?
-    -   Who benefits even if they are not the customer?
-    -   Why is this difference important?
+    -   An AI study support tool for high school Geniuses
+    -   A school-facing AI platform for teacher workflow support
+    -   A premium AI writing coach for college applicants
+    -   An AI translation tool for families navigating school communication
+    -   An AI volunteer management system for nonprofits
+    -   A career readiness platform offered through youth programs
+-   After each round, ask:
+    -   Why should this be free?
+    -   Why might freemium work here?
+    -   Who would actually pay?
+    -   How can access and sustainability both be protected?
 
-#### **Icebreaker Option B: Business Role Sort**
+#### **Icebreaker Option B: Pricing Debate**
 
--   Put venture scenarios on the board.
--   Ask Geniuses to identify:
-    -   the user
-    -   the customer
-    -   the main beneficiary
--   Discuss how some ventures have different people in each role.
+-   Put venture scenarios on the board and ask small groups to choose a pricing model.
+-   Each group must defend:
+    -   who pays
+    -   why they pay
+    -   what stays free or accessible
+-   Share out and compare models.
 
 #### **Transition**
 
 -   Say:
-    -   "A venture is not only about the product. It is also about how value moves."
+    -   "Pricing is not only about money. It is about how value is packaged, who gets access, and how the venture survives."
 -   Ask:
-    -   Who actually uses your product?
-    -   Who might support it, pay for it, or help it spread?
+    -   What should stay free in a mission-driven venture?
+    -   What could be paid without hurting the mission?
 
-### 2\. **Direct Instruction (Time: 50 minutes)**
+### 2. **Direct Instruction (Time: 50 minutes)**
 
--   **Objective:** Help Geniuses understand how business models work and how business canvases help founders think clearly.
+-   **Objective:** Help Geniuses understand pricing models, pitch structure, and capstone execution planning.
 -   Use slides to guide instruction and pause often for discussion.
 
 #### **Suggested Slide Flow**
 
--   **Slide 1: Day 2 Focus --- Designing the Business Behind the Venture**
-    -   Today is about how the venture creates, delivers, and sustains value
--   **Slide 2: What Is a Business Model?**
-    -   A business model explains:
-        -   who the venture serves
-        -   what value it provides
-        -   how it reaches people
-        -   how it sustains itself
--   **Slide 3: What Is a Value Proposition?**
-    -   A value proposition explains:
-        -   who the product is for
-        -   what problem it solves
-        -   why it is useful or better
-    -   Strong value propositions are specific and clear
--   **Slide 4: Common Business Model Canvas Blocks**
-    -   Customer Segments
-    -   Value Proposition
-    -   Channels
-    -   Customer Relationships
-    -   Revenue Streams
-    -   Key Resources
-    -   Key Activities
-    -   Key Partners
-    -   Cost Structure
--   **Slide 5: Customer Segment vs User**
-    -   Sometimes the user and the customer are the same
-    -   Sometimes they are different
-    -   This matters for design and pricing
--   **Slide 6: Channels**
-    -   How do people discover and access the product?
-    -   Examples:
-        -   direct signup
-        -   schools
-        -   community organizations
-        -   partnerships
-        -   social media
-        -   referrals
--   **Slide 7: Revenue Streams**
-    -   subscriptions
-    -   licensing
-    -   freemium upgrades
-    -   institutional partnerships
-    -   service contracts
-    -   sponsored access
-    -   paid premium tools
--   **Slide 8: Cost Structure**
-    -   API costs
-    -   hosting
-    -   design and development
-    -   support
-    -   marketing
-    -   outreach
-    -   content or training
--   **Slide 9: Mission and Sustainability Must Work Together**
-    -   A socially grounded venture still needs a way to survive
-    -   Sustainability helps the impact continue
--   **Slide 10: Day 2 Goal**
-    -   Turn your venture vision into a clearer business model and first canvas
+-   **Slide 1: Day 5 Focus --- Package the Venture and Prepare to Build**
+    -   Today is about pricing, pitching, and capstone readiness
+-   **Slide 2: Why Pricing Matters**
+    -   pricing shapes access
+    -   pricing shapes sustainability
+    -   pricing signals value
+    -   pricing affects who can use the product and how the venture grows
+-   **Slide 3: Common Digital Venture Pricing Models**
+    -   **Free:** open access, often grant-supported, sponsor-supported, or mission-driven
+    -   **Freemium:** core access is free, advanced features cost money
+    -   **Subscription:** recurring monthly or yearly payment
+    -   **Licensing:** schools, programs, or organizations pay for access
+    -   **Sponsored Access:** a partner pays so users can access it for free
+-   **Slide 4: Pricing Questions Founders Should Ask**
+    -   Who gets the most value?
+    -   Who can realistically pay?
+    -   What should stay accessible?
+    -   What premium feature or service creates sustainable value?
+    -   How does pricing support the mission instead of hurting it?
+-   **Slide 5: Mission-Driven Pricing**
+    -   social impact and sustainability can work together
+    -   examples:
+        -   school pays, Geniuses use free
+        -   freemium for individuals, licensing for organizations
+        -   sponsored access for underserved communities
+-   **Slide 6: What Makes a Strong Pitch**
+    -   clear problem
+    -   clear audience
+    -   strong value proposition
+    -   why now
+    -   why this matters
+    -   what makes the venture different
+    -   what the next step is
+-   **Slide 7: Short Pitch Structure**
+    -   What is the venture?
+    -   Who is it for?
+    -   What problem does it solve?
+    -   Why is it important?
+    -   Why is this the right solution?
+    -   What is the vision?
+-   **Slide 8: Capstone Readiness**
+    -   a strong capstone plan includes:
+        -   what you are building
+        -   what still needs to be done
+        -   your priorities
+        -   what success looks like by the end of Week 7
+-   **Slide 9: Build Planning Questions**
+    -   what is already working?
+    -   what is unfinished?
+    -   what is your highest priority next?
+    -   what needs to be built first?
+    -   what can wait?
+-   **Slide 10: Day 5 Goal**
+    -   create a pricing model, short pitch, and capstone plan so your venture is ready for independent development
 
 #### **Discussion Questions**
 
--   Why do founders need to think about business models early?
--   What makes a value proposition strong?
--   Why are users and customers sometimes different?
--   What kinds of revenue models fit mission-driven ventures?
--   How can a venture stay community-centered without ignoring sustainability?
+-   Why is pricing part of venture design, not just math?
+-   What pricing model best supports mission-driven work?
+-   What makes a short pitch feel strong?
+-   Why is it important to know what you will build next before capstone starts?
+-   What should a founder be able to explain clearly in under one minute?
 
 #### **Reflection Prompt**
 
 -   Have Geniuses write for 4 minutes:
-    -   "Who is the main user of your venture, who might pay for it, and what makes your solution valuable enough to support?"
+    -   "What access model and pricing model best fit your venture, and why?"
 
-### 3\. **Guided Practice (Time: 55 minutes)**
+### 3. **Guided Practice (Time: 55 minutes)**
 
--   **Objective:** Help Geniuses build the first version of a business model canvas for a mission-driven AI venture.
--   Explain that today's guided practice is about structuring the business side of the idea clearly.
--   Geniuses will create a Markdown file called `business_model_canvas.md`.
+-   **Objective:** Help Geniuses build a pricing and pitch package for a venture and create a capstone execution plan.
+-   Explain that today's guided practice is about making the venture ready to present and continue building.
 
 #### **Guided Practice Build**
 
-Create a folder called `venture-business-model`.
+Create a folder called `venture-launch-prep`.
 
 #### **Project Goal**
 
-Build a Markdown document that outlines the key parts of the venture's business model.
+Build:
+
+-   `pricing_and_pitch.md`
+-   `capstone_plan.md`
 
 #### **Setup Steps**
 
 1.  Open VS Code.
-2.  Create a folder called `venture-business-model`.
+2.  Create a folder called `venture-launch-prep`.
 3.  Inside the folder, create:
-    -   `business_model_canvas.md`
-    -   optional `canvas_prompts.js`
+    -   `pricing_and_pitch.md`
+    -   `capstone_plan.md`
+    -   optional `pitch_prompts.js`
 4.  Open Markdown preview in VS Code.
 
-#### **Sample `business_model_canvas.md`**
+#### **Sample `pricing_and_pitch.md`**
+```
+# Pricing and Pitch: BridgePath AI
 
-# Business Model Canvas: BridgePath AI
+## Pricing Model
+BridgePath AI will use a mixed model:
+- Free access for individual Geniuses to core exploration tools
+- School and youth program subscriptions for premium features, dashboards, and educator support
+- Sponsored access opportunities through partners
 
-## Customer Segments\
-- High school Geniuses exploring internships and career pathways\
-- Schools and youth programs that want stronger career readiness support
+## Why This Model Fits
+This model keeps core access open for Geniuses while allowing schools and organizations to support the long-term sustainability of the platform.
 
-## Value Proposition\
-BridgePath AI helps Geniuses explore career pathways, prepare for opportunities, and organize next steps with accessible, personalized support.
+## What Is Free
+- Basic career exploration
+- Introductory AI support
+- Initial next-step guidance
 
-## Channels\
-- School partnerships\
-- Youth development programs\
-- Program staff referrals\
-- Social media outreach\
-- Workshop demonstrations
+## What Could Be Premium
+- Program dashboards
+- Educator tools
+- Advanced personalization
+- Opportunity tracking features
+- Reporting and progress tools
 
-## Customer Relationships\
-- Guided onboarding\
-- Helpful AI support\
-- Trust-building notes and clear explanations\
-- Educator or program-facing support materials
+## Short Pitch
+BridgePath AI is a mission-driven AI career support platform designed for high school Geniuses, especially those who may not already have access to strong professional networks or mentorship. The venture helps Geniuses explore career paths, prepare for opportunities, and organize their next steps with accessible, personalized guidance. By combining mission-driven access with sustainable school and program subscriptions, BridgePath AI aims to make career readiness more equitable and more actionable.
+```
+#### **Sample `capstone_plan.md`**
+```
+# Capstone Plan: BridgePath AI
 
-## Revenue Streams\
-- School or program subscriptions\
-- Licensing for youth organizations\
-- Freemium student access with premium features later\
-- Sponsored access through partners
+## Venture Goal for Weeks 6--7
+Build a stronger capstone prototype that clearly shows how Geniuses can explore careers, receive AI-supported guidance, and leave with useful next steps.
 
-## Key Resources\
-- AI API access\
-- Product design and development\
-- Career guidance content\
-- School and program relationships\
-- User trust and adoption
+## Current Strengths
+- Clear mission and user focus
+- Strong venture vision
+- Business model canvas completed
+- Prototype started
+- README and technical documentation created
 
-## Key Activities\
-- Product development\
-- AI workflow improvement\
-- User testing\
-- Outreach to schools and programs\
-- Support and iteration
+## Main Priorities for Capstone
+1\. Improve the prototype flow
+2\. Make the AI interaction feel more realistic
+3\. Strengthen the value proposition on the product page
+4\. Add better personalization or guidance features
+5\. Prepare for final presentation and demo
 
-## Key Partners\
-- Schools\
-- Youth organizations\
-- Mentors and career programs\
-- Community-based partners\
-- Internship and workforce readiness networks
+## What Needs to Be Built or Improved
+- Cleaner prototype interactions
+- Better result formatting
+- Stronger demo experience
+- More polished visuals
+- More complete documentation
 
-## Cost Structure\
-- API usage\
-- Hosting\
-- Product development time\
-- Outreach and partnership development\
-- Ongoing support and iteration
+## Minimum Goal by End of Week 7
+A clear, functional capstone prototype with a strong mission, business logic, documentation, and presentation-ready story.
 
-#### **Optional Helper Script: `canvas_prompts.js`**
+## Stretch Goal by End of Week 7
+A more polished prototype with stronger interaction, clearer personalization, and a more confident final pitch.
+```
+#### **Optional Helper Script: `pitch_prompts.js`**
+```
+// pitch_prompts.js
+// Applied AI Week 5 Day 5
+// This script prints prompts to help Geniuses write a short founder pitch.
 
-// canvas_prompts.js\
-// Applied AI Week 5 Day 2\
-// This script prints prompts to help Geniuses fill out a business model canvas.
-
-const prompts = [\
-  "Who are the main users of your product?",\
-  "Who might actually pay for it?",\
-  "What problem are you solving better than current options?",\
-  "How will people discover or access your venture?",\
-  "What are possible ways the venture could sustain itself financially?",\
-  "What key resources are needed to make this venture work?",\
-  "Who could be strong partners for this venture?",\
-  "What ongoing costs might the venture have?"\
+const prompts = [
+  "What is the name of your venture?",
+  "Who is it for?",
+  "What problem does it solve?",
+  "Why does that problem matter?",
+  "Why is your solution useful or different?",
+  "How will people access the venture?",
+  "What is your bigger vision?"
 ];
 
-console.log("Business Model Canvas Prompts:\n");
+console.log("Pitch Prompts:\n");
 
-prompts.forEach((prompt, index) => {\
-  console.log(`${index + 1}. ${prompt}`);\
+prompts.forEach((prompt, index) => {
+  console.log(`${index + 1}. ${prompt}`);
 });
-
+```
 #### **How to Run the Helper Script**
-
-node canvas_prompts.js
-
+```
+node pitch_prompts.js
+```
 #### **Guided Practice Teaching Points**
 
--   Why the value proposition needs to be user-centered
--   Why channels and revenue are not the same thing
--   Why key partners matter for mission-driven ventures
--   Why sustainable models strengthen long-term impact
--   Why the business canvas helps founders see the whole venture, not just the product
+-   Why access model and pricing model should match the mission
+-   Why a short pitch should be clear, not overloaded
+-   Why capstone planning reduces confusion later
+-   Why founder communication is part of venture quality
+-   Why the best plan balances ambition with realistic next steps
 
 #### **Guided Practice Discussion**
 
--   Which canvas section felt easiest to define?
--   Which section felt hardest?
--   Why is revenue thinking uncomfortable for some mission-driven builders?
--   What makes a business model realistic rather than only inspirational?
+-   What made this pricing model feel realistic?
+-   Why does the pitch need to be short and specific?
+-   What is the difference between a capstone goal and a stretch goal?
+-   What part of launch prep feels hardest to define?
 
-### 4\. **Independent Practice (Time: 30 minutes)**
+### 4. **Independent Practice (Time: 30 minutes)**
 
--   **Objective:** Geniuses independently create the first business model canvas for their capstone venture.
--   This continues the Week 5 mini-project.
+-   **Objective:** Geniuses independently create a pricing model, short pitch, and capstone plan for their venture.
+-   This completes the Week 5 mini-project and prepares for capstone weeks.
 
 #### **Mini-Project Title**
 
-**Capstone Venture Package --- Day 2 Business Model Canvas**
+**Capstone Venture Package --- Day 5 Pricing, Pitch, and Launch Prep**
 
 #### **Independent Task**
 
-Each Genius creates their own `business_model_canvas.md` and completes the first business design for their venture.
+Each Genius creates:
 
-Their document must include:
+-   `pricing_and_pitch.md`
+-   `capstone_plan.md`
 
--   customer segments
--   value proposition
--   channels
--   customer relationships
--   revenue streams
--   key resources
--   key activities
--   key partners
--   cost structure
+Their work must define:
 
-They must also refine their value proposition into a strong one- to two-sentence statement.
+-   how the venture creates access
+-   who might pay or support it
+-   what the short founder pitch is
+-   what their capstone priorities are for Weeks 6--7
 
 #### **Required Deliverables**
 
--   A completed `business_model_canvas.md`
--   Optional `canvas_prompts.js` or another helper script if useful
--   A refined value proposition
--   A business model that includes:
-    -   the user
-    -   the customer
-    -   the delivery path
-    -   the sustainability path
+-   A completed `pricing_and_pitch.md`
+-   A completed `capstone_plan.md`
+-   Optional `pitch_prompts.js` or helper file if useful
+-   A venture package that includes:
+    -   pricing or access model
+    -   free vs premium or sponsor-supported thinking
+    -   a short pitch
+    -   a clear capstone execution plan
 -   A short written reflection:
-    -   What part of your business model feels strongest?
-    -   What part still feels uncertain?
-    -   How does the model support both mission and sustainability?
+    -   Why does this pricing model fit your venture?
+    -   What part of your pitch feels strongest?
+    -   What are your top priorities going into capstone weeks?
 
 #### **Facilitator Support Moves**
 
--   Help Geniuses separate users from customers when needed
+-   Help Geniuses choose a pricing model that fits both mission and reality
 -   Ask:
-    -   Who gets the most direct value?
-    -   Who has the power to pay, adopt, or distribute this?
-    -   What channel feels most realistic?
-    -   What costs will exist even before profit?
--   Encourage realistic thinking without shrinking the mission
+    -   Who could realistically support this venture financially?
+    -   What should remain accessible?
+    -   What part of the pitch should be clearer?
+    -   What are the most important 2--3 things to build next?
+-   Encourage confident but realistic capstone planning
 
 ### 5\. **Closure (Time: 20 minutes)**
 
--   **Objective:** Reinforce that strong ventures need a clear model for how value moves and how the business survives.
+-   **Objective:** Reinforce that strong ventures need access thinking, strong communication, and a clear execution path.
 -   Bring the class together for a final share-out.
 -   Ask 3--5 Geniuses to share:
     -   their venture name
-    -   their value proposition
-    -   one likely customer segment
-    -   one possible revenue model
+    -   their pricing or access model
+    -   one line from their pitch
+    -   one major priority for Weeks 6--7
 -   Lead a closing discussion:
-    -   What makes a business model strong?
-    -   Why should mission-driven ventures still think seriously about revenue?
-    -   What part of the canvas helped you understand your venture better?
--   Preview the next lesson:
-    -   Geniuses will prototype the venture experience more clearly so someone else can see, understand, and react to the idea.
+    -   What makes a pricing model mission-aligned?
+    -   What makes a short pitch effective?
+    -   Why does capstone planning matter before building independently?
+-   Preview next phase:
+    -   Geniuses will move into more independent capstone work with their venture package, prototype, docs, and plan in hand.
 
 **Assessment:**
 ---------------
@@ -371,53 +370,56 @@ Student learning will be assessed through:
 
 -   Participation in the icebreaker and discussion
 -   Reflection responses during direct instruction
--   Completion of the guided business model canvas
--   Completion of an independent business model canvas for the capstone
--   Final share-out and explanation of value proposition and business design
+-   Completion of the guided pricing, pitch, and capstone planning documents
+-   Completion of independent launch-prep documents
+-   Final share-out and explanation of venture readiness
 
 ### **Exit Ticket**
 
-1.  What is a business model?
-2.  What is a value proposition?
-3.  What is one realistic way your venture could sustain itself?
+1.  What pricing or access model fits your venture best?
+2.  What makes a short pitch strong?
+3.  What is your top capstone priority for Week 6?
 
 **Extra Activities:**
 ---------------------
 
 -   Geniuses who finish early can:
-    -   add a "Why Us?" section to the canvas
-    -   add multiple customer segments and rank them
-    -   add multiple possible revenue models and compare them
-    -   add a short "early adoption strategy" section
-    -   add a "biggest business risk" section
-    -   create a one-sentence pitch based on the canvas
--   Add a "Why now?" section
--   Add an "Unfair advantage" section
--   Add a "First partnership target" section
--   Add a "What would we test first?" section
+    -   add multiple pricing model options and compare them
+    -   write a longer 60-second pitch and a shorter 20-second version
+    -   add a "Why Now" section to the pitch
+    -   add a capstone milestone timeline
+    -   add a list of top risks and how they will handle them
+    -   add a "What success looks like by demo day" section
+-   Add a one-line tagline
+-   Add a customer acquisition idea
+-   Add a partnership target list
+-   Add a "How we stay mission-aligned" section
 
 **Reflection / Takeaways:**
 ---------------------------
 
-This lesson works best when Geniuses understand that great ventures do not only have a strong mission. They also have a clear model for how value is created, delivered, and sustained. Day 2 helps Geniuses see the business side of their capstone idea as something thoughtful and structured, not separate from their mission. By the end of the lesson, they should feel that their venture has moved from an inspiring idea toward something more real, more testable, and more sustainable.
+This lesson works best when Geniuses understand that a venture is not ready only because it has a product idea or a prototype. It also needs a way to be explained, sustained, and built forward. Day 5 helps Geniuses leave the guided portion of the course with a fuller venture package and a stronger sense of ownership. By the end of Week 5, they should feel that they have something real enough to keep building with greater independence and purpose during capstone weeks.
 
 **Facilitator Notes**
 ---------------------
 
 -   Keep using **Geniuses** consistently in examples and discussion.
--   Reinforce that sustainability strengthens impact rather than weakening it.
--   Encourage specificity over broad startup language.
--   Help Geniuses stay realistic while still thinking boldly.
--   Remind Geniuses that tomorrow they will move into prototyping the venture experience more clearly.
+-   Reinforce that pricing should support access and sustainability together.
+-   Encourage short pitches that are specific and grounded.
+-   Help Geniuses focus on realistic capstone priorities instead of trying to do everything at once.
+-   Frame this day as a launch point, not an ending.
 
-**Week 5 Day 2 Mini-Project Connection**
-----------------------------------------
+**Week 5 Wrap-Up**
+------------------
 
-By the end of Day 2, each Genius should have:
+By the end of Week 5, each Genius should have:
 
--   A completed business model canvas
--   A clearer value proposition
--   Defined user and customer segments
--   Possible channels and revenue streams
--   A first look at key resources, activities, partners, and costs
--   A stronger foundation for prototyping and pitch development later in the week
+-   A venture vision
+-   A business model canvas
+-   A venture prototype
+-   A GitHub-ready README
+-   A technical documentation file
+-   A pricing or access model
+-   A short founder pitch
+-   A capstone execution plan for Weeks 6--7
+-   A much stronger foundation for independent venture building
