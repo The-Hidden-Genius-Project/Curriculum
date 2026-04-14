@@ -53,7 +53,7 @@ This lesson centers on translating an AI venture into a clearer product experien
 **Lesson Activity:**
 --------------------
 
-### 1\. **Introduction (Time: 25 minutes)**
+### 1. **Introduction (Time: 25 minutes)**
 
 -   **Objective:** Energize Geniuses and introduce the idea that prototypes help people experience a venture, not just hear about it.
 -   Start with an icebreaker called **"Pitch It or Show It?"**
@@ -94,7 +94,7 @@ This lesson centers on translating an AI venture into a clearer product experien
     -   What should someone understand after seeing your prototype?
     -   What part of your venture needs to be shown, not just described?
 
-### 2\. **Direct Instruction (Time: 50 minutes)**
+### 2. **Direct Instruction (Time: 50 minutes)**
 
 -   **Objective:** Help Geniuses understand what prototypes do, what they should include, and how they support venture growth.
 -   Use slides to guide instruction and pause often for discussion.
@@ -176,7 +176,7 @@ This lesson centers on translating an AI venture into a clearer product experien
 -   Have Geniuses write for 4 minutes:
     -   "What part of your venture most needs to be shown in a prototype so people understand why it matters?"
 
-### 3\. **Guided Practice (Time: 55 minutes)**
+### 3. **Guided Practice (Time: 55 minutes)**
 
 -   **Objective:** Help Geniuses build a stronger venture prototype page that communicates the problem, value, and user journey clearly.
 -   Explain that today's guided practice is about building a prototype that can support feedback and pitching.
@@ -207,348 +207,348 @@ Build a venture prototype page with:
 4.  Open the page in Live Server or a browser.
 
 #### **Sample `index.html`**
-
-<!DOCTYPE html>\
-<html lang="en">\
-<head>\
-  <meta charset="UTF-8" />\
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />\
-  <title>BridgePath AI</title>\
-  <link rel="stylesheet" href="style.css" />\
-</head>\
-<body>\
-  <main class="page-shell">\
-    <section class="hero-section">\
-      <p class="eyebrow">AI Career Support for Geniuses</p>\
-      <h1>Bridge the gap between ambition and opportunity.</h1>\
-      <p class="hero-text">\
-        BridgePath AI helps high school Geniuses explore careers, prepare for internships, and organize next steps with clear, accessible guidance.\
-      </p>\
-      <a href="#demo" class="primary-button">Try the Prototype</a>\
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BridgePath AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero-section">
+      <p class="eyebrow">AI Career Support for Geniuses</p>
+      <h1>Bridge the gap between ambition and opportunity.</h1>
+      <p class="hero-text">
+        BridgePath AI helps high school Geniuses explore careers, prepare for internships, and organize next steps with clear, accessible guidance.
+      </p>
+      <a href="#demo" class="primary-button">Try the Prototype</a>
     </section>
 
-    <section class="info-card">\
-      <h2>The Problem</h2>\
-      <p>\
-        Many Geniuses do not have easy access to personalized career guidance, networks, or support when trying to prepare for professional opportunities.\
-      </p>\
+    <section class="info-card">
+      <h2>The Problem</h2>
+      <p>
+        Many Geniuses do not have easy access to personalized career guidance, networks, or support when trying to prepare for professional opportunities.
+      </p>
     </section>
 
-    <section class="info-card">\
-      <h2>How It Helps</h2>\
-      <div class="feature-grid">\
-        <div class="feature-card">\
-          <h3>Explore Paths</h3>\
-          <p>Learn about careers connected to your interests and strengths.</p>\
-        </div>\
-        <div class="feature-card">\
-          <h3>Prepare Better</h3>\
-          <p>Practice professional communication and internship readiness.</p>\
-        </div>\
-        <div class="feature-card">\
-          <h3>Take Action</h3>\
-          <p>Turn ideas and goals into clear next steps you can actually follow.</p>\
-        </div>\
-      </div>\
+    <section class="info-card">
+      <h2>How It Helps</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Explore Paths</h3>
+          <p>Learn about careers connected to your interests and strengths.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Prepare Better</h3>
+          <p>Practice professional communication and internship readiness.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Take Action</h3>
+          <p>Turn ideas and goals into clear next steps you can actually follow.</p>
+        </div>
+      </div>
     </section>
 
-    <section class="info-card">\
-      <h2>User Journey</h2>\
-      <div class="journey-steps">\
-        <div class="journey-step">\
-          <span>1</span>\
-          <p>A Genius enters interests, strengths, or goals.</p>\
-        </div>\
-        <div class="journey-step">\
-          <span>2</span>\
-          <p>The AI suggests possible directions and support resources.</p>\
-        </div>\
-        <div class="journey-step">\
-          <span>3</span>\
-          <p>The Genius leaves with a clearer next move and more confidence.</p>\
-        </div>\
-      </div>\
+    <section class="info-card">
+      <h2>User Journey</h2>
+      <div class="journey-steps">
+        <div class="journey-step">
+          <span>1</span>
+          <p>A Genius enters interests, strengths, or goals.</p>
+        </div>
+        <div class="journey-step">
+          <span>2</span>
+          <p>The AI suggests possible directions and support resources.</p>
+        </div>
+        <div class="journey-step">
+          <span>3</span>
+          <p>The Genius leaves with a clearer next move and more confidence.</p>
+        </div>
+      </div>
     </section>
 
-    <section class="demo-card" id="demo">\
-      <h2>Try the Prototype</h2>\
-      <p class="demo-text">\
-        Type a few interests below and see a sample venture experience.\
+    <section class="demo-card" id="demo">
+      <h2>Try the Prototype</h2>
+      <p class="demo-text">
+        Type a few interests below and see a sample venture experience.
       </p>
 
-      <textarea\
-        id="userInput"\
-        placeholder="Example: I like technology, helping people, and solving problems."\
+      <textarea
+        id="userInput"
+        placeholder="Example: I like technology, helping people, and solving problems."
       ></textarea>
 
-      <div class="button-row">\
-        <button id="generateButton" class="primary-button">Generate Career Directions</button>\
-        <button id="clearButton" class="secondary-button">Clear</button>\
+      <div class="button-row">
+        <button id="generateButton" class="primary-button">Generate Career Directions</button>
+        <button id="clearButton" class="secondary-button">Clear</button>
       </div>
 
       <p id="statusMessage" class="status-message"></p>
 
-      <section id="resultSection" class="result-section hidden">\
-        <div class="result-card">\
-          <h3>Possible Directions</h3>\
-          <p id="resultOutput"></p>\
-        </div>\
-      </section>\
+      <section id="resultSection" class="result-section hidden">
+        <div class="result-card">
+          <h3>Possible Directions</h3>
+          <p id="resultOutput"></p>
+        </div>
+      </section>
     </section>
 
-    <section class="mission-card">\
-      <h2>Why This Venture Matters</h2>\
-      <p>\
-        BridgePath AI is rooted in the belief that access to guidance, opportunity, and professional confidence should not depend only on who you already know.\
-      </p>\
-    </section>\
+    <section class="mission-card">
+      <h2>Why This Venture Matters</h2>
+      <p>
+        BridgePath AI is rooted in the belief that access to guidance, opportunity, and professional confidence should not depend only on who you already know.
+      </p>
+    </section>
   </main>
 
-  <script src="script.js"></script>\
-</body>\
+  <script src="script.js"></script>
+</body>
 </html>
-
+```
 #### **Sample `style.css`**
-
-* {\
-  margin: 0;\
-  padding: 0;\
-  box-sizing: border-box;\
+```
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body {\
-  font-family: Arial, sans-serif;\
-  background: #f5f8ff;\
-  color: #1f2933;\
-  line-height: 1.6;\
-  padding: 32px 16px;\
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f8ff;
+  color: #1f2933;
+  line-height: 1.6;
+  padding: 32px 16px;
 }
 
-.page-shell {\
-  max-width: 1000px;\
-  margin: 0 auto;\
+.page-shell {
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
-.hero-section,\
-.info-card,\
-.demo-card,\
-.mission-card {\
-  background: white;\
-  border-radius: 18px;\
-  padding: 28px;\
-  margin-bottom: 24px;\
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);\
+.hero-section,
+.info-card,
+.demo-card,
+.mission-card {
+  background: white;
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
 }
 
-.eyebrow {\
-  color: #2563eb;\
-  font-weight: bold;\
-  margin-bottom: 8px;\
+.eyebrow {
+  color: #2563eb;
+  font-weight: bold;
+  margin-bottom: 8px;
 }
 
-.hero-section h1 {\
-  font-size: 2.3rem;\
-  margin-bottom: 12px;\
+.hero-section h1 {
+  font-size: 2.3rem;
+  margin-bottom: 12px;
 }
 
-.hero-text {\
-  color: #52606d;\
-  max-width: 720px;\
-  margin-bottom: 18px;\
+.hero-text {
+  color: #52606d;
+  max-width: 720px;
+  margin-bottom: 18px;
 }
 
-.primary-button,\
-.secondary-button {\
-  display: inline-block;\
-  text-decoration: none;\
-  border: none;\
-  border-radius: 10px;\
-  padding: 12px 18px;\
-  cursor: pointer;\
-  font-size: 1rem;\
+.primary-button,
+.secondary-button {
+  display: inline-block;
+  text-decoration: none;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  cursor: pointer;
+  font-size: 1rem;
 }
 
-.primary-button {\
-  background: #2563eb;\
-  color: white;\
+.primary-button {
+  background: #2563eb;
+  color: white;
 }
 
-.primary-button:hover {\
-  background: #1d4ed8;\
+.primary-button:hover {
+  background: #1d4ed8;
 }
 
-.secondary-button {\
-  background: #e2e8f0;\
-  color: #1f2933;\
+.secondary-button {
+  background: #e2e8f0;
+  color: #1f2933;
 }
 
-.secondary-button:hover {\
-  background: #cbd5e1;\
+.secondary-button:hover {
+  background: #cbd5e1;
 }
 
-.info-card h2,\
-.demo-card h2,\
-.mission-card h2 {\
-  margin-bottom: 14px;\
+.info-card h2,
+.demo-card h2,
+.mission-card h2 {
+  margin-bottom: 14px;
 }
 
-.feature-grid {\
-  display: grid;\
-  grid-template-columns: repeat(3, 1fr);\
-  gap: 18px;\
-  margin-top: 14px;\
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 14px;
 }
 
-.feature-card {\
-  background: #f8fafc;\
-  border: 1px solid #e5e7eb;\
-  border-radius: 14px;\
-  padding: 18px;\
+.feature-card {
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 18px;
 }
 
-.feature-card h3 {\
-  margin-bottom: 8px;\
-  color: #1d4ed8;\
+.feature-card h3 {
+  margin-bottom: 8px;
+  color: #1d4ed8;
 }
 
-.journey-steps {\
-  display: grid;\
-  grid-template-columns: repeat(3, 1fr);\
-  gap: 18px;\
-  margin-top: 14px;\
+.journey-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 14px;
 }
 
-.journey-step {\
-  background: #eff6ff;\
-  border-radius: 14px;\
-  padding: 18px;\
+.journey-step {
+  background: #eff6ff;
+  border-radius: 14px;
+  padding: 18px;
 }
 
-.journey-step span {\
-  display: inline-block;\
-  width: 34px;\
-  height: 34px;\
-  line-height: 34px;\
-  text-align: center;\
-  border-radius: 50%;\
-  background: #2563eb;\
-  color: white;\
-  font-weight: bold;\
-  margin-bottom: 10px;\
+.journey-step span {
+  display: inline-block;
+  width: 34px;
+  height: 34px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 10px;
 }
 
-.demo-text {\
-  color: #52606d;\
-  margin-bottom: 14px;\
+.demo-text {
+  color: #52606d;
+  margin-bottom: 14px;
 }
 
-textarea {\
-  width: 100%;\
-  min-height: 130px;\
-  border: 1px solid #cbd5e1;\
-  border-radius: 12px;\
-  padding: 16px;\
-  font-size: 1rem;\
-  margin-bottom: 16px;\
-  resize: vertical;\
+textarea {
+  width: 100%;
+  min-height: 130px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 1rem;
+  margin-bottom: 16px;
+  resize: vertical;
 }
 
-.button-row {\
-  display: flex;\
-  gap: 12px;\
-  flex-wrap: wrap;\
+.button-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
-.status-message {\
-  min-height: 24px;\
-  color: #2563eb;\
-  font-weight: bold;\
-  margin-top: 14px;\
+.status-message {
+  min-height: 24px;
+  color: #2563eb;
+  font-weight: bold;
+  margin-top: 14px;
 }
 
-.result-section {\
-  margin-top: 18px;\
+.result-section {
+  margin-top: 18px;
 }
 
-.result-card {\
-  background: #f8fafc;\
-  border: 1px solid #e5e7eb;\
-  border-radius: 14px;\
-  padding: 18px;\
+.result-card {
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 18px;
 }
 
-.result-card h3 {\
-  margin-bottom: 8px;\
-  color: #1d4ed8;\
+.result-card h3 {
+  margin-bottom: 8px;
+  color: #1d4ed8;
 }
 
-.mission-card {\
-  background: #eefcf5;\
-  border-left: 5px solid #16a34a;\
+.mission-card {
+  background: #eefcf5;
+  border-left: 5px solid #16a34a;
 }
 
-.hidden {\
-  display: none;\
+.hidden {
+  display: none;
 }
 
-@media (max-width: 768px) {\
-  .feature-grid,\
-  .journey-steps {\
-    grid-template-columns: 1fr;\
+@media (max-width: 768px) {
+  .feature-grid,
+  .journey-steps {
+    grid-template-columns: 1fr;
   }
 
-  .hero-section h1 {\
-    font-size: 1.9rem;\
+  .hero-section h1 {
+    font-size: 1.9rem;
   }
 
-  .hero-section,\
-  .info-card,\
-  .demo-card,\
-  .mission-card {\
-    padding: 22px;\
-  }\
+  .hero-section,
+  .info-card,
+  .demo-card,
+  .mission-card {
+    padding: 22px;
+  }
 }
-
+```
 #### **Sample `script.js`**
-
-// script.js\
-// Applied AI Week 5 Day 3\
+```
+// script.js
+// Applied AI Week 5 Day 3
 // This script adds simple interactivity to the venture prototype.
 
-const userInput = document.getElementById("userInput");\
-const generateButton = document.getElementById("generateButton");\
-const clearButton = document.getElementById("clearButton");\
-const statusMessage = document.getElementById("statusMessage");\
-const resultSection = document.getElementById("resultSection");\
+const userInput = document.getElementById("userInput");
+const generateButton = document.getElementById("generateButton");
+const clearButton = document.getElementById("clearButton");
+const statusMessage = document.getElementById("statusMessage");
+const resultSection = document.getElementById("resultSection");
 const resultOutput = document.getElementById("resultOutput");
 
-generateButton.addEventListener("click", () => {\
+generateButton.addEventListener("click", () => {
   const text = userInput.value.trim();
 
-  if (text === "") {\
-    statusMessage.textContent = "Please enter your interests first.";\
-    resultSection.classList.add("hidden");\
-    return;\
+  if (text === "") {
+    statusMessage.textContent = "Please enter your interests first.";
+    resultSection.classList.add("hidden");
+    return;
   }
 
-  statusMessage.textContent = "Generating prototype response...";\
+  statusMessage.textContent = "Generating prototype response...";
   resultSection.classList.add("hidden");
 
-  setTimeout(() => {\
-    resultOutput.textContent =\
-      "Based on your interests, possible directions could include software engineering, user experience design, product management, nonprofit technology, or community-centered innovation roles.";\
-    statusMessage.textContent = "Prototype response ready.";\
-    resultSection.classList.remove("hidden");\
-  }, 700);\
+  setTimeout(() => {
+    resultOutput.textContent =
+      "Based on your interests, possible directions could include software engineering, user experience design, product management, nonprofit technology, or community-centered innovation roles.";
+    statusMessage.textContent = "Prototype response ready.";
+    resultSection.classList.remove("hidden");
+  }, 700);
 });
 
-clearButton.addEventListener("click", () => {\
-  userInput.value = "";\
-  resultOutput.textContent = "";\
-  statusMessage.textContent = "";\
-  resultSection.classList.add("hidden");\
+clearButton.addEventListener("click", () => {
+  userInput.value = "";
+  resultOutput.textContent = "";
+  statusMessage.textContent = "";
+  resultSection.classList.add("hidden");
 });
-
+```
 #### **Guided Practice Teaching Points**
 
 -   Why prototypes should communicate value quickly
@@ -564,7 +564,7 @@ clearButton.addEventListener("click", () => {\
 -   Why is the user journey section important?
 -   What would make this prototype even stronger for a pitch?
 
-### 4\. **Independent Practice (Time: 30 minutes)**
+### 4. **Independent Practice (Time: 30 minutes)**
 
 -   **Objective:** Geniuses independently create or improve a capstone-ready prototype that communicates their venture clearly.
 -   This continues the Week 5 mini-project.
@@ -620,7 +620,7 @@ Their prototype can be:
     -   What could be simplified?
 -   Encourage clarity, hierarchy, and strong storytelling
 
-### 5\. **Closure (Time: 20 minutes)**
+### 5. **Closure (Time: 20 minutes)**
 
 -   **Objective:** Reinforce that prototypes make ventures more understandable, testable, and believable.
 -   Bring the class together for a final share-out.
