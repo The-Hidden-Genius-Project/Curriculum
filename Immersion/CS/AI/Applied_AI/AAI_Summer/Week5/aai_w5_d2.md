@@ -53,7 +53,7 @@ During guided practice, the class builds a capstone-ready **business model canva
 **Lesson Activity:**
 --------------------
 
-### 1\. **Introduction (Time: 25 minutes)**
+### 1. **Introduction (Time: 25 minutes)**
 
 -   **Objective:** Energize Geniuses and introduce the idea that even powerful, meaningful products need a real model for how they work as ventures.
 -   Start with an icebreaker called **"Who Pays, Who Uses, Who Benefits?"**
@@ -94,7 +94,7 @@ During guided practice, the class builds a capstone-ready **business model canva
     -   Who actually uses your product?
     -   Who might support it, pay for it, or help it spread?
 
-### 2\. **Direct Instruction (Time: 50 minutes)**
+### 2. **Direct Instruction (Time: 50 minutes)**
 
 -   **Objective:** Help Geniuses understand how business models work and how business canvases help founders think clearly.
 -   Use slides to guide instruction and pause often for discussion.
@@ -173,7 +173,7 @@ During guided practice, the class builds a capstone-ready **business model canva
 -   Have Geniuses write for 4 minutes:
     -   "Who is the main user of your venture, who might pay for it, and what makes your solution valuable enough to support?"
 
-### 3\. **Guided Practice (Time: 55 minutes)**
+### 3. **Guided Practice (Time: 55 minutes)**
 
 -   **Objective:** Help Geniuses build the first version of a business model canvas for a mission-driven AI venture.
 -   Explain that today's guided practice is about structuring the business side of the idea clearly.
@@ -197,90 +197,90 @@ Build a Markdown document that outlines the key parts of the venture's business 
 4.  Open Markdown preview in VS Code.
 
 #### **Sample `business_model_canvas.md`**
-
+```
 # Business Model Canvas: BridgePath AI
 
-## Customer Segments\
-- High school Geniuses exploring internships and career pathways\
+## Customer Segments
+- High school Geniuses exploring internships and career pathways
 - Schools and youth programs that want stronger career readiness support
 
-## Value Proposition\
+## Value Proposition
 BridgePath AI helps Geniuses explore career pathways, prepare for opportunities, and organize next steps with accessible, personalized support.
 
-## Channels\
-- School partnerships\
-- Youth development programs\
-- Program staff referrals\
-- Social media outreach\
+## Channels
+- School partnerships
+- Youth development programs
+- Program staff referrals
+- Social media outreach
 - Workshop demonstrations
 
-## Customer Relationships\
-- Guided onboarding\
-- Helpful AI support\
-- Trust-building notes and clear explanations\
+## Customer Relationships
+- Guided onboarding
+- Helpful AI support
+- Trust-building notes and clear explanations
 - Educator or program-facing support materials
 
-## Revenue Streams\
-- School or program subscriptions\
-- Licensing for youth organizations\
-- Freemium student access with premium features later\
+## Revenue Streams
+- School or program subscriptions
+- Licensing for youth organizations
+- Freemium student access with premium features later
 - Sponsored access through partners
 
-## Key Resources\
-- AI API access\
-- Product design and development\
-- Career guidance content\
-- School and program relationships\
+## Key Resources
+- AI API access
+- Product design and development
+- Career guidance content
+- School and program relationships
 - User trust and adoption
 
-## Key Activities\
-- Product development\
-- AI workflow improvement\
-- User testing\
-- Outreach to schools and programs\
+## Key Activities
+- Product development
+- AI workflow improvement
+- User testing
+- Outreach to schools and programs
 - Support and iteration
 
-## Key Partners\
-- Schools\
-- Youth organizations\
-- Mentors and career programs\
-- Community-based partners\
+## Key Partners
+- Schools
+- Youth organizations
+- Mentors and career programs
+- Community-based partners
 - Internship and workforce readiness networks
 
-## Cost Structure\
-- API usage\
-- Hosting\
-- Product development time\
-- Outreach and partnership development\
+## Cost Structure
+- API usage
+- Hosting
+- Product development time
+- Outreach and partnership development
 - Ongoing support and iteration
-
+```
 #### **Optional Helper Script: `canvas_prompts.js`**
-
-// canvas_prompts.js\
-// Applied AI Week 5 Day 2\
+```
+// canvas_prompts.js
+// Applied AI Week 5 Day 2
 // This script prints prompts to help Geniuses fill out a business model canvas.
 
-const prompts = [\
-  "Who are the main users of your product?",\
-  "Who might actually pay for it?",\
-  "What problem are you solving better than current options?",\
-  "How will people discover or access your venture?",\
-  "What are possible ways the venture could sustain itself financially?",\
-  "What key resources are needed to make this venture work?",\
-  "Who could be strong partners for this venture?",\
-  "What ongoing costs might the venture have?"\
+const prompts = [
+  "Who are the main users of your product?",
+  "Who might actually pay for it?",
+  "What problem are you solving better than current options?",
+  "How will people discover or access your venture?",
+  "What are possible ways the venture could sustain itself financially?",
+  "What key resources are needed to make this venture work?",
+  "Who could be strong partners for this venture?",
+  "What ongoing costs might the venture have?"
 ];
 
 console.log("Business Model Canvas Prompts:\n");
 
-prompts.forEach((prompt, index) => {\
-  console.log(`${index + 1}. ${prompt}`);\
+prompts.forEach((prompt, index) => {
+  console.log(`${index + 1}. ${prompt}`);
 });
-
+```
 #### **How to Run the Helper Script**
-
+```
 node canvas_prompts.js
-
+```
 #### **Guided Practice Teaching Points**
 
 -   Why the value proposition needs to be user-centered
@@ -296,7 +296,7 @@ node canvas_prompts.js
 -   Why is revenue thinking uncomfortable for some mission-driven builders?
 -   What makes a business model realistic rather than only inspirational?
 
-### 4\. **Independent Practice (Time: 30 minutes)**
+### 4. **Independent Practice (Time: 30 minutes)**
 
 -   **Objective:** Geniuses independently create the first business model canvas for their capstone venture.
 -   This continues the Week 5 mini-project.
@@ -348,7 +348,7 @@ They must also refine their value proposition into a strong one- to two-sentence
     -   What costs will exist even before profit?
 -   Encourage realistic thinking without shrinking the mission
 
-### 5\. **Closure (Time: 20 minutes)**
+### 5. **Closure (Time: 20 minutes)**
 
 -   **Objective:** Reinforce that strong ventures need a clear model for how value moves and how the business survives.
 -   Bring the class together for a final share-out.
